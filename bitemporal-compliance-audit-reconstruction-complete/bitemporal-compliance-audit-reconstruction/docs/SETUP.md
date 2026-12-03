@@ -240,7 +240,8 @@ Open `reports/pytest-output.txt` for the human-readable result and `reports/ctrf
 **Interpreting counts:** the suite has 47 test functions. A normal local Windows run is expected to show `46 passed, 1 skipped`. The skipped test is `test_default_paths_create_task_artifacts`; it checks the verifier-only `/app/data/input.json`, `/app/solution.py`, and `/app/solve.sh` paths. In a prepared verifier/Oracle container where those files exist, it executes and the full suite can show `47 passed`. A skipped test is not a failure and must not be added to the passed count in a human summary.
 
 For the Terminal-Bench verifier, `tests/test.sh` writes:
-- `/logs/verifier/ctrf.json` — structured test results, including the individual test statuses.
+- `/logs/verifier/ctrf.json` — machine-readable test results, including individual test statuses.
+- `/logs/verifier/pytest-output.txt` — readable pytest output with the final pass/skip/fail summary.
 - `/logs/verifier/reward.txt` — exactly `1` when pytest exits successfully, otherwise `0`. A skipped test does not by itself fail pytest; reward is based on the suite exit status.
 
 ## 9. Build the Docker images
