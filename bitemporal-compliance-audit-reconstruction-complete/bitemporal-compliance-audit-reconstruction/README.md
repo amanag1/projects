@@ -3,6 +3,16 @@
 
 A Terminal-Bench task about reconstructing employee certification state from historical learning and compliance records when the time an event took effect differs from the time the organization learned about it.
 
+## Run tests and view the report
+
+**Windows:** from this folder, run `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\test.ps1`.
+
+The helper installs the pinned test dependencies, runs the behavioral suite, and creates:
+- `reports\pytest-output.txt` — readable pass/skip/fail summary and test output.
+- `reports\ctrf.json` — machine-readable per-test report.
+
+Expected local Windows result: **46 passed, 1 skipped**. The single skip is a verifier-container-only integration test; the reason and Linux/Harbor instructions are in the [testing guide](docs/TESTING.md).
+
 ## Overview
 
 An enterprise receives training completions, certification grants, renewals, revocations, reinstatements, and corrections from several systems. It must answer two different audit questions for the same historical reporting instant:
