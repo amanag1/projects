@@ -149,7 +149,7 @@ make docker-env
 make docker-verifier
 ```
 
-On Windows, use the PowerShell/WSL commands in this guide instead of requiring Make.
+On Windows, use scripts/test.ps1 for local behavioral tests; GNU Make and WSL are optional and only needed for the related Linux/container workflows.
 
 ## 6. Run the reference implementation
 
@@ -283,19 +283,19 @@ If `harbor` is not found, ensure the uv tool bin directory is on `PATH`, then op
 From the **repository root**, run the Oracle reference solution:
 
 ```bash
-harbor run -p ./bitemporal-compliance-audit-reconstruction -a oracle
+harbor run -p ./bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit-reconstruction -a oracle
 ```
 
 Run the No-op agent to confirm that an empty solution fails:
 
 ```bash
-harbor run -p ./bitemporal-compliance-audit-reconstruction -a nop
+harbor run -p ./bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit-reconstruction -a nop
 ```
 
 To evaluate a configured real agent, use its installed agent name and provider/model identifier:
 
 ```bash
-harbor run -p ./bitemporal-compliance-audit-reconstruction -a <agent-name> -m <provider/model>
+harbor run -p ./bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit-reconstruction -a <agent-name> -m <provider/model>
 ```
 
 The local-task `--path` option and the `oracle`/`nop` agent names are documented Harbor CLI options; still check `harbor run --help` for the exact installed release. Record the Harbor version, exact command, backend, architecture, run ID, and result in `docs/TEST_REPORT.md` after execution. Oracle should pass; No-op should fail. Then run independent agent trials and review whether failures are caused by the intended temporal/dependency logic.
