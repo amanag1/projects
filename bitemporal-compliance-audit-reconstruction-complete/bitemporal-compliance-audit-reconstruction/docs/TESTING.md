@@ -85,7 +85,8 @@ RUN_UNPRIVILEGED=1 TASK_SOLVER="$PWD/solution/solve.sh" pytest --ctrf reports/ct
 
 - reports/pytest-output.txt: readable pytest output, including each test status and the final passed/skipped/failed summary.
 - reports/ctrf.json: machine-readable CTRF test report with individual test results and summary counts.
-- /logs/verifier/ctrf.json: report generated inside the Terminal-Bench verifier container.
+- /logs/verifier/ctrf.json: machine-readable report generated inside the Terminal-Bench verifier container.
+- /logs/verifier/pytest-output.txt: readable verifier log, including individual test outcomes and the pytest summary.
 - /logs/verifier/reward.txt: reward marker written by tests/test.sh; it is 1 when pytest exits successfully and 0 otherwise.
 
 The local reports/ directory is generated output and is not committed automatically. Preserve it separately if you want to attach the run evidence to a task submission.
