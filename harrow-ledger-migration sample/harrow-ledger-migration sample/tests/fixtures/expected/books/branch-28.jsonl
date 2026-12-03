@@ -1,0 +1,167 @@
+{"entry": 1, "date": "1993-04-14", "account": "Liabilities:Payables", "currency": "USD", "memo": "Batch 1993-04: payroll", "void": false, "amount": "883830.05"}
+{"entry": 2, "date": "1993-04-14", "account": "Revenue:Sales:US", "currency": "USD", "memo": "", "void": false, "amount": "-103.72"}
+{"entry": 3, "date": "1993-04-16", "account": "Liabilities:Payables", "currency": "USD", "memo": "Supplier credit note 95775", "void": false, "amount": "2054.41"}
+{"entry": 4, "date": "1993-04-25", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Ref: 84854: approved", "void": false, "amount": "978.47"}
+{"entry": 5, "date": "1993-05-04", "account": "Equity:Retained", "currency": "USD", "memo": "", "void": false, "amount": "3164724940.35"}
+{"entry": 6, "date": "1993-05-17", "account": "Revenue:Services", "currency": "USD", "memo": "", "void": false, "amount": "-820257.11"}
+{"entry": 7, "date": "1993-06-01", "account": "Assets:Receivables", "currency": "USD", "memo": "Transfer ref 75885", "void": false, "amount": "4916.70"}
+{"entry": 8, "date": "1993-06-16", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Ref: 80015: approved", "void": false, "amount": "-4299.40"}
+{"entry": 9, "date": "1993-06-30", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "", "void": false, "amount": "-764452.04"}
+{"entry": 10, "date": "1993-07-08", "account": "Liabilities:Payables", "currency": "USD", "memo": "", "void": false, "amount": "-399.15"}
+{"entry": 11, "date": "1993-07-17", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Invoice 89045", "void": false, "amount": "196968.39"}
+{"entry": 12, "date": "1993-07-28", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "Refund RMA-8527", "void": false, "amount": "848041092.17"}
+{"entry": 13, "date": "1993-08-16", "account": "Assets:Receivables", "currency": "USD", "memo": "Transfer ref 48324", "void": false, "amount": "3672.16"}
+{"entry": 14, "date": "1993-09-05", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 15, "date": "1993-09-18", "account": "Revenue:Services", "currency": "USD", "memo": "Invoice 41760", "void": false, "amount": "300130.80"}
+{"entry": 16, "date": "1993-10-02", "account": "Equity:Retained", "currency": "USD", "memo": "PO: 25876", "void": false, "amount": "-909.81"}
+{"entry": 17, "date": "1993-10-17", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "Refund RMA-69876", "void": false, "amount": "-857660.35"}
+{"entry": 18, "date": "1993-10-19", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Refund RMA-31647", "void": false, "amount": "4805.24"}
+{"entry": 19, "date": "1993-10-20", "account": "Expenses:Payroll:Salaries", "currency": "USD", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 20, "date": "1993-11-01", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "Invoice 34774", "void": false, "amount": "486.33"}
+{"entry": 21, "date": "1993-11-02", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "Ref: 3502: approved", "void": false, "amount": "306560.36"}
+{"entry": 22, "date": "1993-11-22", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "Invoice 91846", "void": false, "amount": "167390.91"}
+{"entry": 23, "date": "1993-12-01", "account": "Equity:Retained", "currency": "USD", "memo": "Invoice 53778", "void": false, "amount": "-361.09"}
+{"entry": 24, "date": "1993-12-11", "account": "Revenue:Sales:US", "currency": "USD", "memo": "", "void": false, "amount": "3780.32"}
+{"entry": 25, "date": "1993-12-18", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Transfer ref 68010", "void": false, "amount": "811.13"}
+{"entry": 26, "date": "1993-12-31", "account": "Expenses:Office:Rent", "currency": "USD", "memo": "Invoice 75306", "void": false, "amount": "0.00"}
+{"entry": 27, "date": "1994-01-15", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "Batch 1994-01: payroll", "void": false, "amount": "369395.91"}
+{"entry": 28, "date": "1994-01-22", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "", "void": false, "amount": "-2288.82"}
+{"entry": 29, "date": "1994-02-09", "account": "Equity:Retained", "currency": "USD", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 30, "date": "1994-02-18", "account": "Revenue:Sales:US", "currency": "USD", "memo": "Transfer ref 73723", "void": false, "amount": "-560661.51"}
+{"entry": 31, "date": "1994-03-02", "account": "Liabilities:Payables", "currency": "USD", "memo": "Supplier credit note 71062", "void": false, "amount": "3294.42"}
+{"entry": 32, "date": "1994-03-20", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "Expense claim 64057", "void": false, "amount": "-613.52"}
+{"entry": 33, "date": "1994-03-28", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Invoice 16358 part payment", "void": false, "amount": "-1634404474.97"}
+{"entry": 34, "date": "1994-04-01", "account": "Revenue:Sales:US", "currency": "USD", "memo": "", "void": false, "amount": "-629953.84"}
+{"entry": 35, "date": "1994-04-12", "account": "Revenue:Sales:EU", "currency": "USD", "memo": "PO: 36381", "void": false, "amount": "1092.53"}
+{"entry": 36, "date": "1994-04-15", "account": "Equity:Retained", "currency": "USD", "memo": "Card settlement 81294", "void": false, "amount": "334007.59"}
+{"entry": 37, "date": "1994-04-17", "account": "Expenses:Travel:Hotel", "currency": "USD", "memo": "Invoice 42148 part payment", "void": false, "amount": "84426.88"}
+{"entry": 38, "date": "1994-05-01", "account": "Revenue:Sales:EU", "currency": "USD", "memo": "Payroll 1994-05", "void": false, "amount": "3105.41"}
+{"entry": 39, "date": "1994-05-15", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Expense claim 42575", "void": false, "amount": "1567.39"}
+{"entry": 40, "date": "1994-05-23", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Accrual 1994-05", "void": false, "amount": "-586996.02"}
+{"entry": 41, "date": "1994-06-09", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "", "void": false, "amount": "534924.82"}
+{"entry": 42, "date": "1994-06-24", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Refund RMA-82639", "void": false, "amount": "604153.11"}
+{"entry": 43, "date": "1994-07-12", "account": "Expenses:Payroll:Salaries", "currency": "USD", "memo": "", "void": false, "amount": "890592.39"}
+{"entry": 44, "date": "1994-07-30", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "Quarterly rent 1994-07", "void": false, "amount": "184732.91"}
+{"entry": 45, "date": "1994-08-03", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "Payroll 1994-08", "void": false, "amount": "-2851.51"}
+{"entry": 46, "date": "1994-08-06", "account": "Revenue:Sales:EU", "currency": "USD", "memo": "", "void": false, "amount": "-6432297247.32"}
+{"entry": 47, "date": "1994-08-08", "account": "Assets:Receivables", "currency": "USD", "memo": "Supplier credit note 66456", "void": false, "amount": "1769.07"}
+{"entry": 48, "date": "1994-08-28", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "", "void": false, "amount": "4106.11"}
+{"entry": 49, "date": "1994-09-14", "account": "Revenue:Sales:US", "currency": "USD", "memo": "Supplier credit note 75851", "void": false, "amount": "0.00"}
+{"entry": 50, "date": "1994-09-22", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "", "void": false, "amount": "870689.40"}
+{"entry": 51, "date": "1994-10-07", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "Card settlement 23494", "void": false, "amount": "162747.75"}
+{"entry": 52, "date": "1994-10-18", "account": "Equity:Retained", "currency": "USD", "memo": "Ref: 67146: approved", "void": false, "amount": "529192.16"}
+{"entry": 53, "date": "1994-11-06", "account": "Revenue:Services", "currency": "USD", "memo": "Accrual 1994-11", "void": false, "amount": "-4071.98"}
+{"entry": 54, "date": "1994-11-13", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "Transfer ref 31486", "void": false, "amount": "8862340658.85"}
+{"entry": 55, "date": "1994-11-15", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "Invoice 13029 part payment", "void": false, "amount": "632006.20"}
+{"entry": 56, "date": "1994-12-01", "account": "Expenses:Office:Rent", "currency": "USD", "memo": "", "void": false, "amount": "1996.72"}
+{"entry": 57, "date": "1994-12-03", "account": "Liabilities:Payables", "currency": "USD", "memo": "Quarterly rent 1994-12", "void": false, "amount": "202929.97"}
+{"entry": 58, "date": "1994-12-12", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Refund RMA-24538", "void": false, "amount": "-123844.84"}
+{"entry": 59, "date": "1994-12-18", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "", "void": false, "amount": "3789.84"}
+{"entry": 60, "date": "1994-12-31", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "", "void": false, "amount": "-1542.88"}
+{"entry": 61, "date": "1995-01-03", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Invoice 49717 part payment", "void": false, "amount": "4283.56"}
+{"entry": 62, "date": "1995-01-20", "account": "Revenue:Services", "currency": "USD", "memo": "Payroll 1995-01", "void": false, "amount": "3045.21"}
+{"entry": 63, "date": "1995-01-21", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "", "void": false, "amount": "4447.21"}
+{"entry": 64, "date": "1995-01-31", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "Accrual 1995-01", "void": false, "amount": "465165.72"}
+{"entry": 65, "date": "1995-02-01", "account": "Revenue:Services", "currency": "USD", "memo": "", "void": false, "amount": "2776021981.76"}
+{"entry": 66, "date": "1995-02-13", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "", "void": false, "amount": "4994.50"}
+{"entry": 67, "date": "1995-03-05", "account": "Revenue:Sales:US", "currency": "USD", "memo": "Invoice 1028 part payment", "void": false, "amount": "1065.95"}
+{"entry": 68, "date": "1995-03-15", "account": "Revenue:Sales:EU", "currency": "USD", "memo": "Ref: 45244: approved", "void": false, "amount": "-3242.83"}
+{"entry": 69, "date": "1995-03-18", "account": "Equity:Retained", "currency": "USD", "memo": "", "void": false, "amount": "-2451.54"}
+{"entry": 70, "date": "1995-04-02", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "Quarterly rent 1995-04", "void": false, "amount": "-2662.83"}
+{"entry": 71, "date": "1995-04-15", "account": "Revenue:Services", "currency": "USD", "memo": "PO: 13250", "void": false, "amount": "0.00"}
+{"entry": 72, "date": "1995-05-05", "account": "Revenue:Sales:US", "currency": "USD", "memo": "Payroll 1995-05", "void": false, "amount": "411495.15"}
+{"entry": 73, "date": "1995-05-08", "account": "Equity:Retained", "currency": "USD", "memo": "Ref: 9832: approved", "void": false, "amount": "3316.48"}
+{"entry": 74, "date": "1995-05-20", "account": "Revenue:Sales:US", "currency": "USD", "memo": "Payroll 1995-05", "void": false, "amount": "4026.00"}
+{"entry": 75, "date": "1995-05-29", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "PO: 95032", "void": false, "amount": "-2209.32"}
+{"entry": 76, "date": "1995-06-09", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "PO: 56939", "void": false, "amount": "1787.11"}
+{"entry": 77, "date": "1995-06-11", "account": "Expenses:Travel:Hotel", "currency": "USD", "memo": "Transfer ref 12596", "void": false, "amount": "242787.64"}
+{"entry": 78, "date": "1995-06-18", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Invoice 97439 part payment", "void": false, "amount": "-4324.83"}
+{"entry": 79, "date": "1995-06-28", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "VAT return 1995-06", "void": false, "amount": "2528.67"}
+{"entry": 80, "date": "1995-07-03", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "", "void": false, "amount": "320938.86"}
+{"entry": 81, "date": "1995-07-17", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "VAT return 1995-07", "void": false, "amount": "1229.28"}
+{"entry": 82, "date": "1995-07-18", "account": "Revenue:Sales:US", "currency": "USD", "memo": "Refund RMA-7257", "void": false, "amount": "4711.19"}
+{"entry": 83, "date": "1995-08-02", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "", "void": false, "amount": "-2828.98"}
+{"entry": 84, "date": "1995-08-12", "account": "Revenue:Sales:US", "currency": "USD", "memo": "", "void": false, "amount": "871251.53"}
+{"entry": 85, "date": "1995-08-19", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "Refund RMA-40159", "void": false, "amount": "3951.70"}
+{"entry": 86, "date": "1995-08-22", "account": "Expenses:Travel:Hotel", "currency": "USD", "memo": "Transfer ref 37313", "void": false, "amount": "50890.41"}
+{"entry": 87, "date": "1995-09-05", "account": "Expenses:Travel:Hotel", "currency": "USD", "memo": "", "void": false, "amount": "503686.96"}
+{"entry": 88, "date": "1995-09-16", "account": "Liabilities:Payables", "currency": "USD", "memo": "", "void": false, "amount": "2733.69"}
+{"entry": 89, "date": "1995-09-20", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "", "void": false, "amount": "121537.47"}
+{"entry": 90, "date": "1995-10-02", "account": "Revenue:Services", "currency": "USD", "memo": "Card settlement 31287", "void": false, "amount": "-4021.76"}
+{"entry": 91, "date": "1995-10-20", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "Transfer ref 11255", "void": false, "amount": "-2905.44"}
+{"entry": 92, "date": "1995-10-20", "account": "Assets:Receivables", "currency": "USD", "memo": "Card settlement 47688", "void": false, "amount": "-5654068140.46"}
+{"entry": 93, "date": "1995-11-09", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "Ref: 40834: approved", "void": false, "amount": "-246644.99"}
+{"entry": 94, "date": "1995-11-25", "account": "Revenue:Services", "currency": "USD", "memo": "", "void": false, "amount": "-690259.08"}
+{"entry": 95, "date": "1995-12-01", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "Transfer ref 10058", "void": false, "amount": "6632499852.58"}
+{"entry": 96, "date": "1995-12-19", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "VAT return 1995-12", "void": false, "amount": "568705.74"}
+{"entry": 97, "date": "1995-12-31", "account": "Equity:Retained", "currency": "USD", "memo": "Payroll 1995-12", "void": false, "amount": "2716.41"}
+{"entry": 98, "date": "1996-01-09", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "Invoice 89210 part payment", "void": false, "amount": "1191.02"}
+{"entry": 99, "date": "1996-01-20", "account": "Assets:Receivables", "currency": "USD", "memo": "Batch 1996-01: payroll", "void": false, "amount": "1424.33"}
+{"entry": 100, "date": "1996-01-25", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Quarterly rent 1996-01", "void": false, "amount": "1031006055.02"}
+{"entry": 101, "date": "1996-02-12", "account": "Liabilities:Tax:VAT", "currency": "USD", "memo": "Invoice 99318 part payment", "void": false, "amount": "3290.69"}
+{"entry": 102, "date": "1996-03-01", "account": "Expenses:Travel:Hotel", "currency": "USD", "memo": "Accrual 1996-03", "void": false, "amount": "-928.14"}
+{"entry": 103, "date": "1996-03-09", "account": "Liabilities:Payables", "currency": "USD", "memo": "Invoice 56116", "void": false, "amount": "-884442.71"}
+{"entry": 104, "date": "1996-03-23", "account": "Revenue:Services", "currency": "USD", "memo": "", "void": false, "amount": "2121.03"}
+{"entry": 105, "date": "1996-04-02", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "", "void": false, "amount": "1448.23"}
+{"entry": 106, "date": "1996-04-09", "account": "Revenue:Sales:EU", "currency": "USD", "memo": "VAT return 1996-04", "void": false, "amount": "1831.77"}
+{"entry": 107, "date": "1996-04-27", "account": "Equity:Retained", "currency": "USD", "memo": "Payroll 1996-04", "void": false, "amount": "79.50"}
+{"entry": 108, "date": "1996-05-12", "account": "Expenses:Office:Rent", "currency": "USD", "memo": "", "void": false, "amount": "-159938.45"}
+{"entry": 109, "date": "1996-05-29", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "Card settlement 19937", "void": false, "amount": "4640.70"}
+{"entry": 110, "date": "1996-06-16", "account": "Assets:Receivables", "currency": "USD", "memo": "PO: 69539", "void": false, "amount": "3985.09"}
+{"entry": 111, "date": "1996-07-05", "account": "Revenue:Sales:US", "currency": "USD", "memo": "Invoice 44750", "void": false, "amount": "363.70"}
+{"entry": 112, "date": "1996-07-06", "account": "Expenses:Office:Rent", "currency": "USD", "memo": "", "void": false, "amount": "-406742.10"}
+{"entry": 113, "date": "1996-07-25", "account": "Liabilities:Payables", "currency": "USD", "memo": "Invoice 63542", "void": false, "amount": "4484.70"}
+{"entry": 114, "date": "1996-08-13", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "Supplier credit note 12711", "void": false, "amount": "-3029.44"}
+{"entry": 115, "date": "1996-08-14", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Ref: 18673: approved", "void": false, "amount": "605.29"}
+{"entry": 116, "date": "1996-09-02", "account": "Liabilities:Payables", "currency": "USD", "memo": "", "void": false, "amount": "-309327.43"}
+{"entry": 117, "date": "1996-09-09", "account": "Expenses:Office:Rent", "currency": "USD", "memo": "", "void": false, "amount": "1747.50"}
+{"entry": 118, "date": "1996-09-12", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Ref: 73960: approved", "void": false, "amount": "148782.34"}
+{"entry": 119, "date": "1996-09-28", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "VAT return 1996-09", "void": false, "amount": "2432.20"}
+{"entry": 120, "date": "1996-09-29", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "Card settlement 50210", "void": false, "amount": "-682341.84"}
+{"entry": 121, "date": "1996-10-13", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Payroll 1996-10", "void": false, "amount": "-4082.81"}
+{"entry": 122, "date": "1996-10-23", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "", "void": false, "amount": "-889171.89"}
+{"entry": 123, "date": "1996-10-27", "account": "Expenses:Office:Rent", "currency": "USD", "memo": "Transfer ref 89856", "void": false, "amount": "3564.41"}
+{"entry": 124, "date": "1996-11-05", "account": "Revenue:Sales:EU", "currency": "USD", "memo": "Invoice 32774", "void": false, "amount": "-499353.40"}
+{"entry": 125, "date": "1996-11-07", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "", "void": false, "amount": "196.86"}
+{"entry": 126, "date": "1996-11-07", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "Accrual 1996-11", "void": false, "amount": "-3168.55"}
+{"entry": 127, "date": "1996-11-27", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "Accrual 1996-11", "void": false, "amount": "887489.87"}
+{"entry": 128, "date": "1996-12-05", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "", "void": false, "amount": "-288327.68"}
+{"entry": 129, "date": "1996-12-05", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Quarterly rent 1996-12", "void": false, "amount": "257.64"}
+{"entry": 130, "date": "1996-12-09", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Expense claim 18788", "void": false, "amount": "3527.54"}
+{"entry": 131, "date": "1996-12-23", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "Accrual 1996-12", "void": false, "amount": "559107.00"}
+{"entry": 132, "date": "1996-12-28", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "Invoice 70212", "void": false, "amount": "1392.08"}
+{"entry": 133, "date": "1997-01-07", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "Quarterly rent 1997-01", "void": false, "amount": "-690220.98"}
+{"entry": 134, "date": "1997-01-11", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 135, "date": "1997-01-31", "account": "Equity:Retained", "currency": "USD", "memo": "VAT return 1997-01", "void": false, "amount": "354246.47"}
+{"entry": 136, "date": "1997-02-05", "account": "Revenue:Sales:EU", "currency": "USD", "memo": "Payroll 1997-02", "void": false, "amount": "4899.90"}
+{"entry": 137, "date": "1997-02-19", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "VAT return 1997-02", "void": false, "amount": "2297.05"}
+{"entry": 138, "date": "1997-03-10", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "Invoice 40623 part payment", "void": false, "amount": "-92723.25"}
+{"entry": 139, "date": "1997-03-15", "account": "Expenses:Travel:Hotel", "currency": "USD", "memo": "Supplier credit note 78232", "void": false, "amount": "-3530.59"}
+{"entry": 140, "date": "1997-03-27", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "Invoice 79535", "void": false, "amount": "3134.13"}
+{"entry": 141, "date": "1997-04-01", "account": "Expenses:Payroll:Salaries", "currency": "USD", "memo": "", "void": false, "amount": "8475330758.07"}
+{"entry": 142, "date": "1997-04-05", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "Ref: 10869: approved", "void": false, "amount": "-3298.25"}
+{"entry": 143, "date": "1997-04-15", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Transfer ref 43517", "void": false, "amount": "-698281.54"}
+{"entry": 144, "date": "1997-04-19", "account": "Assets:Receivables", "currency": "USD", "memo": "Invoice 5701", "void": false, "amount": "6652419190.89"}
+{"entry": 145, "date": "1997-05-05", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "", "void": false, "amount": "-2499.27"}
+{"entry": 146, "date": "1997-05-09", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Invoice 44836", "void": false, "amount": "231.51"}
+{"entry": 147, "date": "1997-05-09", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "VAT return 1997-05", "void": false, "amount": "3528.84"}
+{"entry": 148, "date": "1997-05-19", "account": "Revenue:Services", "currency": "USD", "memo": "Invoice 43931 part payment", "void": false, "amount": "3468.87"}
+{"entry": 149, "date": "1997-05-29", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Ref: 55692: approved", "void": false, "amount": "-2691.21"}
+{"entry": 150, "date": "1997-06-17", "account": "Expenses:Payroll:Salaries", "currency": "USD", "memo": "Transfer ref 46929", "void": false, "amount": "3511.35"}
+{"entry": 151, "date": "1997-07-07", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Invoice 29254", "void": false, "amount": "2977.49"}
+{"entry": 152, "date": "1997-07-27", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "Accrual 1997-07", "void": false, "amount": "54801.84"}
+{"entry": 153, "date": "1997-08-14", "account": "Assets:Receivables", "currency": "USD", "memo": "Invoice 52917 part payment", "void": false, "amount": "1784.16"}
+{"entry": 154, "date": "1997-08-20", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "", "void": false, "amount": "-2786.40"}
+{"entry": 155, "date": "1997-09-03", "account": "Revenue:Sales:EU", "currency": "USD", "memo": "Payroll 1997-09", "void": false, "amount": "525.30"}
+{"entry": 156, "date": "1997-09-13", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "Invoice 62265", "void": false, "amount": "292512.98"}
+{"entry": 157, "date": "1997-09-24", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "", "void": false, "amount": "-378981.72"}
+{"entry": 158, "date": "1997-10-08", "account": "Equity:Retained", "currency": "USD", "memo": "Card settlement 37333", "void": false, "amount": "-342.59"}
+{"entry": 159, "date": "1997-10-13", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "Transfer ref 36909", "void": false, "amount": "4830470713.06"}
+{"entry": 160, "date": "1997-10-28", "account": "Equity:Retained", "currency": "USD", "memo": "Card settlement 69777", "void": false, "amount": "-9070436277.35"}
+{"entry": 161, "date": "1997-11-16", "account": "Revenue:Sales:US", "currency": "USD", "memo": "Refund RMA-15482", "void": false, "amount": "-8069024912.57"}
+{"entry": 162, "date": "1997-12-01", "account": "Revenue:Services", "currency": "USD", "memo": "Expense claim 35593", "void": false, "amount": "1610.29"}
+{"entry": 163, "date": "1997-12-06", "account": "Revenue:Sales:US", "currency": "USD", "memo": "Invoice 3388 part payment", "void": false, "amount": "-3290.50"}
+{"entry": 164, "date": "1997-12-25", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "", "void": false, "amount": "35997.54"}
+{"entry": 165, "date": "1998-01-12", "account": "Equity:Retained", "currency": "USD", "memo": "Ref: 75698: approved", "void": false, "amount": "-541.61"}
+{"entry": 166, "date": "1998-01-12", "account": "Liabilities:Tax:VAT", "currency": "USD", "memo": "Card settlement 8606", "void": false, "amount": "892323.01"}
+{"entry": 167, "date": "1998-01-31", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Batch 1998-01: payroll", "void": false, "amount": "1138.44"}

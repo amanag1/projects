@@ -1,0 +1,6 @@
+{"entry": 1, "date": "2053-11-12", "account": "Løn", "currency": "ISK", "memo": "", "void": false, "amount": "4237"}
+{"entry": 2, "date": "2053-11-22", "account": "Banque", "currency": "ISK", "memo": "", "void": false, "amount": "464"}
+{"entry": 3, "date": "2053-12-06", "account": "Cash", "currency": "ISK", "memo": "", "void": false, "amount": "743182"}
+{"entry": 4, "date": "2053-12-26", "account": "Cash", "currency": "ISK", "memo": "", "void": false, "amount": "-762742"}
+{"entry": 5, "date": "2054-01-14", "account": "Owner", "currency": "ISK", "memo": "Tips", "void": false, "amount": "-1052"}
+{"entry": 6, "date": "2054-02-03", "account": "Banque", "currency": "ISK", "memo": "", "void": false, "amount": "3481"}

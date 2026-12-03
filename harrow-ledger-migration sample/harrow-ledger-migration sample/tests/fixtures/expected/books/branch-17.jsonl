@@ -1,0 +1,5 @@
+{"entry": 1, "date": "2072-11-03", "account": "Bank", "currency": "SEK", "memo": "Wages", "void": true, "amount": "4777.07"}
+{"entry": 2, "date": "2072-11-15", "account": "Kasse", "currency": "SEK", "memo": "Kaffi", "void": true, "amount": "-4431902013.69"}
+{"entry": 3, "date": "2072-12-03", "account": "Sales", "currency": "SEK", "memo": "", "void": true, "amount": "-321455.62"}
+{"entry": 4, "date": "2072-12-10", "account": "Banque", "currency": "SEK", "memo": "Ref: 65100: approved", "void": true, "amount": "4749.07"}
+{"entry": 5, "date": "2072-12-16", "account": "Ventes:Comptoir", "currency": "SEK", "memo": "PO: 96976", "void": true, "amount": "2532830055.83"}

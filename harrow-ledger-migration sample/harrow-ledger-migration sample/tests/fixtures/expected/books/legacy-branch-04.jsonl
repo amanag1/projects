@@ -1,0 +1,15 @@
+{"entry": 1, "date": "1991-01-02", "account": "Sales:Home", "currency": "JPY", "memo": "", "void": true, "amount": "5091"}
+{"entry": 2, "date": "1991-01-13", "account": "Sales:Home", "currency": "GBP", "memo": "Petty cash – 01/91", "void": false, "amount": "-15985.58"}
+{"entry": 3, "date": "1991-01-20", "account": "Bank:Crédit Lyonnais", "currency": "FRF", "memo": "Bank chgs   01/91", "void": false, "amount": "10704.63"}
+{"entry": 4, "date": "1991-01-21", "account": "Frais généraux", "currency": "KWD", "memo": "“Rush” order 33527", "void": false, "amount": "865095.188"}
+{"entry": 5, "date": "1991-01-29", "account": "Bank:Crédit Lyonnais", "currency": "USD", "memo": "€ float top-up", "void": false, "amount": "-10346.11"}
+{"entry": 6, "date": "1991-02-06", "account": "Equity:Owner’s Capital", "currency": "JPY", "memo": "Zinsen Q1/91", "void": false, "amount": "4526"}
+{"entry": 7, "date": "1991-02-10", "account": "Sales:Home", "currency": "GBP", "memo": "Café Nero 83807", "void": false, "amount": "1164416.45"}
+{"entry": 8, "date": "1991-02-16", "account": "Bank:Crédit Lyonnais", "currency": "GBP", "memo": "", "void": false, "amount": "808220.33"}
+{"entry": 9, "date": "1991-02-21", "account": "Sales:Home", "currency": "GBP", "memo": "€ float top-up", "void": true, "amount": "-16892.36"}
+{"entry": 10, "date": "1991-02-26", "account": "Sales:Home", "currency": "GBP", "memo": "", "void": false, "amount": "-803321.09"}
+{"entry": 11, "date": "1991-03-10", "account": "Bank:Crédit Lyonnais", "currency": "GBP", "memo": "Bank chgs   03/91", "void": false, "amount": "14199.42"}
+{"entry": 12, "date": "1991-03-13", "account": "Equity:Owner’s Capital", "currency": "ITL", "memo": "Rückerstattung 18968", "void": false, "amount": "-1206"}
+{"entry": 13, "date": "1991-03-20", "account": "Sales:Home", "currency": "ITL", "memo": "BACS 17971", "void": false, "amount": "1004052"}
+{"entry": 14, "date": "1991-03-27", "account": "Sales:Home", "currency": "CHF", "memo": "Petty cash – 03/91", "void": false, "amount": "1067988.91"}
+{"entry": 15, "date": "1991-03-27", "account": "Bank:Crédit Lyonnais", "currency": "JPY", "memo": "Œuvre sociale 5862", "void": false, "amount": "-19204"}

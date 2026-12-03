@@ -1,0 +1,10 @@
+{"entry": 1, "date": "2069-12-31", "account": "Réserve €", "currency": "GBP", "memo": "Reçu n° 57471", "void": false, "amount": "999999999999.99"}
+{"entry": 2, "date": "1997-10-11", "account": "Sales:Home", "currency": "GBP", "memo": "", "void": false, "amount": "999999999999.99"}
+{"entry": 3, "date": "1997-10-15", "account": "Réserve €", "currency": "JPY", "memo": "Frais d’agence 7261", "void": false, "amount": "-999999999999"}
+{"entry": 4, "date": "2069-12-31", "account": "Sales:Home", "currency": "GBP", "memo": "Standing order 30454", "void": false, "amount": "-999999999999.99"}
+{"entry": 5, "date": "2069-12-31", "account": "Creditors", "currency": "KWD", "memo": "Zinsen Q4/97 – Festgeld 82209   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "-999999999999.999"}
+{"entry": 6, "date": "2069-12-31", "account": "Sales:Home", "currency": "KWD", "memo": "Zinsen Q4/97 – Festgeld 9273   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "999999999999.999"}
+{"entry": 7, "date": "1997-11-14", "account": "Creditors", "currency": "DEM", "memo": "Payment – ref 38522", "void": false, "amount": "-999999999999.99"}
+{"entry": 8, "date": "2069-12-31", "account": "Motor – Fleet", "currency": "ITL", "memo": "Stationery and postage 88693936", "void": false, "amount": "999999999999"}
+{"entry": 9, "date": "1997-12-01", "account": "Sales:Home", "currency": "GBP", "memo": "Stationery ----", "void": false, "amount": "999999999999.99"}
+{"entry": 10, "date": "2069-12-31", "account": "Motor – Fleet", "currency": "GBP", "memo": "Bank chgs   12/97", "void": false, "amount": "999999999999.99"}

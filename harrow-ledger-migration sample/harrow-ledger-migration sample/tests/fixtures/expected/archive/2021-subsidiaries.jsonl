@@ -1,0 +1,393 @@
+{"entry": 1, "date": "2021-01-06", "account": "Erlöse:Ausland", "currency": "SEK", "memo": "Corrected", "void": true, "amount": "220912.63"}
+{"entry": 2, "date": "2021-01-11", "account": "Ventas:España:Madrid", "currency": "INR", "memo": "交際費 70027", "void": true, "amount": "3158.20"}
+{"entry": 3, "date": "2021-01-11", "account": "Charges:Réceptions", "currency": "JPY", "memo": "Déjeuner client 74469", "void": true, "amount": "-517296955118"}
+{"entry": 4, "date": "2021-01-14", "account": "Aufwand:Löhne", "currency": "EUR", "memo": "", "void": false, "amount": "256075.37"}
+{"entry": 5, "date": "2021-01-14", "account": "Charges:Réceptions", "currency": "EUR", "memo": "交通費 539", "void": true, "amount": "-585101.10"}
+{"entry": 6, "date": "2021-01-14", "account": "Charges:Réceptions", "currency": "EUR", "memo": "交際費 539", "void": true, "amount": "638641.67"}
+{"entry": 7, "date": "2021-01-15", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "", "void": false, "amount": "-3062.02"}
+{"entry": 8, "date": "2021-01-16", "account": "Gjöld:Laun", "currency": "EUR", "memo": "Nómina 2021-01", "void": true, "amount": "-4871.50"}
+{"entry": 9, "date": "2021-01-16", "account": "Försäljning:Sverige", "currency": "EUR", "memo": "Übertrag 2021-01", "void": true, "amount": "945.37"}
+{"entry": 10, "date": "2021-01-21", "account": "Försäljning:Sverige", "currency": "ISK", "memo": "Überweisung 47524", "void": false, "amount": "-2314"}
+{"entry": 11, "date": "2021-01-21", "account": "Ventas:España:Málaga", "currency": "ISK", "memo": "Rechnung Nr. 61326", "void": false, "amount": "2600"}
+{"entry": 12, "date": "2021-01-21", "account": "Erlöse:Ausland", "currency": "ISK", "memo": "", "void": false, "amount": "749648"}
+{"entry": 13, "date": "2021-01-25", "account": "Charges:Déplacements:Hôtel", "currency": "SEK", "memo": "Nómina 2021-01", "void": false, "amount": "576911.67"}
+{"entry": 14, "date": "2021-01-28", "account": "経費:交際費", "currency": "SEK", "memo": "交際費 91314; enligt avtal; según contrato marco; enligt avtal; samkvæmt samningi; reversal of prior accrual; voir le détail en annexe; según contrato marco; voir le détail en annexe", "void": true, "amount": "-3128.37"}
+{"entry": 15, "date": "2021-02-01", "account": "売上:海外", "currency": "SEK", "memo": "", "void": false, "amount": "-2212.35"}
+{"entry": 16, "date": "2021-02-05", "account": "Aufwand:Büro:Miete", "currency": "SEK", "memo": "Übertrag 2021-02", "void": false, "amount": "4003.31"}
+{"entry": 17, "date": "2021-02-07", "account": "Ventas:España:Madrid", "currency": "SEK", "memo": "", "void": false, "amount": "-61042.82"}
+{"entry": 18, "date": "2021-02-09", "account": "Erlöse:Ausland", "currency": "SEK", "memo": "", "void": true, "amount": "-4130.12"}
+{"entry": 19, "date": "2021-02-11", "account": "Charges:Déplacements:Hôtel", "currency": "SEK", "memo": "", "void": false, "amount": "4927.48"}
+{"entry": 20, "date": "2021-02-12", "account": "Erlöse:Inland", "currency": "SEK", "memo": "請求書 44584; enligt avtal; enligt avtal; approved by the regional controller; samkvæmt samningi; includes late-payment interest; gemäß Rahmenvertrag; voir le détail en annexe", "void": true, "amount": "1189.24"}
+{"entry": 21, "date": "2021-02-17", "account": "Erlöse:Lizenzen", "currency": "SEK", "memo": "", "void": false, "amount": "1308.22"}
+{"entry": 22, "date": "2021-02-17", "account": "Charges:Réceptions", "currency": "EUR", "memo": "Rechnung Nr. 35779", "void": false, "amount": "-6796960624508.90"}
+{"entry": 23, "date": "2021-02-21", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "Dîner client 79767", "void": true, "amount": "4925.78"}
+{"entry": 24, "date": "2021-02-25", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "Frais de réception — séminaire 5346", "void": false, "amount": "3629.70"}
+{"entry": 25, "date": "2021-03-01", "account": "Kostnader:Resor", "currency": "EUR", "memo": "Übertrag 2021-03", "void": false, "amount": "4048.71"}
+{"entry": 26, "date": "2021-03-05", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "Réf : 7324", "void": false, "amount": "-2314.93"}
+{"entry": 27, "date": "2021-03-08", "account": "Erlöse:Inland", "currency": "JPY", "memo": "Endurgreiðsla 50831; 月末締め翌月払い; split across three cost centres; approved by the regional controller; approved by the regional controller; approved by the regional controller", "void": false, "amount": "-984"}
+{"entry": 28, "date": "2021-03-10", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "Rechnung Nr. 82267", "void": false, "amount": "822"}
+{"entry": 29, "date": "2021-03-10", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "交通費 484", "void": false, "amount": "2836"}
+{"entry": 30, "date": "2021-03-10", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "交際費 484", "void": false, "amount": "-623940"}
+{"entry": 31, "date": "2021-03-10", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "Nómina 2021-03", "void": false, "amount": "52674"}
+{"entry": 32, "date": "2021-03-01", "account": "売上:国内", "currency": "JPY", "memo": "Dîner client 14516", "void": true, "amount": "4491"}
+{"entry": 33, "date": "2021-03-10", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "", "void": false, "amount": "648"}
+{"entry": 34, "date": "2021-03-13", "account": "Kostnader:Resor", "currency": "JPY", "memo": "Überweisung 60393", "void": false, "amount": "-1458"}
+{"entry": 35, "date": "2021-03-17", "account": "Ventas:España:Málaga", "currency": "INR", "memo": "Dîner client 62396", "void": false, "amount": "4617.05"}
+{"entry": 36, "date": "2021-03-18", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "注文:12651:確定", "void": false, "amount": "0"}
+{"entry": 37, "date": "2021-03-18", "account": "売上:国内", "currency": "EUR", "memo": "請求書 19557; split across three cost centres; see attached schedule; gemäß Rahmenvertrag; includes late-payment interest; voir le détail en annexe; approved by the regional controller", "void": false, "amount": "-602974.40"}
+{"entry": 38, "date": "2021-03-22", "account": "Erlöse:Inland", "currency": "EUR", "memo": "", "void": true, "amount": "-71673.46"}
+{"entry": 39, "date": "2021-03-22", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "交通費 51080; samkvæmt samningi; includes late-payment interest; reversal of prior accrual; gemäß Rahmenvertrag; voir le détail en annexe; approved by the regional controller", "void": false, "amount": "6899565320.75"}
+{"entry": 40, "date": "2021-03-25", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "Faktura 84012 – Göteborg; reversal of prior accrual; según contrato marco; voir le détail en annexe; 月末締め翌月払い; según contrato marco; voir le détail en annexe", "void": false, "amount": "3596.61"}
+{"entry": 41, "date": "2021-03-27", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "Nómina 2021-03", "void": false, "amount": "-181877.90"}
+{"entry": 42, "date": "2021-03-30", "account": "Ventas:España:Madrid", "currency": "SEK", "memo": "Dîner client 19076", "void": false, "amount": "-2365198199.68"}
+{"entry": 43, "date": "2021-03-31", "account": "Aufwand:Löhne", "currency": "SEK", "memo": "", "void": false, "amount": "383.86"}
+{"entry": 44, "date": "2021-04-03", "account": "Erlöse:Inland", "currency": "ISK", "memo": "", "void": false, "amount": "-137"}
+{"entry": 45, "date": "2021-04-06", "account": "Försäljning:Sverige", "currency": "EUR", "memo": "Endurgreiðsla 59543", "void": false, "amount": "4218062111.70"}
+{"entry": 46, "date": "2021-04-07", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "請求書 49972", "void": false, "amount": "442.58"}
+{"entry": 47, "date": "2021-04-09", "account": "Kostnader:Resor", "currency": "EUR", "memo": "Endurgreiðsla 57144", "void": false, "amount": "-3582.92"}
+{"entry": 48, "date": "2021-04-13", "account": "Charges:Réceptions", "currency": "EUR", "memo": "Endurgreiðsla 62030", "void": false, "amount": "1407.94"}
+{"entry": 49, "date": "2021-04-13", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "", "void": false, "amount": "-487.44"}
+{"entry": 50, "date": "2021-04-14", "account": "Gjöld:Laun", "currency": "EUR", "memo": "Faktura 46131 – Göteborg", "void": false, "amount": "2206.95"}
+{"entry": 51, "date": "2021-04-14", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "Frais de réception — séminaire 45725", "void": false, "amount": "264035.67"}
+{"entry": 52, "date": "2021-04-14", "account": "経費:交通費", "currency": "JPY", "memo": "Rechnung Nr. 86214", "void": false, "amount": "1536"}
+{"entry": 53, "date": "2021-03-19", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "注文:15345:確定", "void": false, "amount": "3366"}
+{"entry": 54, "date": "2021-04-14", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "注文:31319:確定", "void": false, "amount": "938"}
+{"entry": 55, "date": "2021-03-05", "account": "Kostnader:Resor", "currency": "JPY", "memo": "", "void": true, "amount": "2166"}
+{"entry": 56, "date": "2021-03-07", "account": "Aufwand:Löhne", "currency": "JPY", "memo": "", "void": false, "amount": "1778"}
+{"entry": 57, "date": "2021-04-18", "account": "Gjöld:Laun", "currency": "JPY", "memo": "交通費 26855; samkvæmt samningi; includes late-payment interest; según contrato marco; reversal of prior accrual; voir le détail en annexe; split across three cost centres; gemäß Rahmenvertrag", "void": false, "amount": "-511729"}
+{"entry": 58, "date": "2021-04-19", "account": "Charges:Réceptions", "currency": "JPY", "memo": "Déjeuner client 54035", "void": true, "amount": "4175"}
+{"entry": 59, "date": "2021-04-24", "account": "経費:交際費", "currency": "JPY", "memo": "Frais de réception — séminaire 52608", "void": false, "amount": "-99"}
+{"entry": 60, "date": "2021-04-25", "account": "Charges:Réceptions", "currency": "JPY", "memo": "", "void": false, "amount": "2193"}
+{"entry": 61, "date": "2021-04-25", "account": "Charges:Réceptions", "currency": "JPY", "memo": "Prix réel 267", "void": false, "amount": "-396854177020"}
+{"entry": 62, "date": "2021-04-25", "account": "Charges:Réceptions", "currency": "JPY", "memo": "Prix rêvé 267", "void": false, "amount": "834294908695"}
+{"entry": 63, "date": "2021-04-28", "account": "Försäljning:Sverige", "currency": "JPY", "memo": "Factura nº 1937", "void": true, "amount": "-1841"}
+{"entry": 64, "date": "2021-05-03", "account": "売上:海外", "currency": "JPY", "memo": "Rechnung Nr. 70215", "void": false, "amount": "-667008"}
+{"entry": 65, "date": "2021-05-03", "account": "Kostnader:Resor", "currency": "INR", "memo": "", "void": true, "amount": "270238.46"}
+{"entry": 66, "date": "2021-05-06", "account": "Charges:Déplacements:Train", "currency": "INR", "memo": "Frais de réception — séminaire 86586", "void": false, "amount": "-4179.53"}
+{"entry": 67, "date": "2021-05-06", "account": "Charges:Déplacements:Train", "currency": "INR", "memo": "Factura nº 31155", "void": false, "amount": "-742846.69"}
+{"entry": 68, "date": "2021-05-09", "account": "Ventas:España:Málaga", "currency": "INR", "memo": "Factura nº 26539", "void": false, "amount": "1883.22"}
+{"entry": 69, "date": "2021-05-09", "account": "売上:海外", "currency": "INR", "memo": "Endurgreiðsla 13120", "void": false, "amount": "3781.47"}
+{"entry": 70, "date": "2021-05-12", "account": "Charges:Réceptions", "currency": "INR", "memo": "注文:8811:確定; samkvæmt samningi; según contrato marco; enligt avtal; split across three cost centres; reversal of prior accrual; gemäß Rahmenvertrag; 月末締め翌月払い", "void": false, "amount": "531799.68"}
+{"entry": 71, "date": "2021-04-16", "account": "Ventas:España:Málaga", "currency": "INR", "memo": "Factura nº 74672; 月末締め翌月払い; includes late-payment interest; voir le détail en annexe; per the agreement signed on site; see attached schedule; según contrato marco", "void": false, "amount": "-2478.55"}
+{"entry": 72, "date": "2021-05-14", "account": "Erlöse:Ausland", "currency": "ISK", "memo": "Dîner client 37644", "void": false, "amount": "-2351"}
+{"entry": 73, "date": "2021-05-14", "account": "Charges:Déplacements:Train", "currency": "ISK", "memo": "", "void": false, "amount": "3717"}
+{"entry": 74, "date": "2021-05-14", "account": "Charges:Déplacements:Hôtel", "currency": "ISK", "memo": "Réf : 35646", "void": false, "amount": "0"}
+{"entry": 75, "date": "2021-05-16", "account": "Aufwand:Löhne", "currency": "ISK", "memo": "Frais de réception — séminaire 67336; reversal of prior accrual; enligt avtal; approved by the regional controller; según contrato marco; según contrato marco; según contrato marco", "void": false, "amount": "130152681048"}
+{"entry": 76, "date": "2021-05-16", "account": "Erlöse:Ausland", "currency": "ISK", "memo": "Reikningur 91754", "void": true, "amount": "-1408"}
+{"entry": 77, "date": "2021-04-29", "account": "経費:交通費", "currency": "ISK", "memo": "Dîner client 99835", "void": false, "amount": "-1615"}
+{"entry": 78, "date": "2021-05-13", "account": "Ventas:España:Málaga", "currency": "ISK", "memo": "Déjeuner client 77477; includes late-payment interest; approved by the regional controller; 月末締め翌月払い; see attached schedule; voir le détail en annexe; gemäß Rahmenvertrag", "void": false, "amount": "2998"}
+{"entry": 79, "date": "2021-05-19", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "Réf : 13225", "void": false, "amount": "-627882.24"}
+{"entry": 80, "date": "2021-05-23", "account": "Kostnader:Resor", "currency": "EUR", "memo": "Nómina 2021-05", "void": false, "amount": "278093.82"}
+{"entry": 81, "date": "2021-05-26", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "", "void": true, "amount": "711968.80"}
+{"entry": 82, "date": "2021-05-26", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "Überweisung 58318; split across three cost centres; per the agreement signed on site; según contrato marco; enligt avtal; según contrato marco; gemäß Rahmenvertrag", "void": true, "amount": "356.70"}
+{"entry": 83, "date": "2021-05-31", "account": "Charges:Réceptions", "currency": "EUR", "memo": "", "void": false, "amount": "1177.13"}
+{"entry": 84, "date": "2021-06-03", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "注文:62777:確定; según contrato marco; per the agreement signed on site; split across three cost centres; per the agreement signed on site; split across three cost centres", "void": false, "amount": "-3628.60"}
+{"entry": 85, "date": "2021-06-04", "account": "経費:交際費", "currency": "ISK", "memo": "Reikningur 49779", "void": true, "amount": "2143"}
+{"entry": 86, "date": "2021-06-08", "account": "Erlöse:Ausland", "currency": "ISK", "memo": "", "void": false, "amount": "3207"}
+{"entry": 87, "date": "2021-06-09", "account": "Gjöld:Laun", "currency": "ISK", "memo": "Factura nº 18942", "void": false, "amount": "3182"}
+{"entry": 88, "date": "2021-06-12", "account": "Försäljning:Sverige", "currency": "ISK", "memo": "Factura nº 11522", "void": false, "amount": "-688971"}
+{"entry": 89, "date": "2021-06-12", "account": "売上:国内", "currency": "ISK", "memo": "Frais de réception — séminaire 49753", "void": false, "amount": "1946"}
+{"entry": 90, "date": "2021-06-03", "account": "Ventas:España:Málaga", "currency": "ISK", "memo": "Réf : 98738", "void": false, "amount": "-828"}
+{"entry": 91, "date": "2021-06-14", "account": "経費:交際費", "currency": "ISK", "memo": "", "void": false, "amount": "97849"}
+{"entry": 92, "date": "2021-06-19", "account": "Erlöse:Ausland", "currency": "ISK", "memo": "", "void": false, "amount": "27893"}
+{"entry": 93, "date": "2021-06-21", "account": "Charges:Déplacements:Hôtel", "currency": "ISK", "memo": "", "void": false, "amount": "-2431508192735"}
+{"entry": 94, "date": "2021-06-21", "account": "Charges:Déplacements:Hôtel", "currency": "ISK", "memo": "Déjeuner client 599", "void": false, "amount": "0"}
+{"entry": 95, "date": "2021-06-21", "account": "Charges:Déplacements:Hôtel", "currency": "ISK", "memo": "Dîner client 599", "void": true, "amount": "-721"}
+{"entry": 96, "date": "2021-06-25", "account": "Försäljning:Sverige", "currency": "ISK", "memo": "Facture n° 17400", "void": false, "amount": "-594751982791"}
+{"entry": 97, "date": "2021-06-27", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "Faktura 19202 – Göteborg", "void": false, "amount": "2706.93"}
+{"entry": 98, "date": "2021-06-28", "account": "Kostnader:Resor", "currency": "SEK", "memo": "交際費 49296", "void": false, "amount": "-374670.37"}
+{"entry": 99, "date": "2021-06-29", "account": "Erlöse:Inland", "currency": "SEK", "memo": "注文:95723:確定", "void": false, "amount": "-2018.65"}
+{"entry": 100, "date": "2021-07-04", "account": "Erlöse:Inland", "currency": "SEK", "memo": "Rechnung Nr. 69012", "void": false, "amount": "316.29"}
+{"entry": 101, "date": "2021-05-30", "account": "Gjöld:Laun", "currency": "SEK", "memo": "Nómina 2021-05", "void": false, "amount": "-3429.78"}
+{"entry": 102, "date": "2021-07-04", "account": "Aufwand:Löhne", "currency": "SEK", "memo": "Rechnung Nr. 51548", "void": false, "amount": "341531.69"}
+{"entry": 103, "date": "2021-07-08", "account": "Charges:Réceptions", "currency": "SEK", "memo": "", "void": false, "amount": "2345.86"}
+{"entry": 104, "date": "2021-07-08", "account": "Erlöse:Ausland", "currency": "SEK", "memo": "", "void": false, "amount": "1711.14"}
+{"entry": 105, "date": "2021-07-10", "account": "Aufwand:Büro:Miete", "currency": "SEK", "memo": "Frais de réception — séminaire 5497", "void": true, "amount": "122605.92"}
+{"entry": 106, "date": "2021-07-12", "account": "Aufwand:Büro:Bedarf", "currency": "SEK", "memo": "Reikningur 5176; approved by the regional controller; see attached schedule; see attached schedule; enligt avtal; enligt avtal; split across three cost centres; samkvæmt samningi; samkvæmt samningi", "void": false, "amount": "101.50"}
+{"entry": 107, "date": "2021-07-13", "account": "Erlöse:Ausland", "currency": "SEK", "memo": "Reikningur 8881", "void": false, "amount": "1017996452.54"}
+{"entry": 108, "date": "2021-07-16", "account": "経費:交際費", "currency": "SEK", "memo": "Übertrag 2021-07; voir le détail en annexe; voir le détail en annexe; samkvæmt samningi; según contrato marco; gemäß Rahmenvertrag; split across three cost centres", "void": false, "amount": "1277.19"}
+{"entry": 109, "date": "2021-07-18", "account": "Försäljning:Sverige", "currency": "SEK", "memo": "", "void": false, "amount": "-200891.42"}
+{"entry": 110, "date": "2021-06-24", "account": "Ventas:España:Málaga", "currency": "SEK", "memo": "注文:30186:確定", "void": false, "amount": "140350.98"}
+{"entry": 111, "date": "2021-06-21", "account": "Charges:Déplacements:Hôtel", "currency": "SEK", "memo": "Endurgreiðsla 58823", "void": false, "amount": "2548.70"}
+{"entry": 112, "date": "2021-07-23", "account": "Kostnader:Resor", "currency": "SEK", "memo": "注文:44087:確定; enligt avtal; voir le détail en annexe; see attached schedule; gemäß Rahmenvertrag; samkvæmt samningi; 月末締め翌月払い; según contrato marco; según contrato marco", "void": true, "amount": "3715.88"}
+{"entry": 113, "date": "2021-07-23", "account": "Gjöld:Laun", "currency": "SEK", "memo": "Dîner client 46901", "void": false, "amount": "-390215.83"}
+{"entry": 114, "date": "2021-06-20", "account": "Tekjur:Sala:Ísland", "currency": "SEK", "memo": "Faktura 44032 – Göteborg", "void": false, "amount": "0.00"}
+{"entry": 115, "date": "2021-07-28", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "Déjeuner client 57071", "void": false, "amount": "317827"}
+{"entry": 116, "date": "2021-07-28", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "", "void": false, "amount": "743656"}
+{"entry": 117, "date": "2021-06-26", "account": "Kostnader:Resor", "currency": "JPY", "memo": "交際費 95799", "void": false, "amount": "-480760786444"}
+{"entry": 118, "date": "2021-08-01", "account": "売上:海外", "currency": "JPY", "memo": "Dîner client 85645", "void": false, "amount": "4000"}
+{"entry": 119, "date": "2021-08-01", "account": "Aufwand:Löhne", "currency": "JPY", "memo": "", "void": true, "amount": "-739942"}
+{"entry": 120, "date": "2021-08-01", "account": "売上:国内", "currency": "JPY", "memo": "交通費 98954", "void": false, "amount": "-776"}
+{"entry": 121, "date": "2021-08-04", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "Überweisung 90533", "void": false, "amount": "189992"}
+{"entry": 122, "date": "2021-08-09", "account": "Kostnader:Resor", "currency": "JPY", "memo": "Faktura 11257 – Göteborg", "void": false, "amount": "221823"}
+{"entry": 123, "date": "2021-08-14", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "Überweisung 21045", "void": false, "amount": "665815"}
+{"entry": 124, "date": "2021-08-15", "account": "Erlöse:Inland", "currency": "JPY", "memo": "", "void": false, "amount": "3293"}
+{"entry": 125, "date": "2021-08-15", "account": "Erlöse:Inland", "currency": "JPY", "memo": "交通費 995", "void": true, "amount": "-3641"}
+{"entry": 126, "date": "2021-08-15", "account": "Erlöse:Inland", "currency": "JPY", "memo": "交際費 995", "void": false, "amount": "2294"}
+{"entry": 127, "date": "2021-08-15", "account": "Erlöse:Ausland", "currency": "ISK", "memo": "Dîner client 94705", "void": false, "amount": "231418"}
+{"entry": 128, "date": "2021-08-15", "account": "経費:交際費", "currency": "ISK", "memo": "注文:7506:確定", "void": false, "amount": "-569859"}
+{"entry": 129, "date": "2021-08-15", "account": "Charges:Déplacements:Hôtel", "currency": "SEK", "memo": "Rechnung Nr. 21656", "void": false, "amount": "8464539391.71"}
+{"entry": 130, "date": "2021-08-01", "account": "Gjöld:Laun", "currency": "SEK", "memo": "交際費 38766", "void": false, "amount": "2845.41"}
+{"entry": 131, "date": "2021-08-18", "account": "Ventas:España:Málaga", "currency": "SEK", "memo": "Nómina 2021-08", "void": false, "amount": "1764.52"}
+{"entry": 132, "date": "2021-08-19", "account": "Ventas:España:Madrid", "currency": "SEK", "memo": "Dîner client 26265", "void": false, "amount": "1541.24"}
+{"entry": 133, "date": "2021-08-22", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "Übertrag 2021-08", "void": false, "amount": "679178"}
+{"entry": 134, "date": "2021-08-22", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "交際費 37067", "void": false, "amount": "428975"}
+{"entry": 135, "date": "2021-08-22", "account": "経費:交際費", "currency": "JPY", "memo": "Rechnung Nr. 87330", "void": true, "amount": "0"}
+{"entry": 136, "date": "2021-08-22", "account": "Charges:Déplacements:Hôtel", "currency": "INR", "memo": "", "void": false, "amount": "229688.30"}
+{"entry": 137, "date": "2021-08-25", "account": "Charges:Déplacements:Train", "currency": "INR", "memo": "Factura nº 61965", "void": false, "amount": "-2493.48"}
+{"entry": 138, "date": "2021-08-25", "account": "Aufwand:Löhne", "currency": "INR", "memo": "Déjeuner client 66670", "void": false, "amount": "-649.28"}
+{"entry": 139, "date": "2021-08-29", "account": "Charges:Réceptions", "currency": "INR", "memo": "Übertrag 2021-08", "void": false, "amount": "722700.37"}
+{"entry": 140, "date": "2021-09-03", "account": "Kostnader:Resor", "currency": "INR", "memo": "Endurgreiðsla 23123", "void": false, "amount": "-2469.25"}
+{"entry": 141, "date": "2021-09-03", "account": "Försäljning:Sverige", "currency": "INR", "memo": "Factura nº 26739", "void": false, "amount": "2166299611.90"}
+{"entry": 142, "date": "2021-09-03", "account": "経費:交通費", "currency": "JPY", "memo": "", "void": false, "amount": "-333349"}
+{"entry": 143, "date": "2021-09-04", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "Faktura 25144 – Göteborg", "void": false, "amount": "-4336"}
+{"entry": 144, "date": "2021-09-04", "account": "Försäljning:Sverige", "currency": "EUR", "memo": "Nómina 2021-09", "void": false, "amount": "264988977.68"}
+{"entry": 145, "date": "2021-09-08", "account": "Aufwand:Büro:Bedarf", "currency": "JPY", "memo": "Nómina 2021-09", "void": false, "amount": "895234"}
+{"entry": 146, "date": "2021-08-23", "account": "Charges:Réceptions", "currency": "JPY", "memo": "Déjeuner client 93817", "void": false, "amount": "-704437"}
+{"entry": 147, "date": "2021-09-08", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "", "void": false, "amount": "-131599"}
+{"entry": 148, "date": "2021-09-01", "account": "経費:交通費", "currency": "JPY", "memo": "Facture n° 89603", "void": false, "amount": "-780603"}
+{"entry": 149, "date": "2021-09-10", "account": "Erlöse:Ausland", "currency": "SEK", "memo": "", "void": false, "amount": "8127207424404.48"}
+{"entry": 150, "date": "2021-09-14", "account": "売上:海外", "currency": "EUR", "memo": "注文:51120:確定; split across three cost centres; per the agreement signed on site; split across three cost centres; split across three cost centres; samkvæmt samningi", "void": false, "amount": "896880.59"}
+{"entry": 151, "date": "2021-08-28", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "Facture n° 41693", "void": false, "amount": "-4208.41"}
+{"entry": 152, "date": "2021-09-19", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "", "void": false, "amount": "222339.57"}
+{"entry": 153, "date": "2021-09-16", "account": "Försäljning:Sverige", "currency": "EUR", "memo": "Überweisung 86359; includes late-payment interest; gemäß Rahmenvertrag; voir le détail en annexe; per the agreement signed on site; includes late-payment interest; voir le détail en annexe", "void": false, "amount": "-6369394184.49"}
+{"entry": 154, "date": "2021-09-19", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "Überweisung 63914; per the agreement signed on site; per the agreement signed on site; samkvæmt samningi; per the agreement signed on site; gemäß Rahmenvertrag; 月末締め翌月払い", "void": false, "amount": "-869181.71"}
+{"entry": 155, "date": "2021-09-23", "account": "Aufwand:Löhne", "currency": "EUR", "memo": "Déjeuner client 61951", "void": true, "amount": "-328.29"}
+{"entry": 156, "date": "2021-09-13", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "Nómina 2021-09", "void": false, "amount": "-1439.76"}
+{"entry": 157, "date": "2021-09-21", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "Frais de réception — séminaire 30041; enligt avtal; see attached schedule; 月末締め翌月払い; reversal of prior accrual; samkvæmt samningi; includes late-payment interest", "void": false, "amount": "4326.68"}
+{"entry": 158, "date": "2021-08-25", "account": "Aufwand:Löhne", "currency": "EUR", "memo": "Dîner client 58651", "void": false, "amount": "-620399.67"}
+{"entry": 159, "date": "2021-08-25", "account": "経費:交際費", "currency": "EUR", "memo": "Factura nº 92097; voir le détail en annexe; voir le détail en annexe; gemäß Rahmenvertrag; 月末締め翌月払い; voir le détail en annexe; includes late-payment interest", "void": false, "amount": "-4829.31"}
+{"entry": 160, "date": "2021-09-23", "account": "経費:交通費", "currency": "INR", "memo": "Endurgreiðsla 53422; samkvæmt samningi; voir le détail en annexe; enligt avtal; según contrato marco; 月末締め翌月払い; see attached schedule; per the agreement signed on site", "void": false, "amount": "-265.12"}
+{"entry": 161, "date": "2021-09-24", "account": "Kostnader:Resor", "currency": "INR", "memo": "Endurgreiðsla 83653; approved by the regional controller; samkvæmt samningi; split across three cost centres; see attached schedule; see attached schedule; 月末締め翌月払い", "void": false, "amount": "4623.66"}
+{"entry": 162, "date": "2021-09-24", "account": "Kostnader:Resor", "currency": "INR", "memo": "Déjeuner client 704", "void": false, "amount": "8201588563.77"}
+{"entry": 163, "date": "2021-09-24", "account": "Kostnader:Resor", "currency": "INR", "memo": "Dîner client 704", "void": false, "amount": "3638.93"}
+{"entry": 164, "date": "2021-09-25", "account": "Erlöse:Ausland", "currency": "INR", "memo": "", "void": false, "amount": "706.02"}
+{"entry": 165, "date": "2021-09-27", "account": "Ventas:España:Madrid", "currency": "INR", "memo": "Rechnung Nr. 97547; includes late-payment interest; see attached schedule; includes late-payment interest; según contrato marco; per the agreement signed on site; reversal of prior accrual", "void": false, "amount": "190.75"}
+{"entry": 166, "date": "2021-10-01", "account": "Ventas:España:Madrid", "currency": "ISK", "memo": "交際費 84661", "void": false, "amount": "582515728272"}
+{"entry": 167, "date": "2021-10-01", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "", "void": false, "amount": "6337272384883"}
+{"entry": 168, "date": "2021-10-01", "account": "売上:海外", "currency": "SEK", "memo": "Reikningur 24879", "void": false, "amount": "3104.57"}
+{"entry": 169, "date": "2021-10-02", "account": "売上:海外", "currency": "SEK", "memo": "Endurgreiðsla 69778", "void": false, "amount": "-2303.46"}
+{"entry": 170, "date": "2021-10-03", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "Rechnung Nr. 38464", "void": false, "amount": "-754888.82"}
+{"entry": 171, "date": "2021-10-03", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "Facture n° 94039", "void": true, "amount": "-533054.35"}
+{"entry": 172, "date": "2021-10-05", "account": "Erlöse:Inland", "currency": "EUR", "memo": "", "void": false, "amount": "-2204.71"}
+{"entry": 173, "date": "2021-10-09", "account": "Kostnader:Resor", "currency": "SEK", "memo": "Déjeuner client 76684", "void": false, "amount": "-4437.35"}
+{"entry": 174, "date": "2021-10-12", "account": "経費:交際費", "currency": "SEK", "memo": "Reikningur 10637", "void": false, "amount": "347668.56"}
+{"entry": 175, "date": "2021-10-12", "account": "Charges:Déplacements:Train", "currency": "SEK", "memo": "", "void": false, "amount": "71.25"}
+{"entry": 176, "date": "2021-10-12", "account": "Aufwand:Büro:Bedarf", "currency": "SEK", "memo": "Überweisung 34209", "void": true, "amount": "83340.05"}
+{"entry": 177, "date": "2021-10-12", "account": "Kostnader:Resor", "currency": "SEK", "memo": "Reikningur 29459", "void": false, "amount": "4948.14"}
+{"entry": 178, "date": "2021-09-16", "account": "Kostnader:Resor", "currency": "SEK", "memo": "Rechnung Nr. 39368", "void": false, "amount": "-4014.20"}
+{"entry": 179, "date": "2021-10-16", "account": "Ventas:España:Madrid", "currency": "ISK", "memo": "注文:91292:確定", "void": false, "amount": "-3589"}
+{"entry": 180, "date": "2021-10-18", "account": "Ventas:España:Málaga", "currency": "INR", "memo": "注文:3284:確定", "void": false, "amount": "0.00"}
+{"entry": 181, "date": "2021-09-25", "account": "Gjöld:Laun", "currency": "EUR", "memo": "", "void": false, "amount": "524124.84"}
+{"entry": 182, "date": "2021-10-18", "account": "売上:海外", "currency": "EUR", "memo": "Corrected", "void": false, "amount": "3627.93"}
+{"entry": 183, "date": "2021-10-20", "account": "Försäljning:Sverige", "currency": "EUR", "memo": "Factura nº 87545", "void": false, "amount": "-1032.29"}
+{"entry": 184, "date": "2021-10-25", "account": "Erlöse:Inland", "currency": "INR", "memo": "Déjeuner client 96248; see attached schedule; enligt avtal; split across three cost centres; gemäß Rahmenvertrag; approved by the regional controller; see attached schedule", "void": false, "amount": "246791.41"}
+{"entry": 185, "date": "2021-10-27", "account": "Charges:Réceptions", "currency": "JPY", "memo": "交通費 83788", "void": false, "amount": "430092"}
+{"entry": 186, "date": "2021-10-29", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "Déjeuner client 71050", "void": false, "amount": "581626.66"}
+{"entry": 187, "date": "2021-10-17", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "Réf : 18960", "void": false, "amount": "-4000.63"}
+{"entry": 188, "date": "2021-10-29", "account": "Kostnader:Resor", "currency": "EUR", "memo": "Dîner client 59037", "void": false, "amount": "2387.15"}
+{"entry": 189, "date": "2021-11-01", "account": "Erlöse:Ausland", "currency": "EUR", "memo": "", "void": false, "amount": "-239.23"}
+{"entry": 190, "date": "2021-11-01", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "Frais de réception — séminaire 8571", "void": false, "amount": "-4921.59"}
+{"entry": 191, "date": "2021-11-01", "account": "Ventas:España:Madrid", "currency": "ISK", "memo": "", "void": false, "amount": "510555"}
+{"entry": 192, "date": "2021-11-06", "account": "Försäljning:Sverige", "currency": "ISK", "memo": "請求書 1563", "void": false, "amount": "164011240446"}
+{"entry": 193, "date": "2021-11-07", "account": "Tekjur:Sala:Ísland", "currency": "ISK", "memo": "Nómina 2021-11", "void": false, "amount": "353562"}
+{"entry": 194, "date": "2021-10-13", "account": "売上:海外", "currency": "INR", "memo": "Endurgreiðsla 94464", "void": false, "amount": "3371.20"}
+{"entry": 195, "date": "2021-11-07", "account": "経費:交際費", "currency": "INR", "memo": "交際費 33200", "void": false, "amount": "-816687.65"}
+{"entry": 196, "date": "2021-11-09", "account": "Charges:Réceptions", "currency": "INR", "memo": "交際費 88438", "void": true, "amount": "1835.09"}
+{"entry": 197, "date": "2021-11-11", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "Übertrag 2021-11", "void": false, "amount": "-2240.26"}
+{"entry": 198, "date": "2021-11-15", "account": "Ventas:España:Málaga", "currency": "EUR", "memo": "Rechnung Nr. 91921; approved by the regional controller; reversal of prior accrual; 月末締め翌月払い; see attached schedule; enligt avtal; voir le détail en annexe", "void": false, "amount": "3248.57"}
+{"entry": 199, "date": "2021-10-27", "account": "Kostnader:Resor", "currency": "EUR", "memo": "Dîner client 47723", "void": false, "amount": "446018.59"}
+{"entry": 200, "date": "2021-11-19", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "Déjeuner client 70454", "void": false, "amount": "5947104629.14"}
+{"entry": 201, "date": "2021-11-24", "account": "Aufwand:Büro:Bedarf", "currency": "JPY", "memo": "", "void": false, "amount": "276300"}
+{"entry": 202, "date": "2021-11-28", "account": "Ventas:España:Madrid", "currency": "INR", "memo": "Überweisung 93781", "void": false, "amount": "-4548.35"}
+{"entry": 203, "date": "2021-11-28", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "Rechnung Nr. 31576", "void": false, "amount": "385373.07"}
+{"entry": 204, "date": "2021-12-03", "account": "Erlöse:Ausland", "currency": "ISK", "memo": "Frais de réception — séminaire 10591", "void": false, "amount": "2033"}
+{"entry": 205, "date": "2021-11-15", "account": "経費:交際費", "currency": "ISK", "memo": "Reikningur 68612", "void": false, "amount": "-4982"}
+{"entry": 206, "date": "2021-12-05", "account": "経費:交通費", "currency": "ISK", "memo": "Endurgreiðsla 63657; includes late-payment interest; samkvæmt samningi; includes late-payment interest; split across three cost centres; 月末締め翌月払い; split across three cost centres", "void": false, "amount": "588"}
+{"entry": 207, "date": "2021-12-08", "account": "Försäljning:Sverige", "currency": "ISK", "memo": "Nómina 2021-12", "void": false, "amount": "462"}
+{"entry": 208, "date": "2021-12-13", "account": "Försäljning:Sverige", "currency": "SEK", "memo": "Rechnung Nr. 19323", "void": false, "amount": "-3832.75"}
+{"entry": 209, "date": "2021-12-13", "account": "Erlöse:Ausland", "currency": "SEK", "memo": "Nómina 2021-12; gemäß Rahmenvertrag; 月末締め翌月払い; voir le détail en annexe; 月末締め翌月払い; enligt avtal; per the agreement signed on site; reversal of prior accrual", "void": false, "amount": "370876.64"}
+{"entry": 210, "date": "2021-12-15", "account": "Aufwand:Büro:Bedarf", "currency": "JPY", "memo": "", "void": false, "amount": "-604551"}
+{"entry": 211, "date": "2021-12-15", "account": "Aufwand:Löhne", "currency": "JPY", "memo": "Frais de réception — séminaire 12975", "void": false, "amount": "4896"}
+{"entry": 212, "date": "2021-12-19", "account": "経費:交際費", "currency": "JPY", "memo": "Rechnung Nr. 20366", "void": false, "amount": "481022"}
+{"entry": 213, "date": "2021-12-24", "account": "売上:海外", "currency": "ISK", "memo": "Überweisung 51696", "void": false, "amount": "809357"}
+{"entry": 214, "date": "2021-12-29", "account": "Gjöld:Laun", "currency": "ISK", "memo": "", "void": false, "amount": "444"}
+{"entry": 215, "date": "2021-12-29", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "", "void": false, "amount": "-810.20"}
+{"entry": 216, "date": "2021-12-29", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "交通費 56637", "void": false, "amount": "-94695.50"}
+{"entry": 217, "date": "2022-01-03", "account": "Gjöld:Laun", "currency": "ISK", "memo": "Reikningur 12698", "void": false, "amount": "-204439"}
+{"entry": 218, "date": "2021-11-24", "account": "Ventas:España:Madrid", "currency": "INR", "memo": "", "void": false, "amount": "1076.72"}
+{"entry": 219, "date": "2022-01-03", "account": "Kostnader:Resor", "currency": "INR", "memo": "交際費 71302", "void": false, "amount": "2512.96"}
+{"entry": 220, "date": "2022-01-03", "account": "Charges:Réceptions", "currency": "JPY", "memo": "Nómina 2022-01", "void": false, "amount": "-703382243520"}
+{"entry": 221, "date": "2022-01-06", "account": "経費:交際費", "currency": "JPY", "memo": "", "void": false, "amount": "2341"}
+{"entry": 222, "date": "2022-01-07", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "Überweisung 35640", "void": false, "amount": "312916.33"}
+{"entry": 223, "date": "2022-01-10", "account": "Erlöse:Ausland", "currency": "ISK", "memo": "Reikningur 15584", "void": false, "amount": "284761507662"}
+{"entry": 224, "date": "2022-01-10", "account": "Gjöld:Laun", "currency": "ISK", "memo": "交際費 52474", "void": false, "amount": "890"}
+{"entry": 225, "date": "2022-01-10", "account": "Ventas:España:Madrid", "currency": "SEK", "memo": "交通費 69920", "void": false, "amount": "225.91"}
+{"entry": 226, "date": "2022-01-10", "account": "売上:海外", "currency": "ISK", "memo": "交際費 25691", "void": false, "amount": "118503"}
+{"entry": 227, "date": "2022-01-10", "account": "売上:海外", "currency": "ISK", "memo": "Déjeuner client 284", "void": false, "amount": "-152"}
+{"entry": 228, "date": "2022-01-10", "account": "売上:海外", "currency": "ISK", "memo": "Dîner client 284", "void": false, "amount": "2130"}
+{"entry": 229, "date": "2021-12-29", "account": "Aufwand:Büro:Miete", "currency": "ISK", "memo": "Déjeuner client 68108", "void": false, "amount": "1055"}
+{"entry": 230, "date": "2022-01-10", "account": "Aufwand:Büro:Bedarf", "currency": "ISK", "memo": "Factura nº 5843; voir le détail en annexe; split across three cost centres; gemäß Rahmenvertrag; split across three cost centres; enligt avtal; voir le détail en annexe; según contrato marco", "void": false, "amount": "3949"}
+{"entry": 231, "date": "2022-01-12", "account": "売上:海外", "currency": "JPY", "memo": "Überweisung 36737", "void": false, "amount": "-2813"}
+{"entry": 232, "date": "2022-01-15", "account": "Försäljning:Sverige", "currency": "JPY", "memo": "Nómina 2022-01", "void": false, "amount": "-3502"}
+{"entry": 233, "date": "2022-01-18", "account": "Charges:Déplacements:Train", "currency": "JPY", "memo": "Frais de réception — séminaire 18440", "void": false, "amount": "2555"}
+{"entry": 234, "date": "2022-01-23", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "請求書 82631", "void": false, "amount": "410460"}
+{"entry": 235, "date": "2022-01-27", "account": "Erlöse:Inland", "currency": "JPY", "memo": "Déjeuner client 59633", "void": false, "amount": "-1477"}
+{"entry": 236, "date": "2022-01-25", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "Déjeuner client 44863", "void": false, "amount": "161501"}
+{"entry": 237, "date": "2022-01-27", "account": "売上:海外", "currency": "JPY", "memo": "", "void": false, "amount": "1007"}
+{"entry": 238, "date": "2022-01-27", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "", "void": false, "amount": "3312"}
+{"entry": 239, "date": "2021-12-26", "account": "Gjöld:Laun", "currency": "JPY", "memo": "Déjeuner client 50564", "void": false, "amount": "-4640"}
+{"entry": 240, "date": "2022-01-27", "account": "Försäljning:Sverige", "currency": "JPY", "memo": "Reikningur 42833", "void": false, "amount": "2096"}
+{"entry": 241, "date": "2022-01-27", "account": "経費:交際費", "currency": "JPY", "memo": "交際費 67174", "void": false, "amount": "-244296"}
+{"entry": 242, "date": "2022-01-30", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "Übertrag 2022-01", "void": false, "amount": "-4745"}
+{"entry": 243, "date": "2022-02-03", "account": "売上:国内", "currency": "EUR", "memo": "Endurgreiðsla 1528", "void": false, "amount": "-399525.37"}
+{"entry": 244, "date": "2022-02-03", "account": "Aufwand:Löhne", "currency": "EUR", "memo": "", "void": false, "amount": "-134363.94"}
+{"entry": 245, "date": "2022-02-03", "account": "Erlöse:Inland", "currency": "EUR", "memo": "請求書 28650", "void": false, "amount": "404467.92"}
+{"entry": 246, "date": "2022-02-03", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "", "void": false, "amount": "-2345"}
+{"entry": 247, "date": "2022-02-07", "account": "経費:交通費", "currency": "JPY", "memo": "交通費 47458", "void": false, "amount": "655560795030"}
+{"entry": 248, "date": "2022-02-07", "account": "Erlöse:Ausland", "currency": "INR", "memo": "Réf : 85294", "void": false, "amount": "-5029214645.04"}
+{"entry": 249, "date": "2022-02-09", "account": "経費:交通費", "currency": "INR", "memo": "", "void": false, "amount": "302328.97"}
+{"entry": 250, "date": "2022-01-05", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "", "void": false, "amount": "-1623"}
+{"entry": 251, "date": "2022-02-09", "account": "Försäljning:Sverige", "currency": "JPY", "memo": "交通費 71057", "void": false, "amount": "677464"}
+{"entry": 252, "date": "2022-02-12", "account": "Kostnader:Resor", "currency": "INR", "memo": "", "void": false, "amount": "47694.88"}
+{"entry": 253, "date": "2022-02-12", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "Réf : 15895", "void": false, "amount": "-235736.62"}
+{"entry": 254, "date": "2022-02-12", "account": "Ventas:España:Málaga", "currency": "EUR", "memo": "交通費 38189; per the agreement signed on site; gemäß Rahmenvertrag; samkvæmt samningi; voir le détail en annexe; approved by the regional controller; 月末締め翌月払い", "void": false, "amount": "0.00"}
+{"entry": 255, "date": "2022-02-13", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "Übertrag 2022-02", "void": false, "amount": "-2326.47"}
+{"entry": 256, "date": "2022-02-13", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "Nómina 2022-02", "void": false, "amount": "4626.59"}
+{"entry": 257, "date": "2022-02-15", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "Dîner client 17296", "void": false, "amount": "-4273.02"}
+{"entry": 258, "date": "2022-02-17", "account": "Ventas:España:Málaga", "currency": "EUR", "memo": "Facture n° 21552", "void": false, "amount": "865869.94"}
+{"entry": 259, "date": "2022-02-20", "account": "Erlöse:Inland", "currency": "EUR", "memo": "交際費 27011", "void": false, "amount": "-434562.11"}
+{"entry": 260, "date": "2022-02-25", "account": "Erlöse:Inland", "currency": "EUR", "memo": "", "void": false, "amount": "3882.00"}
+{"entry": 261, "date": "2022-03-01", "account": "売上:国内", "currency": "ISK", "memo": "", "void": false, "amount": "908303675083"}
+{"entry": 262, "date": "2022-03-04", "account": "Aufwand:Büro:Miete", "currency": "ISK", "memo": "Reikningur 8987; 月末締め翌月払い; per the agreement signed on site; 月末締め翌月払い; see attached schedule; reversal of prior accrual; split across three cost centres", "void": false, "amount": "865"}
+{"entry": 263, "date": "2022-03-06", "account": "Charges:Déplacements:Hôtel", "currency": "ISK", "memo": "Rechnung Nr. 25845", "void": false, "amount": "0"}
+{"entry": 264, "date": "2022-03-10", "account": "Ventas:España:Madrid", "currency": "ISK", "memo": "", "void": false, "amount": "1441"}
+{"entry": 265, "date": "2022-03-14", "account": "Tekjur:Sala:Ísland", "currency": "SEK", "memo": "交際費 31132", "void": false, "amount": "4342.45"}
+{"entry": 266, "date": "2022-03-14", "account": "Aufwand:Büro:Bedarf", "currency": "SEK", "memo": "Überweisung 79272", "void": false, "amount": "317.58"}
+{"entry": 267, "date": "2022-03-19", "account": "Tekjur:Sala:Ísland", "currency": "SEK", "memo": "", "void": false, "amount": "2333.86"}
+{"entry": 268, "date": "2022-03-19", "account": "Charges:Réceptions", "currency": "SEK", "memo": "請求書 15923", "void": false, "amount": "9990744822.31"}
+{"entry": 269, "date": "2022-03-19", "account": "Erlöse:Inland", "currency": "SEK", "memo": "", "void": false, "amount": "-2586.94"}
+{"entry": 270, "date": "2022-03-19", "account": "Charges:Réceptions", "currency": "SEK", "memo": "交通費 30053", "void": false, "amount": "224797.30"}
+{"entry": 271, "date": "2022-03-20", "account": "Charges:Déplacements:Hôtel", "currency": "SEK", "memo": "請求書 40408", "void": false, "amount": "-448728.15"}
+{"entry": 272, "date": "2022-03-23", "account": "売上:国内", "currency": "INR", "memo": "Nómina 2022-03", "void": false, "amount": "4982.41"}
+{"entry": 273, "date": "2022-03-23", "account": "売上:海外", "currency": "ISK", "memo": "Facture n° 39767", "void": false, "amount": "-3094"}
+{"entry": 274, "date": "2022-03-27", "account": "Försäljning:Sverige", "currency": "ISK", "memo": "Facture n° 13036", "void": false, "amount": "-1994"}
+{"entry": 275, "date": "2022-03-31", "account": "経費:交通費", "currency": "ISK", "memo": "Überweisung 69378", "void": false, "amount": "-74708"}
+{"entry": 276, "date": "2022-04-05", "account": "経費:交際費", "currency": "SEK", "memo": "Frais de réception — séminaire 39758", "void": false, "amount": "855906.23"}
+{"entry": 277, "date": "2022-04-06", "account": "Aufwand:Büro:Bedarf", "currency": "SEK", "memo": "Frais de réception — séminaire 22663", "void": false, "amount": "-7621886616.49"}
+{"entry": 278, "date": "2022-04-10", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "Übertrag 2022-04", "void": false, "amount": "3308.51"}
+{"entry": 279, "date": "2022-04-15", "account": "Tekjur:Sala:Ísland", "currency": "ISK", "memo": "Facture n° 28568", "void": false, "amount": "-267149"}
+{"entry": 280, "date": "2022-04-17", "account": "売上:国内", "currency": "ISK", "memo": "Factura nº 33967", "void": false, "amount": "3560"}
+{"entry": 281, "date": "2022-04-19", "account": "Gjöld:Laun", "currency": "ISK", "memo": "請求書 9522", "void": false, "amount": "2460"}
+{"entry": 282, "date": "2022-04-22", "account": "Aufwand:Büro:Bedarf", "currency": "JPY", "memo": "Dîner client 78096; gemäß Rahmenvertrag; gemäß Rahmenvertrag; samkvæmt samningi; según contrato marco; reversal of prior accrual; gemäß Rahmenvertrag; samkvæmt samningi", "void": false, "amount": "-280593"}
+{"entry": 283, "date": "2022-04-01", "account": "Aufwand:Löhne", "currency": "ISK", "memo": "Rechnung Nr. 33516; según contrato marco; según contrato marco; approved by the regional controller; 月末締め翌月払い; includes late-payment interest; voir le détail en annexe; enligt avtal", "void": false, "amount": "851274"}
+{"entry": 284, "date": "2022-04-24", "account": "経費:交通費", "currency": "JPY", "memo": "注文:19130:確定", "void": false, "amount": "888550"}
+{"entry": 285, "date": "2022-04-24", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "Dîner client 39533; includes late-payment interest; enligt avtal; según contrato marco; samkvæmt samningi; según contrato marco; reversal of prior accrual; per the agreement signed on site", "void": false, "amount": "-2093"}
+{"entry": 286, "date": "2022-04-24", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "", "void": false, "amount": "2483"}
+{"entry": 287, "date": "2022-04-28", "account": "Aufwand:Löhne", "currency": "JPY", "memo": "請求書 82608", "void": false, "amount": "-3436"}
+{"entry": 288, "date": "2022-04-28", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "請求書 28008", "void": false, "amount": "505325"}
+{"entry": 289, "date": "2022-04-29", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "請求書 9822", "void": false, "amount": "2031"}
+{"entry": 290, "date": "2022-04-29", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "交通費 272", "void": false, "amount": "250"}
+{"entry": 291, "date": "2022-04-29", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "交際費 272", "void": false, "amount": "-787913"}
+{"entry": 292, "date": "2022-04-29", "account": "Kostnader:Resor", "currency": "JPY", "memo": "Frais de réception — séminaire 56396", "void": true, "amount": "-4528"}
+{"entry": 293, "date": "2022-04-29", "account": "売上:国内", "currency": "JPY", "memo": "Nómina 2022-04", "void": false, "amount": "862586"}
+{"entry": 294, "date": "2022-05-01", "account": "Gjöld:Laun", "currency": "ISK", "memo": "Déjeuner client 18736", "void": false, "amount": "3155"}
+{"entry": 295, "date": "2022-03-29", "account": "経費:交際費", "currency": "ISK", "memo": "Facture n° 48455", "void": false, "amount": "404193"}
+{"entry": 296, "date": "2022-05-01", "account": "Erlöse:Inland", "currency": "ISK", "memo": "", "void": false, "amount": "-3293"}
+{"entry": 297, "date": "2022-05-01", "account": "Kostnader:Resor", "currency": "ISK", "memo": "Frais de réception — séminaire 89854", "void": false, "amount": "389467"}
+{"entry": 298, "date": "2022-04-14", "account": "Aufwand:Löhne", "currency": "ISK", "memo": "Nómina 2022-04", "void": false, "amount": "-262661"}
+{"entry": 299, "date": "2022-05-01", "account": "Erlöse:Ausland", "currency": "ISK", "memo": "", "void": false, "amount": "-1961"}
+{"entry": 300, "date": "2022-05-04", "account": "売上:国内", "currency": "ISK", "memo": "交際費 94544", "void": false, "amount": "1909"}
+{"entry": 301, "date": "2022-05-08", "account": "Försäljning:Sverige", "currency": "ISK", "memo": "Endurgreiðsla 59907", "void": false, "amount": "201821"}
+{"entry": 302, "date": "2022-05-10", "account": "Kostnader:Resor", "currency": "SEK", "memo": "注文:89678:確定", "void": false, "amount": "3825.85"}
+{"entry": 303, "date": "2022-05-12", "account": "Erlöse:Ausland", "currency": "INR", "memo": "Rechnung Nr. 60349; gemäß Rahmenvertrag; per the agreement signed on site; split across three cost centres; reversal of prior accrual; enligt avtal; per the agreement signed on site; enligt avtal", "void": false, "amount": "-1512.79"}
+{"entry": 304, "date": "2022-05-15", "account": "売上:国内", "currency": "ISK", "memo": "Frais de réception — séminaire 68062", "void": false, "amount": "107820"}
+{"entry": 305, "date": "2022-05-16", "account": "Gjöld:Laun", "currency": "ISK", "memo": "交際費 22917", "void": false, "amount": "-787243"}
+{"entry": 306, "date": "2022-05-16", "account": "Ventas:España:Málaga", "currency": "ISK", "memo": "Facture n° 54986; see attached schedule; reversal of prior accrual; según contrato marco; see attached schedule; 月末締め翌月払い; approved by the regional controller; see attached schedule", "void": false, "amount": "0"}
+{"entry": 307, "date": "2022-05-21", "account": "Charges:Déplacements:Hôtel", "currency": "ISK", "memo": "", "void": false, "amount": "49329"}
+{"entry": 308, "date": "2022-05-24", "account": "Kostnader:Resor", "currency": "ISK", "memo": "交際費 5524", "void": false, "amount": "-362913"}
+{"entry": 309, "date": "2022-05-24", "account": "Charges:Réceptions", "currency": "ISK", "memo": "Nómina 2022-05", "void": false, "amount": "4661"}
+{"entry": 310, "date": "2022-05-24", "account": "Aufwand:Büro:Bedarf", "currency": "ISK", "memo": "", "void": false, "amount": "669661"}
+{"entry": 311, "date": "2022-05-28", "account": "経費:交際費", "currency": "ISK", "memo": "請求書 65892; includes late-payment interest; approved by the regional controller; per the agreement signed on site; see attached schedule; enligt avtal; 月末締め翌月払い", "void": false, "amount": "1753"}
+{"entry": 312, "date": "2022-05-28", "account": "Charges:Déplacements:Hôtel", "currency": "ISK", "memo": "Nómina 2022-05", "void": false, "amount": "-538315"}
+{"entry": 313, "date": "2022-05-30", "account": "Aufwand:Löhne", "currency": "ISK", "memo": "Übertrag 2022-05", "void": false, "amount": "-352111"}
+{"entry": 314, "date": "2022-06-03", "account": "売上:アジア", "currency": "ISK", "memo": "Reikningur 56690", "void": false, "amount": "457"}
+{"entry": 315, "date": "2022-06-03", "account": "Charges:Déplacements:Taxi", "currency": "ISK", "memo": "Dîner client 79084", "void": false, "amount": "296668"}
+{"entry": 316, "date": "2022-06-06", "account": "Charges:Déplacements:Taxi", "currency": "EUR", "memo": "", "void": false, "amount": "-2731.22"}
+{"entry": 317, "date": "2022-06-06", "account": "Erlöse:Lizenzen", "currency": "EUR", "memo": "", "void": false, "amount": "3092.62"}
+{"entry": 318, "date": "2022-06-06", "account": "売上:アジア", "currency": "EUR", "memo": "Endurgreiðsla 67380", "void": true, "amount": "4999.60"}
+{"entry": 319, "date": "2022-06-11", "account": "経費:交際費", "currency": "EUR", "memo": "交際費 46020", "void": false, "amount": "4261820329.82"}
+{"entry": 320, "date": "2022-06-11", "account": "経費:交際費", "currency": "EUR", "memo": "Prix réel 604", "void": false, "amount": "155854.12"}
+{"entry": 321, "date": "2022-06-11", "account": "経費:交際費", "currency": "EUR", "memo": "Prix rêvé 604", "void": false, "amount": "1648.93"}
+{"entry": 322, "date": "2022-06-11", "account": "Gjöld:Laun", "currency": "EUR", "memo": "", "void": false, "amount": "9143106741.13"}
+{"entry": 323, "date": "2022-06-13", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "Rechnung Nr. 71608; includes late-payment interest; enligt avtal; see attached schedule; voir le détail en annexe; includes late-payment interest; voir le détail en annexe; gemäß Rahmenvertrag", "void": false, "amount": "526684.54"}
+{"entry": 324, "date": "2022-06-15", "account": "Erlöse:Lizenzen", "currency": "EUR", "memo": "", "void": false, "amount": "4464.06"}
+{"entry": 325, "date": "2022-06-15", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "Facture n° 10925", "void": false, "amount": "-19787635419"}
+{"entry": 326, "date": "2022-06-04", "account": "売上:国内", "currency": "JPY", "memo": "", "void": false, "amount": "3040"}
+{"entry": 327, "date": "2022-06-18", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "", "void": false, "amount": "1536"}
+{"entry": 328, "date": "2022-06-21", "account": "売上:アジア", "currency": "JPY", "memo": "Dîner client 18332", "void": false, "amount": "1502"}
+{"entry": 329, "date": "2022-06-26", "account": "Gjöld:Laun", "currency": "JPY", "memo": "Déjeuner client 9572", "void": false, "amount": "542173"}
+{"entry": 330, "date": "2022-07-01", "account": "Aufwand:Löhne", "currency": "JPY", "memo": "Übertrag 2022-07", "void": false, "amount": "2886"}
+{"entry": 331, "date": "2022-07-06", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "", "void": false, "amount": "-886207"}
+{"entry": 332, "date": "2022-07-07", "account": "Aufwand:Löhne", "currency": "ISK", "memo": "Überweisung 21330", "void": false, "amount": "2710"}
+{"entry": 333, "date": "2022-07-07", "account": "Charges:Déplacements:Train", "currency": "ISK", "memo": "交際費 40791; split across three cost centres; per the agreement signed on site; per the agreement signed on site; gemäß Rahmenvertrag; reversal of prior accrual; split across three cost centres", "void": false, "amount": "2464"}
+{"entry": 334, "date": "2022-07-11", "account": "売上:海外", "currency": "ISK", "memo": "Endurgreiðsla 67285; enligt avtal; reversal of prior accrual; samkvæmt samningi; split across three cost centres; reversal of prior accrual; samkvæmt samningi; split across three cost centres", "void": false, "amount": "436652"}
+{"entry": 335, "date": "2022-06-29", "account": "Charges:Déplacements:Taxi", "currency": "ISK", "memo": "Dîner client 83943", "void": false, "amount": "-1173"}
+{"entry": 336, "date": "2022-06-10", "account": "Charges:Déplacements:Taxi", "currency": "ISK", "memo": "", "void": false, "amount": "558845"}
+{"entry": 337, "date": "2022-07-16", "account": "Charges:Déplacements:Train", "currency": "ISK", "memo": "", "void": false, "amount": "0"}
+{"entry": 338, "date": "2022-07-17", "account": "Erlöse:Lizenzen", "currency": "EUR", "memo": "Factura nº 88139", "void": false, "amount": "5256997134.33"}
+{"entry": 339, "date": "2022-07-19", "account": "Charges:Réceptions", "currency": "EUR", "memo": "注文:13456:確定", "void": false, "amount": "3986.02"}
+{"entry": 340, "date": "2022-07-19", "account": "経費:交通費", "currency": "EUR", "memo": "", "void": false, "amount": "279663.28"}
+{"entry": 341, "date": "2022-07-22", "account": "売上:海外", "currency": "ISK", "memo": "Endurgreiðsla 30440", "void": false, "amount": "-706421510233"}
+{"entry": 342, "date": "2022-07-24", "account": "Ventas:España:Málaga", "currency": "ISK", "memo": "Facture n° 30419", "void": false, "amount": "1753"}
+{"entry": 343, "date": "2022-07-26", "account": "Charges:Déplacements:Hôtel", "currency": "ISK", "memo": "Factura nº 39529; approved by the regional controller; per the agreement signed on site; approved by the regional controller; split across three cost centres; split across three cost centres", "void": false, "amount": "4842"}
+{"entry": 344, "date": "2022-07-30", "account": "Erlöse:Ausland", "currency": "ISK", "memo": "請求書 12644", "void": false, "amount": "3876"}
+{"entry": 345, "date": "2022-07-31", "account": "Försäljning:Sverige", "currency": "ISK", "memo": "Rechnung Nr. 57124; approved by the regional controller; voir le détail en annexe; samkvæmt samningi; reversal of prior accrual; gemäß Rahmenvertrag; según contrato marco", "void": false, "amount": "557264"}
+{"entry": 346, "date": "2022-08-03", "account": "売上:海外", "currency": "ISK", "memo": "Überweisung 31030", "void": false, "amount": "-2163"}
+{"entry": 347, "date": "2022-08-05", "account": "売上:アジア", "currency": "ISK", "memo": "Facture n° 38092", "void": false, "amount": "2067"}
+{"entry": 348, "date": "2022-07-24", "account": "Försäljning:Sverige", "currency": "ISK", "memo": "Réf : 49436", "void": false, "amount": "752994"}
+{"entry": 349, "date": "2022-08-05", "account": "Aufwand:Löhne", "currency": "ISK", "memo": "Factura nº 24180", "void": false, "amount": "353988242535"}
+{"entry": 350, "date": "2022-08-07", "account": "Charges:Réceptions", "currency": "ISK", "memo": "Faktura 55213 – Göteborg; includes late-payment interest; enligt avtal; reversal of prior accrual; per the agreement signed on site; 月末締め翌月払い; según contrato marco", "void": false, "amount": "-2206"}
+{"entry": 351, "date": "2022-08-07", "account": "Charges:Réceptions", "currency": "ISK", "memo": "交通費 949", "void": false, "amount": "-783238252382"}
+{"entry": 352, "date": "2022-08-07", "account": "Charges:Réceptions", "currency": "ISK", "memo": "交際費 949", "void": false, "amount": "348640"}
+{"entry": 353, "date": "2022-08-09", "account": "Erlöse:Inland", "currency": "ISK", "memo": "Nómina 2022-08", "void": false, "amount": "-1677"}
+{"entry": 354, "date": "2022-08-12", "account": "Kostnader:Resor", "currency": "INR", "memo": "", "void": false, "amount": "1881.95"}
+{"entry": 355, "date": "2022-08-12", "account": "売上:アジア", "currency": "INR", "memo": "", "void": false, "amount": "2646.89"}
+{"entry": 356, "date": "2022-08-16", "account": "売上:海外", "currency": "INR", "memo": "Réf : 70242; see attached schedule; gemäß Rahmenvertrag; reversal of prior accrual; 月末締め翌月払い; per the agreement signed on site; split across three cost centres; samkvæmt samningi", "void": false, "amount": "2075.18"}
+{"entry": 357, "date": "2022-08-16", "account": "経費:交通費", "currency": "INR", "memo": "Rechnung Nr. 37421", "void": false, "amount": "106881.58"}
+{"entry": 358, "date": "2022-08-16", "account": "経費:交通費", "currency": "INR", "memo": "", "void": false, "amount": "449567.00"}
+{"entry": 359, "date": "2022-08-18", "account": "Charges:Déplacements:Taxi", "currency": "SEK", "memo": "Facture n° 29002", "void": false, "amount": "205353.56"}
+{"entry": 360, "date": "2022-08-22", "account": "Charges:Déplacements:Taxi", "currency": "SEK", "memo": "", "void": false, "amount": "3760.70"}
+{"entry": 361, "date": "2022-08-22", "account": "Ventas:España:Málaga", "currency": "SEK", "memo": "交際費 39911", "void": false, "amount": "374824.51"}
+{"entry": 362, "date": "2022-08-18", "account": "Charges:Déplacements:Taxi", "currency": "ISK", "memo": "", "void": false, "amount": "335284976475"}
+{"entry": 363, "date": "2022-08-22", "account": "Erlöse:Lizenzen", "currency": "JPY", "memo": "Frais de réception — séminaire 37085", "void": false, "amount": "1054"}
+{"entry": 364, "date": "2022-08-22", "account": "Charges:Réceptions", "currency": "JPY", "memo": "Facture n° 6605; split across three cost centres; samkvæmt samningi; see attached schedule; approved by the regional controller; samkvæmt samningi; per the agreement signed on site", "void": false, "amount": "573752"}
+{"entry": 365, "date": "2022-08-22", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "Endurgreiðsla 57373", "void": false, "amount": "2800"}
+{"entry": 366, "date": "2022-08-22", "account": "Charges:Déplacements:Train", "currency": "JPY", "memo": "交通費 75284", "void": false, "amount": "2909"}
+{"entry": 367, "date": "2022-08-17", "account": "Charges:Déplacements:Taxi", "currency": "JPY", "memo": "Nómina 2022-08", "void": false, "amount": "97813"}
+{"entry": 368, "date": "2022-08-22", "account": "売上:海外", "currency": "EUR", "memo": "", "void": false, "amount": "1774.83"}
+{"entry": 369, "date": "2022-08-22", "account": "売上:アジア", "currency": "EUR", "memo": "", "void": false, "amount": "-1926.23"}
+{"entry": 370, "date": "2022-08-24", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "注文:82297:確定; samkvæmt samningi; enligt avtal; samkvæmt samningi; voir le détail en annexe; approved by the regional controller; gemäß Rahmenvertrag; reversal of prior accrual", "void": false, "amount": "-1469.13"}
+{"entry": 371, "date": "2022-08-24", "account": "Charges:Déplacements:Taxi", "currency": "EUR", "memo": "", "void": false, "amount": "889139823.09"}
+{"entry": 372, "date": "2022-08-28", "account": "売上:海外", "currency": "SEK", "memo": "交通費 37122", "void": false, "amount": "193015.95"}
+{"entry": 373, "date": "2022-08-30", "account": "Charges:Déplacements:Taxi", "currency": "SEK", "memo": "Déjeuner client 96962", "void": false, "amount": "-318570.53"}
+{"entry": 374, "date": "2022-09-03", "account": "売上:アジア", "currency": "JPY", "memo": "Überweisung 39543; includes late-payment interest; reversal of prior accrual; samkvæmt samningi; split across three cost centres; per the agreement signed on site; 月末締め翌月払い", "void": false, "amount": "2855"}
+{"entry": 375, "date": "2022-09-08", "account": "Erlöse:Lizenzen", "currency": "JPY", "memo": "", "void": false, "amount": "-4024"}
+{"entry": 376, "date": "2022-09-09", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "Übertrag 2022-09; voir le détail en annexe; gemäß Rahmenvertrag; includes late-payment interest; approved by the regional controller; enligt avtal; samkvæmt samningi; samkvæmt samningi", "void": false, "amount": "-600183"}
+{"entry": 377, "date": "2022-09-12", "account": "売上:海外", "currency": "SEK", "memo": "", "void": false, "amount": "2613.70"}
+{"entry": 378, "date": "2022-09-12", "account": "売上:海外", "currency": "SEK", "memo": "請求書 39948", "void": false, "amount": "2924.53"}
+{"entry": 379, "date": "2022-09-12", "account": "Charges:Déplacements:Train", "currency": "SEK", "memo": "", "void": false, "amount": "543079.14"}
+{"entry": 380, "date": "2022-08-13", "account": "Aufwand:Büro:Bedarf", "currency": "SEK", "memo": "Frais de réception — séminaire 19210; gemäß Rahmenvertrag; per the agreement signed on site; includes late-payment interest; reversal of prior accrual; según contrato marco", "void": false, "amount": "2668.50"}
+{"entry": 381, "date": "2022-09-17", "account": "Erlöse:Lizenzen", "currency": "SEK", "memo": "注文:62848:確定", "void": false, "amount": "-613885.61"}
+{"entry": 382, "date": "2022-09-17", "account": "Kostnader:Resor", "currency": "SEK", "memo": "", "void": false, "amount": "3633.23"}
+{"entry": 383, "date": "2022-09-22", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "", "void": false, "amount": "-896868"}
+{"entry": 384, "date": "2022-09-22", "account": "Erlöse:Lizenzen", "currency": "SEK", "memo": "交通費 31132", "void": false, "amount": "3534.16"}
+{"entry": 385, "date": "2022-09-27", "account": "Försäljning:Sverige", "currency": "SEK", "memo": "Dîner client 97534", "void": false, "amount": "4733.88"}
+{"entry": 386, "date": "2022-09-29", "account": "売上:海外", "currency": "INR", "memo": "Facture n° 71465", "void": false, "amount": "4484.99"}
+{"entry": 387, "date": "2022-09-29", "account": "Erlöse:Lizenzen", "currency": "JPY", "memo": "", "void": false, "amount": "675"}
+{"entry": 388, "date": "2022-09-30", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "請求書 45960", "void": false, "amount": "4578"}
+{"entry": 389, "date": "2022-10-03", "account": "Erlöse:Lizenzen", "currency": "JPY", "memo": "", "void": false, "amount": "369830"}
+{"entry": 390, "date": "2022-09-10", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "交際費 75339", "void": false, "amount": "-4433"}
+{"entry": 391, "date": "2022-10-03", "account": "経費:交通費", "currency": "SEK", "memo": "Facture n° 58472", "void": false, "amount": "-4786.07"}
+{"entry": 392, "date": "2022-10-08", "account": "経費:交通費", "currency": "JPY", "memo": "", "void": false, "amount": "-1327"}
+{"entry": 393, "date": "2022-10-13", "account": "売上:アジア", "currency": "ISK", "memo": "", "void": false, "amount": "508136"}

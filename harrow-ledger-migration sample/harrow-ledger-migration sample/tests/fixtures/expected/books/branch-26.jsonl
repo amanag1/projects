@@ -1,0 +1,7 @@
+{"entry": 1, "date": "2029-07-16", "account": "Sundry", "currency": "SEK", "memo": "See file", "void": false, "amount": "3829.65"}
+{"entry": 2, "date": "2029-07-31", "account": "Løn", "currency": "SEK", "memo": "", "void": false, "amount": "-2846.99"}
+{"entry": 3, "date": "2029-08-11", "account": "Ventes:Comptoir", "currency": "SEK", "memo": "", "void": false, "amount": "217.38"}
+{"entry": 4, "date": "2029-08-30", "account": "Float", "currency": "SEK", "memo": "", "void": false, "amount": "3160.59"}
+{"entry": 5, "date": "2029-09-18", "account": "銀行", "currency": "SEK", "memo": "", "void": false, "amount": "1788.01"}
+{"entry": 6, "date": "2029-09-18", "account": "Sales:Counter", "currency": "SEK", "memo": "", "void": false, "amount": "401132.18"}
+{"entry": 7, "date": "2029-09-19", "account": "Cash", "currency": "SEK", "memo": "Kaffi", "void": false, "amount": "-980.44"}

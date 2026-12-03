@@ -1,0 +1,10 @@
+{"entry": 1, "date": "2054-12-06", "account": "日本:東京", "currency": "USD", "memo": "Keys", "void": false, "amount": "4232.28"}
+{"entry": 2, "date": "2054-12-16", "account": "日本:東京", "currency": "USD", "memo": "", "void": false, "amount": "289860.81"}
+{"entry": 3, "date": "2055-01-02", "account": "Late:Name", "currency": "USD", "memo": "", "void": false, "amount": "829365.62"}
+{"entry": 4, "date": "2055-01-22", "account": "Tekjur:Sala:Ísland", "currency": "USD", "memo": "Keys", "void": false, "amount": "-798548.16"}
+{"entry": 5, "date": "2055-02-06", "account": "Tekjur:Sala:Ísland", "currency": "USD", "memo": "Wages", "void": false, "amount": "-519.04"}
+{"entry": 6, "date": "2055-02-24", "account": "Tekjur:Sala:Ísland", "currency": "USD", "memo": "", "void": false, "amount": "-26624.15"}
+{"entry": 7, "date": "2055-03-11", "account": "Tekjur:Sala:Ísland", "currency": "USD", "memo": "Porto", "void": false, "amount": "2900.34"}
+{"entry": 8, "date": "2055-03-16", "account": "日本:東京", "currency": "USD", "memo": "Porto", "void": false, "amount": "2530.80"}
+{"entry": 9, "date": "2055-04-04", "account": "日本:東京", "currency": "USD", "memo": "Loyer", "void": false, "amount": "1770.19"}
+{"entry": 10, "date": "2055-04-09", "account": "Ω", "currency": "USD", "memo": "Gas", "void": false, "amount": "4331.47"}

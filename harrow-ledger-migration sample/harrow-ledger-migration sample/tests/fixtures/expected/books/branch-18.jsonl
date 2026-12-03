@@ -1,0 +1,4 @@
+{"entry": 1, "date": "2062-04-18", "account": "Sales:Counter", "currency": "GBP", "memo": "Porto", "void": false, "amount": "142.55"}
+{"entry": 2, "date": "2062-04-25", "account": "Ísafjörður:Kassi", "currency": "GBP", "memo": "", "void": false, "amount": "762190.88"}
+{"entry": 3, "date": "2062-04-28", "account": "Sales:Counter", "currency": "GBP", "memo": "Loyer", "void": false, "amount": "3732.49"}
+{"entry": 4, "date": "2062-05-10", "account": "銀行", "currency": "GBP", "memo": "", "void": false, "amount": "-4656.26"}

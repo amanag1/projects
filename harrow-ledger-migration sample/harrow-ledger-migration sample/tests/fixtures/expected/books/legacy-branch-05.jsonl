@@ -1,0 +1,16 @@
+{"entry": 1, "date": "1990-01-01", "account": "Equity:Owner’s Capital", "currency": "USD", "memo": "", "void": false, "amount": "999999999999.99"}
+{"entry": 2, "date": "1990-01-01", "account": "Equity:Owner’s Capital", "currency": "GBP", "memo": "Chq    44909", "void": true, "amount": "-999999999999.99"}
+{"entry": 3, "date": "2069-12-31", "account": "Réserve €", "currency": "JPY", "memo": "Payment – ref 55227   balance of account settled in full", "void": false, "amount": "999999999999"}
+{"entry": 4, "date": "1990-01-01", "account": "Réserve €", "currency": "DEM", "memo": "Bank chgs   02/98", "void": false, "amount": "999999999999.99"}
+{"entry": 5, "date": "1990-01-01", "account": "Bank:Barclays", "currency": "GBP", "memo": "", "void": false, "amount": "999999999999.99"}
+{"entry": 6, "date": "1990-01-01", "account": "Réserve €", "currency": "GBP", "memo": "Rückerstattung 42168", "void": false, "amount": "-999999999999.99"}
+{"entry": 7, "date": "1998-03-14", "account": "Bank:Deutsche Bank", "currency": "USD", "memo": "BACS 63850 – salaries 03/98   net of deductions   see payroll file 63850   approved by FD", "void": false, "amount": "999999999999.99"}
+{"entry": 8, "date": "2069-12-31", "account": "Réserve €", "currency": "FRF", "memo": "Rückerstattung 25515", "void": false, "amount": "-999999999999.99"}
+{"entry": 9, "date": "2069-12-31", "account": "Bank:Deutsche Bank", "currency": "DEM", "memo": "BACS 11377", "void": false, "amount": "999999999999.99"}
+{"entry": 10, "date": "1990-01-01", "account": "Bank:Deutsche Bank", "currency": "KWD", "memo": "Frais d’agence 32600", "void": false, "amount": "-999999999999.999"}
+{"entry": 11, "date": "1990-01-01", "account": "Equity:Owner’s Capital", "currency": "JPY", "memo": "Stationery ----", "void": false, "amount": "-999999999999"}
+{"entry": 12, "date": "1998-04-02", "account": "Bank:Deutsche Bank", "currency": "GBP", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 04/98", "void": false, "amount": "999999999999.99"}
+{"entry": 13, "date": "1990-01-01", "account": "Equity:Owner’s Capital", "currency": "ITL", "memo": "Stationery and postage 25334569", "void": false, "amount": "999999999999"}
+{"entry": 14, "date": "1998-04-06", "account": "Bank:Deutsche Bank", "currency": "GBP", "memo": "", "void": false, "amount": "-999999999999.99"}
+{"entry": 15, "date": "1998-04-10", "account": "Bank:Deutsche Bank", "currency": "CHF", "memo": "Frais d’agence 87631", "void": false, "amount": "999999999999.99"}
+{"entry": 16, "date": "1990-01-01", "account": "Réserve €", "currency": "USD", "memo": "BACS 16930", "void": false, "amount": "-999999999999.99"}

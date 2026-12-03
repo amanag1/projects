@@ -1,0 +1,24 @@
+{"entry": 1, "date": "2002-06-10", "account": "Réserve €", "currency": "EUR", "memo": "", "void": true, "amount": "-511.97"}
+{"entry": 2, "date": "2002-06-15", "account": "Sales:Export", "currency": "USD", "memo": "Übertrag ——— 72974", "void": false, "amount": "-2240.35"}
+{"entry": 3, "date": "2002-07-12", "account": "Réserve €", "currency": "GBP", "memo": "", "void": false, "amount": "3749.71"}
+{"entry": 4, "date": "2002-07-20", "account": "Sales:Export", "currency": "CHF", "memo": "Rückerstattung 42243", "void": true, "amount": "7775.01"}
+{"entry": 5, "date": "2002-08-05", "account": "Bank:Barclays", "currency": "USD", "memo": "Frais d’agence 39436", "void": false, "amount": "-11466.20"}
+{"entry": 6, "date": "2002-08-21", "account": "Réserve €", "currency": "CHF", "memo": "Chq 18795 returned unpaid – “refer to drawer”   re-presented 08/02   bank charge …", "void": false, "amount": "-11233.27"}
+{"entry": 7, "date": "2002-08-24", "account": "Suspense", "currency": "CHF", "memo": "", "void": false, "amount": "-766191.90"}
+{"entry": 8, "date": "2002-09-01", "account": "Suspense", "currency": "USD", "memo": "Übertrag ——— 26276", "void": false, "amount": "14908.25"}
+{"entry": 9, "date": "2002-09-10", "account": "Réserve €", "currency": "EUR", "memo": "Zinsen Q3/02", "void": false, "amount": "16358.34"}
+{"entry": 10, "date": "2002-09-19", "account": "Suspense", "currency": "EUR", "memo": "Chq 82199", "void": false, "amount": "-545009.35"}
+{"entry": 11, "date": "2002-09-19", "account": "Réserve €", "currency": "EUR", "memo": "Adj.......43974", "void": false, "amount": "9241.86"}
+{"entry": 12, "date": "2002-09-25", "account": "Sales:Export", "currency": "GBP", "memo": "Payment – ref 25516   balance of account settled in full", "void": false, "amount": "9746.56"}
+{"entry": 13, "date": "2002-09-26", "account": "Sales:Export", "currency": "GBP", "memo": "Transfer to reserve as agreed at the board meeting of 09/02   see minutes", "void": false, "amount": "13852.81"}
+{"entry": 14, "date": "2002-09-27", "account": "Suspense", "currency": "JPY", "memo": "", "void": false, "amount": "1095546"}
+{"entry": 15, "date": "2002-10-13", "account": "Suspense", "currency": "USD", "memo": "Rückerstattung 35202", "void": false, "amount": "-8451.71"}
+{"entry": 16, "date": "2002-10-15", "account": "Bank:Barclays", "currency": "GBP", "memo": "Rückerstattung 7487", "void": false, "amount": "-10446.25"}
+{"entry": 17, "date": "2002-10-22", "account": "Bank:Barclays", "currency": "JPY", "memo": "Löhne 10/02", "void": false, "amount": "-7485"}
+{"entry": 18, "date": "2002-10-25", "account": "Réserve €", "currency": "EUR", "memo": "Löhne 10/02", "void": false, "amount": "3254.61"}
+{"entry": 19, "date": "2002-10-28", "account": "Réserve €", "currency": "EUR", "memo": "€ float top-up", "void": false, "amount": "2514.57"}
+{"entry": 20, "date": "2002-10-29", "account": "Sales:Export", "currency": "EUR", "memo": "", "void": false, "amount": "-583.74"}
+{"entry": 21, "date": "2002-11-05", "account": "Sales:Export", "currency": "KWD", "memo": "", "void": false, "amount": "7228.187"}
+{"entry": 22, "date": "2002-11-12", "account": "Suspense", "currency": "GBP", "memo": "Payment – ref 33508   balance of account settled in full", "void": false, "amount": "10905.25"}
+{"entry": 23, "date": "2002-11-15", "account": "Bank:Barclays", "currency": "KWD", "memo": "", "void": false, "amount": "19990.193"}
+{"entry": 24, "date": "2002-11-17", "account": "Réserve €", "currency": "GBP", "memo": "Inv 11391", "void": false, "amount": "7611.49"}

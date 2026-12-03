@@ -1,0 +1,6 @@
+{"entry": 1, "date": "2089-03-25", "account": "Wages", "currency": "CHF", "memo": "", "void": false, "amount": "598618.24"}
+{"entry": 2, "date": "2089-04-13", "account": "Ventes:Comptoir", "currency": "CHF", "memo": "", "void": false, "amount": "411.15"}
+{"entry": 3, "date": "2089-04-13", "account": "Cash", "currency": "CHF", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 4, "date": "2089-04-13", "account": "Sales:Counter", "currency": "CHF", "memo": "", "void": true, "amount": "4087.18"}
+{"entry": 5, "date": "2089-04-13", "account": "Banque", "currency": "CHF", "memo": "", "void": false, "amount": "585772.29"}
+{"entry": 6, "date": "2089-04-19", "account": "Sales", "currency": "CHF", "memo": "", "void": false, "amount": "2458273222.59"}

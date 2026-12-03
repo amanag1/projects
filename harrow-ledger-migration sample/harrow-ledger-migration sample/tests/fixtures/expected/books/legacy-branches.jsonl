@@ -1,0 +1,724 @@
+{"entry": 1, "date": "1995-04-03", "account": "Kasse Zürich", "currency": "GBP", "memo": "", "void": false, "amount": "-5260.83"}
+{"entry": 2, "date": "1995-04-12", "account": "Frais généraux", "currency": "GBP", "memo": "Payment – ref 90940", "void": true, "amount": "395151.84"}
+{"entry": 3, "date": "1995-04-18", "account": "Wages", "currency": "GBP", "memo": "Inv   67505   paid", "void": true, "amount": "-5266.55"}
+{"entry": 4, "date": "1995-04-22", "account": "Réserve €", "currency": "GBP", "memo": "Inv   52787   paid", "void": true, "amount": "17129.88"}
+{"entry": 5, "date": "1995-05-05", "account": "Bank:Barclays", "currency": "GBP", "memo": "Corrected", "void": false, "amount": "-10720.74"}
+{"entry": 6, "date": "1995-05-12", "account": "Motor – Fleet", "currency": "CHF", "memo": "BACS 30915", "void": true, "amount": "-9299.10"}
+{"entry": 7, "date": "1995-05-14", "account": "Zinsen & Gebühren", "currency": "CHF", "memo": "Inv 32138", "void": false, "amount": "646968073.09"}
+{"entry": 8, "date": "1995-05-18", "account": "Bank:Barclays", "currency": "CHF", "memo": "Œuvre sociale 14584", "void": true, "amount": "3417.84"}
+{"entry": 9, "date": "1995-04-03", "account": "Debtors", "currency": "CHF", "memo": "Stationery --------------------", "void": false, "amount": "214705.09"}
+{"entry": 10, "date": "1995-06-01", "account": "Réserve €", "currency": "GBP", "memo": "Übertrag ——— 68287", "void": true, "amount": "1913768.56"}
+{"entry": 11, "date": "1995-06-07", "account": "Kasse Zürich", "currency": "GBP", "memo": "Petty cash – 06/95", "void": true, "amount": "15669.38"}
+{"entry": 12, "date": "1995-06-16", "account": "Debtors", "currency": "GBP", "memo": "Übertrag ——— 2988", "void": true, "amount": "-14632.95"}
+{"entry": 13, "date": "1995-06-22", "account": "Zinsen & Gebühren", "currency": "GBP", "memo": "“Rush” order 79042", "void": false, "amount": "5150.67"}
+{"entry": 14, "date": "1995-06-25", "account": "Réserve €", "currency": "GBP", "memo": "Reçu n° 15961", "void": true, "amount": "-13523.04"}
+{"entry": 15, "date": "1995-06-30", "account": "Motor – Fleet", "currency": "GBP", "memo": "Zinsen Q2/95", "void": true, "amount": "812.60"}
+{"entry": 16, "date": "1995-07-05", "account": "Bank:Crédit Lyonnais", "currency": "USD", "memo": "Bank chgs   07/95", "void": false, "amount": "1736809.99"}
+{"entry": 17, "date": "1995-07-08", "account": "Suspense", "currency": "CHF", "memo": "Standing order 36722", "void": false, "amount": "12617.48"}
+{"entry": 18, "date": "1995-07-13", "account": "Sales:Export", "currency": "USD", "memo": "Petty cash – 07/95", "void": false, "amount": "18021.81"}
+{"entry": 19, "date": "1995-07-17", "account": "Motor – Fleet", "currency": "FRF", "memo": "", "void": false, "amount": "1298963.74"}
+{"entry": 20, "date": "1995-06-22", "account": "Sales:Export", "currency": "ITL", "memo": "Bank chgs   06/95", "void": true, "amount": "12201"}
+{"entry": 21, "date": "1995-07-27", "account": "Bank:Crédit Lyonnais", "currency": "FRF", "memo": "Œuvre sociale 81831", "void": false, "amount": "233739.34"}
+{"entry": 22, "date": "1995-08-02", "account": "Equity:Owner’s Capital", "currency": "FRF", "memo": "Frais d’agence 53164", "void": true, "amount": "6478.54"}
+{"entry": 23, "date": "1995-08-11", "account": "Equity:Owner’s Capital", "currency": "FRF", "memo": "", "void": false, "amount": "1666038.11"}
+{"entry": 24, "date": "1995-07-26", "account": "Bank:Barclays", "currency": "GBP", "memo": "Stationery --------------------", "void": true, "amount": "2766.64"}
+{"entry": 25, "date": "1995-08-24", "account": "Réserve €", "currency": "GBP", "memo": "Löhne 08/95", "void": false, "amount": "3315.44"}
+{"entry": 26, "date": "1995-08-28", "account": "Sales:Home", "currency": "ITL", "memo": "Payment – ref 67336", "void": false, "amount": "10633"}
+{"entry": 27, "date": "1995-09-02", "account": "Bank:Crédit Lyonnais", "currency": "ITL", "memo": "Standing order 53847", "void": false, "amount": "-1293755"}
+{"entry": 28, "date": "1995-09-07", "account": "Bank:Deutsche Bank", "currency": "ITL", "memo": "Inv 4591", "void": true, "amount": "1887739"}
+{"entry": 29, "date": "1995-09-10", "account": "Creditors", "currency": "ITL", "memo": "", "void": false, "amount": "-1070006"}
+{"entry": 30, "date": "1995-09-14", "account": "Motor – Fleet", "currency": "ITL", "memo": "Reçu n° 68834", "void": true, "amount": "6462"}
+{"entry": 31, "date": "1995-09-19", "account": "Sales:Home", "currency": "ITL", "memo": "", "void": false, "amount": "-7608"}
+{"entry": 32, "date": "1995-09-29", "account": "Equity:Owner’s Capital", "currency": "ITL", "memo": "", "void": false, "amount": "17411"}
+{"entry": 33, "date": "1995-10-03", "account": "Sales:Export", "currency": "USD", "memo": "Inv   14114   paid", "void": false, "amount": "5276.01"}
+{"entry": 34, "date": "1995-10-13", "account": "Equity:Owner’s Capital", "currency": "USD", "memo": "Adj.......84694", "void": false, "amount": "9589.78"}
+{"entry": 35, "date": "1995-10-17", "account": "Réserve €", "currency": "USD", "memo": "Porto & Gebühren", "void": false, "amount": "18001.26"}
+{"entry": 36, "date": "1995-10-20", "account": "Frais généraux", "currency": "DEM", "memo": "==============================", "void": false, "amount": "13705.89"}
+{"entry": 37, "date": "1995-10-26", "account": "Equity:Owner’s Capital", "currency": "DEM", "memo": "Œuvre sociale 3748", "void": true, "amount": "16466.57"}
+{"entry": 38, "date": "1995-11-06", "account": "Bank:Deutsche Bank", "currency": "DEM", "memo": "==============================", "void": false, "amount": "619799.70"}
+{"entry": 39, "date": "1995-11-10", "account": "Wages", "currency": "DEM", "memo": "", "void": false, "amount": "870912.36"}
+{"entry": 40, "date": "1995-11-12", "account": "Wages", "currency": "DEM", "memo": "Frais d’agence 85025", "void": false, "amount": "-519044588.88"}
+{"entry": 41, "date": "1995-11-24", "account": "Bank:Barclays", "currency": "DEM", "memo": "Übertrag ——— 580", "void": true, "amount": "-1845876.94"}
+{"entry": 42, "date": "1995-11-29", "account": "Motor – Fleet", "currency": "DEM", "memo": "“Rush” order 75080", "void": false, "amount": "-17026.62"}
+{"entry": 43, "date": "1995-12-03", "account": "Suspense", "currency": "DEM", "memo": "Reçu n° 23150", "void": true, "amount": "-173825.73"}
+{"entry": 44, "date": "1995-12-07", "account": "Wages", "currency": "DEM", "memo": "Œuvre sociale 43990", "void": false, "amount": "-8001.92"}
+{"entry": 45, "date": "1995-12-17", "account": "Creditors", "currency": "DEM", "memo": "Frais d’agence 86697", "void": false, "amount": "-1757046.63"}
+{"entry": 46, "date": "1995-12-20", "account": "Motor – Fleet", "currency": "DEM", "memo": "Zinsen Q4/95", "void": false, "amount": "1736.46"}
+{"entry": 47, "date": "1995-10-22", "account": "Equity:Owner’s Capital", "currency": "DEM", "memo": "Standing order 85730", "void": false, "amount": "12624.92"}
+{"entry": 48, "date": "1995-12-31", "account": "Motor – Fleet", "currency": "DEM", "memo": "€ float top-up", "void": true, "amount": "-15284.01"}
+{"entry": 49, "date": "1996-01-01", "account": "Rent & Rates", "currency": "DEM", "memo": "Stationery --------------------", "void": false, "amount": "876635143.11"}
+{"entry": 50, "date": "1996-01-06", "account": "Frais généraux", "currency": "JPY", "memo": "", "void": false, "amount": "-19004"}
+{"entry": 51, "date": "1996-01-11", "account": "Suspense", "currency": "JPY", "memo": "Rückerstattung 44600", "void": true, "amount": "-589618"}
+{"entry": 52, "date": "1996-01-16", "account": "Creditors", "currency": "JPY", "memo": "“Rush” order 32608", "void": true, "amount": "-1968"}
+{"entry": 53, "date": "1996-01-20", "account": "Wages", "currency": "JPY", "memo": "Petty cash – 08/05", "void": false, "amount": "-9832"}
+{"entry": 54, "date": "1996-01-25", "account": "Réserve €", "currency": "JPY", "memo": "", "void": false, "amount": "12524"}
+{"entry": 55, "date": "1996-02-04", "account": "Bank:Barclays", "currency": "KWD", "memo": "", "void": true, "amount": "6587.493"}
+{"entry": 56, "date": "1996-02-09", "account": "Equity:Owner’s Capital", "currency": "KWD", "memo": "BACS 88683", "void": true, "amount": "6549.156"}
+{"entry": 57, "date": "1996-02-11", "account": "Frais généraux", "currency": "KWD", "memo": "Café Nero 90826", "void": false, "amount": "4460.009"}
+{"entry": 58, "date": "1996-02-18", "account": "Sales:Export", "currency": "KWD", "memo": "Café Nero 83652", "void": false, "amount": "9228.907"}
+{"entry": 59, "date": "1996-02-20", "account": "Frais généraux", "currency": "KWD", "memo": "Frais d’agence 62603", "void": false, "amount": "6565.328"}
+{"entry": 60, "date": "1996-02-28", "account": "Réserve €", "currency": "KWD", "memo": "Rückerstattung 15383", "void": false, "amount": "-610768.233"}
+{"entry": 61, "date": "1996-03-01", "account": "Sales:Home", "currency": "KWD", "memo": "€ float top-up", "void": false, "amount": "3197.486"}
+{"entry": 62, "date": "1996-03-06", "account": "Kasse Zürich", "currency": "KWD", "memo": "Chq    40425", "void": true, "amount": "-5272.747"}
+{"entry": 63, "date": "1996-03-10", "account": "Zinsen & Gebühren", "currency": "KWD", "memo": "Löhne 03/96", "void": false, "amount": "870817.250"}
+{"entry": 64, "date": "1996-03-15", "account": "Equity:Owner’s Capital", "currency": "KWD", "memo": "BACS 50567", "void": false, "amount": "1193466.159"}
+{"entry": 65, "date": "1996-03-07", "account": "Sales:Export", "currency": "KWD", "memo": "Stationery ----", "void": true, "amount": "1274732.573"}
+{"entry": 66, "date": "1996-03-23", "account": "Creditors", "currency": "KWD", "memo": "Löhne 03/96", "void": false, "amount": "-1798883.382"}
+{"entry": 67, "date": "1996-04-04", "account": "Sundry", "currency": "GBP", "memo": "Café Nero 94928", "void": true, "amount": "10793.84"}
+{"entry": 68, "date": "1996-04-09", "account": "Réserve €", "currency": "GBP", "memo": "Porto & Gebühren", "void": false, "amount": "14301.57"}
+{"entry": 69, "date": "1996-04-12", "account": "Zinsen & Gebühren", "currency": "GBP", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 70, "date": "1996-04-17", "account": "Suspense", "currency": "GBP", "memo": "Payment – ref 4892", "void": true, "amount": "-16115.51"}
+{"entry": 71, "date": "1996-04-21", "account": "Motor – Fleet", "currency": "KWD", "memo": "Payment – ref 58092", "void": false, "amount": "-17195.404"}
+{"entry": 72, "date": "1996-04-29", "account": "Bank:Crédit Lyonnais", "currency": "KWD", "memo": "Frais d’agence 79198", "void": false, "amount": "16070.981"}
+{"entry": 73, "date": "1996-05-03", "account": "Bank:Barclays", "currency": "CHF", "memo": "", "void": false, "amount": "18076.31"}
+{"entry": 74, "date": "1996-05-14", "account": "Suspense", "currency": "CHF", "memo": "Inv   89208   paid", "void": false, "amount": "-717453163.19"}
+{"entry": 75, "date": "1996-05-18", "account": "Bank:Deutsche Bank", "currency": "CHF", "memo": "", "void": false, "amount": "98939.49"}
+{"entry": 76, "date": "1996-05-25", "account": "Zinsen & Gebühren", "currency": "ITL", "memo": "Rückerstattung 42861", "void": false, "amount": "-686014"}
+{"entry": 77, "date": "1996-05-26", "account": "Réserve €", "currency": "ITL", "memo": "==============================", "void": false, "amount": "-12868"}
+{"entry": 78, "date": "1996-06-03", "account": "Sales:Export", "currency": "ITL", "memo": "Payment – ref 35388", "void": false, "amount": "-3546"}
+{"entry": 79, "date": "1996-06-05", "account": "Sales:Home", "currency": "ITL", "memo": "Petty cash – 06/96", "void": false, "amount": "96551"}
+{"entry": 80, "date": "1996-06-10", "account": "Equity:Owner’s Capital", "currency": "GBP", "memo": "Bank chgs   06/96", "void": false, "amount": "931239.77"}
+{"entry": 81, "date": "1996-06-18", "account": "Zinsen & Gebühren", "currency": "GBP", "memo": "Payment – ref 52282", "void": false, "amount": "516080.08"}
+{"entry": 82, "date": "1996-06-26", "account": "Sales:Home", "currency": "KWD", "memo": "", "void": false, "amount": "-7695.150"}
+{"entry": 83, "date": "1996-06-28", "account": "Bank:Crédit Lyonnais", "currency": "DEM", "memo": "Petty cash – 06/96", "void": true, "amount": "18931.06"}
+{"entry": 84, "date": "1996-07-04", "account": "Wages", "currency": "DEM", "memo": "", "void": false, "amount": "2425.52"}
+{"entry": 85, "date": "1996-07-14", "account": "Equity:Owner’s Capital", "currency": "GBP", "memo": "Chq 58967", "void": false, "amount": "-9758.74"}
+{"entry": 86, "date": "1996-07-18", "account": "Rent & Rates", "currency": "GBP", "memo": "Standing order 10098", "void": false, "amount": "12574.87"}
+{"entry": 87, "date": "1996-07-22", "account": "Suspense", "currency": "KWD", "memo": "Corrected", "void": false, "amount": "16620.607"}
+{"entry": 88, "date": "1996-07-26", "account": "Debtors", "currency": "KWD", "memo": "Petty cash – 07/96", "void": false, "amount": "8880.704"}
+{"entry": 89, "date": "1996-08-01", "account": "Bank:Barclays", "currency": "DEM", "memo": "Reçu n° 17704", "void": false, "amount": "929236.97"}
+{"entry": 90, "date": "1996-08-04", "account": "Bank:Barclays", "currency": "DEM", "memo": "", "void": true, "amount": "10581.18"}
+{"entry": 91, "date": "1996-08-07", "account": "Bank:Deutsche Bank", "currency": "GBP", "memo": "Petty cash – 08/96", "void": false, "amount": "455576.82"}
+{"entry": 92, "date": "1996-08-14", "account": "Bank:Crédit Lyonnais", "currency": "GBP", "memo": "Œuvre sociale 13107", "void": false, "amount": "4289.32"}
+{"entry": 93, "date": "1996-08-19", "account": "Bank:Barclays", "currency": "GBP", "memo": "", "void": false, "amount": "-16092.34"}
+{"entry": 94, "date": "1996-08-22", "account": "Sales:Export", "currency": "GBP", "memo": "", "void": false, "amount": "-10086.23"}
+{"entry": 95, "date": "1996-08-25", "account": "Debtors", "currency": "GBP", "memo": "", "void": true, "amount": "-9428.21"}
+{"entry": 96, "date": "1996-08-24", "account": "Equity:Owner’s Capital", "currency": "GBP", "memo": "Payment – ref 6114", "void": true, "amount": "-15444.26"}
+{"entry": 97, "date": "1996-09-06", "account": "Réserve €", "currency": "GBP", "memo": "€ float top-up", "void": true, "amount": "-550559.41"}
+{"entry": 98, "date": "1996-09-10", "account": "Sundry", "currency": "FRF", "memo": "Standing order 79387", "void": false, "amount": "-6868.85"}
+{"entry": 99, "date": "1996-09-16", "account": "Creditors", "currency": "FRF", "memo": "“Rush” order 25516", "void": false, "amount": "13171.48"}
+{"entry": 100, "date": "1996-09-20", "account": "Sales:Home", "currency": "FRF", "memo": "", "void": false, "amount": "200928.57"}
+{"entry": 101, "date": "1996-09-23", "account": "Sales:Home", "currency": "FRF", "memo": "", "void": false, "amount": "324367.23"}
+{"entry": 102, "date": "1996-10-12", "account": "Wages", "currency": "CHF", "memo": "Petty cash – 10/96", "void": true, "amount": "981096.86"}
+{"entry": 103, "date": "1996-10-17", "account": "Sundry", "currency": "CHF", "memo": "", "void": false, "amount": "9236.64"}
+{"entry": 104, "date": "1996-10-27", "account": "Motor – Fleet", "currency": "CHF", "memo": "Payment – ref 71339", "void": false, "amount": "3558.68"}
+{"entry": 105, "date": "1996-10-28", "account": "Suspense", "currency": "CHF", "memo": "Petty cash – 10/96", "void": false, "amount": "6154.22"}
+{"entry": 106, "date": "1996-09-09", "account": "Debtors", "currency": "CHF", "memo": "", "void": false, "amount": "-1112679.31"}
+{"entry": 107, "date": "1996-11-07", "account": "Bank:Crédit Lyonnais", "currency": "CHF", "memo": "", "void": false, "amount": "-494101.80"}
+{"entry": 108, "date": "1996-11-12", "account": "Sales:Export", "currency": "CHF", "memo": "Chq 90912", "void": false, "amount": "1250482.47"}
+{"entry": 109, "date": "1996-11-16", "account": "Sales:Export", "currency": "CHF", "memo": "Rückerstattung 3262", "void": false, "amount": "14621.82"}
+{"entry": 110, "date": "1996-11-23", "account": "Réserve €", "currency": "CHF", "memo": "Chq 33847", "void": false, "amount": "5441.75"}
+{"entry": 111, "date": "1996-11-27", "account": "Debtors", "currency": "USD", "memo": "**** see file 55925 ****", "void": false, "amount": "-1320676.74"}
+{"entry": 112, "date": "1996-11-21", "account": "Suspense", "currency": "USD", "memo": "", "void": true, "amount": "2442.04"}
+{"entry": 113, "date": "1996-10-04", "account": "Sundry", "currency": "USD", "memo": "", "void": false, "amount": "978157.24"}
+{"entry": 114, "date": "1996-12-13", "account": "Motor – Fleet", "currency": "JPY", "memo": "", "void": false, "amount": "19827"}
+{"entry": 115, "date": "1996-12-30", "account": "Bank:Deutsche Bank", "currency": "JPY", "memo": "Bank chgs   12/96", "void": true, "amount": "1258"}
+{"entry": 116, "date": "1997-01-12", "account": "Suspense", "currency": "JPY", "memo": "", "void": false, "amount": "4005"}
+{"entry": 117, "date": "1997-01-16", "account": "Sales:Home", "currency": "DEM", "memo": "Stationery --------------------", "void": true, "amount": "9820.77"}
+{"entry": 118, "date": "1997-01-21", "account": "Sales:Export", "currency": "DEM", "memo": "", "void": false, "amount": "5645.92"}
+{"entry": 119, "date": "1997-01-24", "account": "Creditors", "currency": "FRF", "memo": "Übertrag ——— 68150", "void": false, "amount": "12859.36"}
+{"entry": 120, "date": "1997-01-28", "account": "Creditors", "currency": "FRF", "memo": "Reçu n° 86472", "void": false, "amount": "359540.00"}
+{"entry": 121, "date": "1997-02-06", "account": "Wages", "currency": "DEM", "memo": "", "void": false, "amount": "15020.14"}
+{"entry": 122, "date": "1997-02-13", "account": "Réserve €", "currency": "DEM", "memo": "Übertrag ——— 22510", "void": false, "amount": "295381.75"}
+{"entry": 123, "date": "1997-02-16", "account": "Suspense", "currency": "DEM", "memo": "Payment – ref 40664", "void": false, "amount": "720928104.33"}
+{"entry": 124, "date": "1997-02-20", "account": "Motor – Fleet", "currency": "DEM", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 125, "date": "1996-12-31", "account": "Bank:Barclays", "currency": "USD", "memo": "Frais d’agence 23430", "void": false, "amount": "779704.31"}
+{"entry": 126, "date": "1997-03-11", "account": "Suspense", "currency": "USD", "memo": "", "void": true, "amount": "1954013.21"}
+{"entry": 127, "date": "1997-03-22", "account": "Frais généraux", "currency": "USD", "memo": "Inv 28382", "void": false, "amount": "-118.23"}
+{"entry": 128, "date": "1997-03-26", "account": "Bank:Deutsche Bank", "currency": "USD", "memo": "Corrected", "void": true, "amount": "12027.29"}
+{"entry": 129, "date": "1997-03-29", "account": "Sales:Export", "currency": "USD", "memo": "", "void": false, "amount": "7192.62"}
+{"entry": 130, "date": "1997-04-02", "account": "Sundry", "currency": "DEM", "memo": "Stationery --------------------", "void": false, "amount": "992815831.05"}
+{"entry": 131, "date": "1997-04-08", "account": "Zinsen & Gebühren", "currency": "DEM", "memo": "**** see file 66453 ****", "void": false, "amount": "0.00"}
+{"entry": 132, "date": "1997-04-12", "account": "Frais généraux", "currency": "CHF", "memo": "Standing order 17768", "void": true, "amount": "19843.29"}
+{"entry": 133, "date": "1997-04-17", "account": "Sundry", "currency": "CHF", "memo": "Stationery --------------------", "void": true, "amount": "707065.75"}
+{"entry": 134, "date": "1997-04-23", "account": "Rent & Rates", "currency": "CHF", "memo": "Übertrag ——— 91945", "void": false, "amount": "-13797.62"}
+{"entry": 135, "date": "1997-04-24", "account": "Equity:Owner’s Capital", "currency": "CHF", "memo": "Zinsen Q2/97", "void": false, "amount": "-5634.36"}
+{"entry": 136, "date": "1997-03-08", "account": "Bank:Crédit Lyonnais", "currency": "JPY", "memo": "Stationery ----", "void": false, "amount": "16740"}
+{"entry": 137, "date": "1997-05-03", "account": "Sales:Home", "currency": "KWD", "memo": "Café Nero 9151", "void": false, "amount": "281377.270"}
+{"entry": 138, "date": "1997-05-09", "account": "Réserve €", "currency": "KWD", "memo": "“Rush” order 76895", "void": false, "amount": "5502.691"}
+{"entry": 139, "date": "1997-05-15", "account": "Suspense", "currency": "KWD", "memo": "Stationery ----", "void": true, "amount": "1947240.989"}
+{"entry": 140, "date": "1997-05-27", "account": "Bank:Deutsche Bank", "currency": "KWD", "memo": "Porto & Gebühren", "void": false, "amount": "14967.862"}
+{"entry": 141, "date": "1997-06-03", "account": "Debtors", "currency": "KWD", "memo": "Porto & Gebühren", "void": false, "amount": "3628.706"}
+{"entry": 142, "date": "1997-06-07", "account": "Sundry", "currency": "KWD", "memo": "", "void": false, "amount": "-9602.310"}
+{"entry": 143, "date": "1997-06-12", "account": "Kasse Zürich", "currency": "USD", "memo": "", "void": false, "amount": "8291.36"}
+{"entry": 144, "date": "1997-05-02", "account": "Sales:Home", "currency": "USD", "memo": "Inv 6042", "void": false, "amount": "-1903.10"}
+{"entry": 145, "date": "1997-06-23", "account": "Rent & Rates", "currency": "JPY", "memo": "Porto & Gebühren", "void": true, "amount": "6634"}
+{"entry": 146, "date": "1997-06-05", "account": "Kasse Zürich", "currency": "FRF", "memo": "BACS 89661", "void": false, "amount": "4152.55"}
+{"entry": 147, "date": "1997-07-09", "account": "Rent & Rates", "currency": "GBP", "memo": "Frais d’agence 27830", "void": false, "amount": "-617.12"}
+{"entry": 148, "date": "1997-07-14", "account": "Motor – Fleet", "currency": "GBP", "memo": "Café Nero 15842", "void": false, "amount": "243161.37"}
+{"entry": 149, "date": "1997-07-16", "account": "Motor – Fleet", "currency": "GBP", "memo": "Übertrag ——— 89137", "void": true, "amount": "-9602.27"}
+{"entry": 150, "date": "1997-07-21", "account": "Bank:Deutsche Bank", "currency": "USD", "memo": "Übertrag ——— 97769", "void": false, "amount": "13801.97"}
+{"entry": 151, "date": "1997-08-05", "account": "Bank:Barclays", "currency": "USD", "memo": "Chq    95298", "void": false, "amount": "13696.83"}
+{"entry": 152, "date": "1997-08-09", "account": "Bank:Crédit Lyonnais", "currency": "USD", "memo": "Inv   5100   paid", "void": false, "amount": "-1107634.85"}
+{"entry": 153, "date": "1997-08-15", "account": "Equity:Owner’s Capital", "currency": "USD", "memo": "", "void": false, "amount": "9916.83"}
+{"entry": 154, "date": "1997-08-19", "account": "Motor – Fleet", "currency": "USD", "memo": "Café Nero 5726", "void": true, "amount": "18194.08"}
+{"entry": 155, "date": "1997-08-22", "account": "Creditors", "currency": "JPY", "memo": "Café Nero 54332", "void": false, "amount": "749237"}
+{"entry": 156, "date": "1997-09-05", "account": "Wages", "currency": "JPY", "memo": "", "void": false, "amount": "0"}
+{"entry": 157, "date": "1997-09-08", "account": "Creditors", "currency": "JPY", "memo": "Reçu n° 79164", "void": false, "amount": "1353187"}
+{"entry": 158, "date": "1997-09-20", "account": "Suspense", "currency": "CHF", "memo": "==============================", "void": false, "amount": "656838.25"}
+{"entry": 159, "date": "1997-10-01", "account": "Creditors", "currency": "CHF", "memo": "", "void": false, "amount": "-2773.56"}
+{"entry": 160, "date": "1997-10-09", "account": "Creditors", "currency": "CHF", "memo": "Œuvre sociale 31657", "void": false, "amount": "1742409.06"}
+{"entry": 161, "date": "1997-10-18", "account": "Suspense", "currency": "CHF", "memo": "Porto & Gebühren", "void": false, "amount": "3148.10"}
+{"entry": 162, "date": "1997-10-19", "account": "Bank:Barclays", "currency": "CHF", "memo": "Übertrag ——— 89436", "void": false, "amount": "974.94"}
+{"entry": 163, "date": "1997-09-01", "account": "Bank:Deutsche Bank", "currency": "CHF", "memo": "Œuvre sociale 2844", "void": false, "amount": "10824.17"}
+{"entry": 164, "date": "1997-10-28", "account": "Sales:Home", "currency": "CHF", "memo": "Bank chgs   10/97", "void": false, "amount": "753115909.14"}
+{"entry": 165, "date": "1997-11-02", "account": "Sales:Export", "currency": "CHF", "memo": "Bank chgs   11/97", "void": false, "amount": "-11883.92"}
+{"entry": 166, "date": "1997-11-06", "account": "Bank:Deutsche Bank", "currency": "CHF", "memo": "“Rush” order 59345", "void": false, "amount": "-600543491.74"}
+{"entry": 167, "date": "1997-11-13", "account": "Sundry", "currency": "CHF", "memo": "Adj.......13523", "void": false, "amount": "-18809.14"}
+{"entry": 168, "date": "1997-11-16", "account": "Wages", "currency": "DEM", "memo": "Zinsen Q4/97", "void": false, "amount": "-1861664.59"}
+{"entry": 169, "date": "1997-10-27", "account": "Equity:Owner’s Capital", "currency": "DEM", "memo": "", "void": false, "amount": "-14323.91"}
+{"entry": 170, "date": "1997-11-27", "account": "Creditors", "currency": "DEM", "memo": "Payment – ref 25527", "void": false, "amount": "1231526.16"}
+{"entry": 171, "date": "1997-10-02", "account": "Zinsen & Gebühren", "currency": "DEM", "memo": "Zinsen Q4/97", "void": true, "amount": "10074.29"}
+{"entry": 172, "date": "1997-10-05", "account": "Kasse Zürich", "currency": "DEM", "memo": "Stationery ----", "void": false, "amount": "5390.02"}
+{"entry": 173, "date": "1997-12-11", "account": "Motor – Fleet", "currency": "DEM", "memo": "Inv 60949", "void": false, "amount": "-87179418.09"}
+{"entry": 174, "date": "1997-12-16", "account": "Creditors", "currency": "DEM", "memo": "Payment – ref 90604", "void": true, "amount": "-6431.08"}
+{"entry": 175, "date": "1997-12-21", "account": "Bank:Barclays", "currency": "DEM", "memo": "Stationery ----", "void": false, "amount": "12773.25"}
+{"entry": 176, "date": "1997-12-25", "account": "Kasse Zürich", "currency": "DEM", "memo": "**** see file 15420 ****", "void": false, "amount": "1423183.41"}
+{"entry": 177, "date": "1997-12-28", "account": "Creditors", "currency": "KWD", "memo": "Standing order 91297", "void": true, "amount": "-405.480"}
+{"entry": 178, "date": "1998-01-01", "account": "Debtors", "currency": "DEM", "memo": "Adj.......59391", "void": false, "amount": "2206.10"}
+{"entry": 179, "date": "1998-01-15", "account": "Suspense", "currency": "DEM", "memo": "Stationery --------------------", "void": false, "amount": "-2708.49"}
+{"entry": 180, "date": "1998-01-18", "account": "Creditors", "currency": "DEM", "memo": "Rückerstattung 77049", "void": false, "amount": "16706.42"}
+{"entry": 181, "date": "1998-01-23", "account": "Zinsen & Gebühren", "currency": "DEM", "memo": "Corrected", "void": false, "amount": "10750.60"}
+{"entry": 182, "date": "1998-01-28", "account": "Motor – Fleet", "currency": "DEM", "memo": "", "void": false, "amount": "16489.51"}
+{"entry": 183, "date": "1998-02-19", "account": "Bank:Barclays", "currency": "KWD", "memo": "Inv   87317   paid", "void": false, "amount": "6059.698"}
+{"entry": 184, "date": "1998-03-07", "account": "Bank:Deutsche Bank", "currency": "KWD", "memo": "Porto & Gebühren", "void": false, "amount": "-15603.453"}
+{"entry": 185, "date": "1998-03-11", "account": "Réserve €", "currency": "KWD", "memo": "Stationery --------------------", "void": true, "amount": "213840.012"}
+{"entry": 186, "date": "1998-03-17", "account": "Creditors", "currency": "KWD", "memo": "Standing order 94951 – rent for 03/98 per lease schedule", "void": false, "amount": "4625.241"}
+{"entry": 187, "date": "1998-03-20", "account": "Creditors", "currency": "KWD", "memo": "", "void": false, "amount": "14992.013"}
+{"entry": 188, "date": "1998-03-25", "account": "Creditors", "currency": "GBP", "memo": "Inv 17900", "void": false, "amount": "-1666050.02"}
+{"entry": 189, "date": "1998-03-28", "account": "Equity:Owner’s Capital", "currency": "GBP", "memo": "BACS 74945 – salaries 03/98   net of deductions   see payroll file 74945   approved by FD", "void": true, "amount": "-16488.23"}
+{"entry": 190, "date": "1998-04-11", "account": "Kasse Zürich", "currency": "GBP", "memo": "", "void": false, "amount": "-14922.23"}
+{"entry": 191, "date": "1998-04-18", "account": "Suspense", "currency": "GBP", "memo": "Rückerstattung 15369", "void": false, "amount": "18940.20"}
+{"entry": 192, "date": "1998-04-23", "account": "Sales:Export", "currency": "CHF", "memo": "", "void": false, "amount": "1019147.52"}
+{"entry": 193, "date": "1998-04-29", "account": "Sales:Export", "currency": "CHF", "memo": "Stationery ----", "void": false, "amount": "-909664.23"}
+{"entry": 194, "date": "1998-05-04", "account": "Frais généraux", "currency": "CHF", "memo": "Adj.......92717", "void": false, "amount": "82901.96"}
+{"entry": 195, "date": "1998-05-09", "account": "Wages", "currency": "FRF", "memo": "Reçu n° 30366", "void": false, "amount": "10283.02"}
+{"entry": 196, "date": "1998-05-13", "account": "Kasse Zürich", "currency": "DEM", "memo": "Chq 37977", "void": false, "amount": "-12889.86"}
+{"entry": 197, "date": "1998-05-17", "account": "Sales:Export", "currency": "ITL", "memo": "", "void": false, "amount": "0"}
+{"entry": 198, "date": "1998-05-25", "account": "Motor – Fleet", "currency": "ITL", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 05/98", "void": false, "amount": "4459"}
+{"entry": 199, "date": "1998-05-27", "account": "Bank:Barclays", "currency": "ITL", "memo": "Café Nero 70994", "void": false, "amount": "144"}
+{"entry": 200, "date": "1998-06-01", "account": "Creditors", "currency": "ITL", "memo": "€ float top-up", "void": false, "amount": "-1918226"}
+{"entry": 201, "date": "1998-05-30", "account": "Bank:Barclays", "currency": "ITL", "memo": "", "void": false, "amount": "5142"}
+{"entry": 202, "date": "1998-06-12", "account": "Sales:Export", "currency": "ITL", "memo": "Porto & Gebühren", "void": false, "amount": "-286432"}
+{"entry": 203, "date": "1998-06-15", "account": "Sales:Export", "currency": "ITL", "memo": "Zinsen Q2/98 – Festgeld 78589   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "4418"}
+{"entry": 204, "date": "1998-06-18", "account": "Motor – Fleet", "currency": "ITL", "memo": "BACS 62297 – salaries 06/98   net of deductions   see payroll file 62297   approved by FD", "void": false, "amount": "1299679"}
+{"entry": 205, "date": "1998-06-24", "account": "Bank:Crédit Lyonnais", "currency": "ITL", "memo": "", "void": false, "amount": "-15638"}
+{"entry": 206, "date": "1998-06-28", "account": "Sales:Export", "currency": "ITL", "memo": "Löhne 06/98", "void": false, "amount": "-620"}
+{"entry": 207, "date": "1998-07-09", "account": "Kasse Zürich", "currency": "ITL", "memo": "Löhne 07/98", "void": false, "amount": "16990"}
+{"entry": 208, "date": "1998-07-13", "account": "Suspense", "currency": "ITL", "memo": "Inv 13829", "void": false, "amount": "1412336"}
+{"entry": 209, "date": "1998-07-18", "account": "Sales:Home", "currency": "ITL", "memo": "", "void": false, "amount": "-99152498514"}
+{"entry": 210, "date": "1998-07-23", "account": "Zinsen & Gebühren", "currency": "ITL", "memo": "Bank chgs   07/98", "void": false, "amount": "18433"}
+{"entry": 211, "date": "1998-07-26", "account": "Frais généraux", "currency": "CHF", "memo": "Zinsen Q3/98", "void": false, "amount": "11851.37"}
+{"entry": 212, "date": "1998-07-31", "account": "Sundry", "currency": "CHF", "memo": "Chq    18101", "void": true, "amount": "707361.39"}
+{"entry": 213, "date": "1998-08-05", "account": "Rent & Rates", "currency": "DEM", "memo": "Inv   37150   paid", "void": false, "amount": "-11529.52"}
+{"entry": 214, "date": "1998-08-10", "account": "Creditors", "currency": "DEM", "memo": "==============================", "void": true, "amount": "-8151.99"}
+{"entry": 215, "date": "1998-08-19", "account": "Réserve €", "currency": "CHF", "memo": "Chq 71971 returned unpaid – “refer to drawer”   re-presented 08/98   bank charge …", "void": false, "amount": "0.00"}
+{"entry": 216, "date": "1998-08-22", "account": "Rent & Rates", "currency": "ITL", "memo": "Transfer to reserve as agreed at the board meeting of 08/98   see minutes", "void": false, "amount": "-1401372"}
+{"entry": 217, "date": "1998-08-27", "account": "Zinsen & Gebühren", "currency": "ITL", "memo": "Chq    62142", "void": false, "amount": "6910"}
+{"entry": 218, "date": "1998-08-17", "account": "Bank:Barclays", "currency": "USD", "memo": "Payment – ref 31162", "void": true, "amount": "619.59"}
+{"entry": 219, "date": "1998-09-14", "account": "Sundry", "currency": "KWD", "memo": "Frais d’agence 85629", "void": false, "amount": "0.000"}
+{"entry": 220, "date": "1998-09-17", "account": "Kasse Zürich", "currency": "KWD", "memo": "Reçu n° 72345", "void": false, "amount": "774039.703"}
+{"entry": 221, "date": "1998-09-22", "account": "Motor – Fleet", "currency": "JPY", "memo": "", "void": false, "amount": "1361872"}
+{"entry": 222, "date": "1998-09-28", "account": "Debtors", "currency": "FRF", "memo": "BACS 30445", "void": false, "amount": "267985.78"}
+{"entry": 223, "date": "1998-10-01", "account": "Equity:Owner’s Capital", "currency": "FRF", "memo": "Café Nero 34392", "void": false, "amount": "-6059.31"}
+{"entry": 224, "date": "1998-10-06", "account": "Motor – Fleet", "currency": "FRF", "memo": "**** see file 42218 ****", "void": false, "amount": "1797678.83"}
+{"entry": 225, "date": "1998-10-12", "account": "Suspense", "currency": "FRF", "memo": "Café Nero 80807", "void": false, "amount": "1415016.93"}
+{"entry": 226, "date": "1998-10-15", "account": "Sundry", "currency": "FRF", "memo": "", "void": false, "amount": "1996997.02"}
+{"entry": 227, "date": "1998-10-19", "account": "Zinsen & Gebühren", "currency": "FRF", "memo": "**** see file 93481 ****", "void": false, "amount": "-1290159.50"}
+{"entry": 228, "date": "1998-10-26", "account": "Debtors", "currency": "FRF", "memo": "BACS 80018", "void": false, "amount": "-5564.22"}
+{"entry": 229, "date": "1998-10-30", "account": "Sales:Export", "currency": "DEM", "memo": "Stationery ----", "void": false, "amount": "15921.68"}
+{"entry": 230, "date": "1998-11-07", "account": "Sales:Home", "currency": "FRF", "memo": "Inv   96623   paid", "void": false, "amount": "7357.41"}
+{"entry": 231, "date": "1998-11-11", "account": "Kasse Zürich", "currency": "GBP", "memo": "Löhne 11/98", "void": true, "amount": "2627.46"}
+{"entry": 232, "date": "1998-11-28", "account": "Creditors", "currency": "GBP", "memo": "", "void": false, "amount": "8886.17"}
+{"entry": 233, "date": "1998-11-29", "account": "Bank:Deutsche Bank", "currency": "FRF", "memo": "Standing order 40848", "void": false, "amount": "-6768.33"}
+{"entry": 234, "date": "1998-10-29", "account": "Rent & Rates", "currency": "FRF", "memo": "Transfer to reserve as agreed at the board meeting of 10/98   see minutes", "void": false, "amount": "5548.08"}
+{"entry": 235, "date": "1998-12-15", "account": "Rent & Rates", "currency": "JPY", "memo": "Zinsen Q4/98 – Festgeld 73457   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "-1926"}
+{"entry": 236, "date": "1998-12-17", "account": "Bank:Crédit Lyonnais", "currency": "JPY", "memo": "Café Nero 6063", "void": false, "amount": "1866623"}
+{"entry": 237, "date": "1998-12-01", "account": "Frais généraux", "currency": "JPY", "memo": "Œuvre sociale 87874", "void": false, "amount": "13140"}
+{"entry": 238, "date": "1998-12-28", "account": "Suspense", "currency": "JPY", "memo": "Zinsen Q4/98", "void": false, "amount": "8076"}
+{"entry": 239, "date": "1998-11-03", "account": "Motor – Fleet", "currency": "JPY", "memo": "Café Nero 8468", "void": false, "amount": "-1295610"}
+{"entry": 240, "date": "1999-01-06", "account": "Suspense", "currency": "JPY", "memo": "Bank chgs   01/99", "void": false, "amount": "15032"}
+{"entry": 241, "date": "1999-01-11", "account": "Creditors", "currency": "JPY", "memo": "Löhne 01/99", "void": false, "amount": "17587"}
+{"entry": 242, "date": "1999-01-18", "account": "Sales:Export", "currency": "JPY", "memo": "Zinsen Q1/99", "void": false, "amount": "3711"}
+{"entry": 243, "date": "1999-01-26", "account": "Equity:Owner’s Capital", "currency": "JPY", "memo": "", "void": false, "amount": "17712"}
+{"entry": 244, "date": "1999-01-29", "account": "Bank:Crédit Lyonnais", "currency": "JPY", "memo": "BACS 82276", "void": false, "amount": "-1002"}
+{"entry": 245, "date": "1999-02-04", "account": "Sundry", "currency": "JPY", "memo": "Standing order 65295", "void": false, "amount": "-53"}
+{"entry": 246, "date": "1999-02-08", "account": "Equity:Owner’s Capital", "currency": "JPY", "memo": "Transfer to reserve as agreed at the board meeting of 02/99   see minutes", "void": false, "amount": "0"}
+{"entry": 247, "date": "1999-02-04", "account": "Sales:Export", "currency": "JPY", "memo": "Café Nero 13654", "void": true, "amount": "9835"}
+{"entry": 248, "date": "1999-02-26", "account": "Rent & Rates", "currency": "KWD", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 02/99", "void": false, "amount": "9367.538"}
+{"entry": 249, "date": "1999-02-28", "account": "Réserve €", "currency": "KWD", "memo": "Chq 93820 returned unpaid – “refer to drawer”   re-presented 02/99   bank charge …", "void": false, "amount": "1437.932"}
+{"entry": 250, "date": "1999-03-08", "account": "Sundry", "currency": "KWD", "memo": "Standing order 85267", "void": false, "amount": "907720.635"}
+{"entry": 251, "date": "1999-03-10", "account": "Suspense", "currency": "KWD", "memo": "Inv   32616   paid", "void": false, "amount": "6547.535"}
+{"entry": 252, "date": "1999-03-16", "account": "Motor – Fleet", "currency": "KWD", "memo": "Zinsen Q1/99 – Festgeld 90725   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "-12970.161"}
+{"entry": 253, "date": "1999-03-20", "account": "Debtors", "currency": "JPY", "memo": "Standing order 20621 – rent for 03/99 per lease schedule", "void": false, "amount": "-17416"}
+{"entry": 254, "date": "1999-02-26", "account": "Rent & Rates", "currency": "DEM", "memo": "Frais d’agence 53522", "void": false, "amount": "2144.53"}
+{"entry": 255, "date": "1999-03-16", "account": "Sales:Home", "currency": "GBP", "memo": "Übertrag ——— 2834", "void": false, "amount": "894301.25"}
+{"entry": 256, "date": "1999-04-02", "account": "Zinsen & Gebühren", "currency": "DEM", "memo": "Stationery --------------------", "void": false, "amount": "12601.45"}
+{"entry": 257, "date": "1999-04-09", "account": "Kasse Zürich", "currency": "DEM", "memo": "Transfer to reserve as agreed at the board meeting of 04/99   see minutes", "void": false, "amount": "0.00"}
+{"entry": 258, "date": "1999-04-14", "account": "Frais généraux", "currency": "KWD", "memo": "Standing order 97892 – rent for 04/99 per lease schedule", "void": false, "amount": "-2988.401"}
+{"entry": 259, "date": "1999-04-06", "account": "Motor – Fleet", "currency": "KWD", "memo": "Stationery ----", "void": false, "amount": "-1319772.112"}
+{"entry": 260, "date": "1999-05-02", "account": "Wages", "currency": "KWD", "memo": "Übertrag ——— 57849", "void": false, "amount": "-15901.916"}
+{"entry": 261, "date": "1999-03-13", "account": "Bank:Crédit Lyonnais", "currency": "KWD", "memo": "Stationery ----", "void": false, "amount": "-14861.606"}
+{"entry": 262, "date": "1999-04-05", "account": "Sales:Export", "currency": "KWD", "memo": "€ float top-up", "void": false, "amount": "-62113036.497"}
+{"entry": 263, "date": "1999-05-13", "account": "Zinsen & Gebühren", "currency": "KWD", "memo": "Bank chgs   05/99", "void": false, "amount": "7634.055"}
+{"entry": 264, "date": "1999-05-18", "account": "Equity:Owner’s Capital", "currency": "KWD", "memo": "Inv 28206", "void": false, "amount": "-12732.325"}
+{"entry": 265, "date": "1999-05-25", "account": "Rent & Rates", "currency": "JPY", "memo": "“Rush” order 76340", "void": false, "amount": "-1646820"}
+{"entry": 266, "date": "1999-06-02", "account": "Réserve €", "currency": "JPY", "memo": "Œuvre sociale 6925", "void": false, "amount": "52213558120"}
+{"entry": 267, "date": "1999-06-07", "account": "Frais généraux", "currency": "JPY", "memo": "Chq    54621", "void": false, "amount": "7398"}
+{"entry": 268, "date": "1999-06-12", "account": "Sundry", "currency": "JPY", "memo": "Inv 60395", "void": false, "amount": "-244990"}
+{"entry": 269, "date": "1999-06-15", "account": "Bank:Barclays", "currency": "JPY", "memo": "“Rush” order 47363", "void": false, "amount": "-7764"}
+{"entry": 270, "date": "1999-06-18", "account": "Suspense", "currency": "JPY", "memo": "Payment – ref 39990", "void": true, "amount": "-17777"}
+{"entry": 271, "date": "1999-06-27", "account": "Bank:Deutsche Bank", "currency": "JPY", "memo": "Bank chgs   06/99", "void": false, "amount": "3734"}
+{"entry": 272, "date": "1999-07-03", "account": "Sundry", "currency": "KWD", "memo": "==============================", "void": false, "amount": "-1266.495"}
+{"entry": 273, "date": "1999-07-09", "account": "Sales:Home", "currency": "CHF", "memo": "Chq    10662", "void": false, "amount": "-8464.10"}
+{"entry": 274, "date": "1999-07-14", "account": "Creditors", "currency": "GBP", "memo": "Übertrag ——— 94720", "void": false, "amount": "0.00"}
+{"entry": 275, "date": "1999-07-15", "account": "Bank:Deutsche Bank", "currency": "GBP", "memo": "Adj.......3567", "void": false, "amount": "18668.29"}
+{"entry": 276, "date": "1999-07-20", "account": "Réserve €", "currency": "GBP", "memo": "", "void": false, "amount": "14290.90"}
+{"entry": 277, "date": "1999-08-05", "account": "Kasse Zürich", "currency": "GBP", "memo": "Œuvre sociale 5569", "void": false, "amount": "17215.98"}
+{"entry": 278, "date": "1999-08-10", "account": "Equity:Owner’s Capital", "currency": "GBP", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 08/99", "void": false, "amount": "942487.22"}
+{"entry": 279, "date": "1999-08-14", "account": "Bank:Crédit Lyonnais", "currency": "KWD", "memo": "Petty cash – 08/99", "void": false, "amount": "1974376.331"}
+{"entry": 280, "date": "1999-08-26", "account": "Debtors", "currency": "KWD", "memo": "Chq 5975", "void": false, "amount": "-1351.079"}
+{"entry": 281, "date": "1999-09-02", "account": "Sales:Home", "currency": "KWD", "memo": "", "void": false, "amount": "16186.390"}
+{"entry": 282, "date": "1999-09-08", "account": "Creditors", "currency": "KWD", "memo": "Rückerstattung 98891", "void": false, "amount": "-2657.866"}
+{"entry": 283, "date": "1999-07-27", "account": "Frais généraux", "currency": "KWD", "memo": "Rückerstattung 1525", "void": false, "amount": "-16526.103"}
+{"entry": 284, "date": "1999-09-22", "account": "Bank:Barclays", "currency": "KWD", "memo": "Stationery ----", "void": false, "amount": "4015.835"}
+{"entry": 285, "date": "1999-10-06", "account": "Suspense", "currency": "CHF", "memo": "Frais d’agence 79547", "void": false, "amount": "-4215.20"}
+{"entry": 286, "date": "1999-10-12", "account": "Creditors", "currency": "CHF", "memo": "", "void": false, "amount": "692.84"}
+{"entry": 287, "date": "1999-10-16", "account": "Bank:Deutsche Bank", "currency": "CHF", "memo": "Stationery --------------------", "void": false, "amount": "13335.36"}
+{"entry": 288, "date": "1999-10-19", "account": "Bank:Crédit Lyonnais", "currency": "ITL", "memo": "Standing order 64860", "void": false, "amount": "1464957"}
+{"entry": 289, "date": "1999-10-24", "account": "Rent & Rates", "currency": "ITL", "memo": "Reçu n° 82363", "void": false, "amount": "15130"}
+{"entry": 290, "date": "1999-10-31", "account": "Equity:Owner’s Capital", "currency": "ITL", "memo": "Stationery ----", "void": false, "amount": "8383"}
+{"entry": 291, "date": "1999-11-03", "account": "Kasse Zürich", "currency": "FRF", "memo": "Reçu n° 56691", "void": false, "amount": "1607480.86"}
+{"entry": 292, "date": "1999-11-09", "account": "Rent & Rates", "currency": "FRF", "memo": "Stationery ----", "void": false, "amount": "-262979.24"}
+{"entry": 293, "date": "1999-09-26", "account": "Bank:Crédit Lyonnais", "currency": "CHF", "memo": "Œuvre sociale 45942", "void": false, "amount": "17550.74"}
+{"entry": 294, "date": "1999-11-22", "account": "Sales:Home", "currency": "ITL", "memo": "Zinsen Q4/99", "void": false, "amount": "-390"}
+{"entry": 295, "date": "1999-12-06", "account": "Zinsen & Gebühren", "currency": "ITL", "memo": "BACS 79868", "void": false, "amount": "-17746"}
+{"entry": 296, "date": "1999-12-11", "account": "Sundry", "currency": "KWD", "memo": "Porto & Gebühren", "void": false, "amount": "-14113.173"}
+{"entry": 297, "date": "1999-12-15", "account": "Bank:Deutsche Bank", "currency": "KWD", "memo": "Transfer to reserve as agreed at the board meeting of 12/99   see minutes", "void": true, "amount": "18977.739"}
+{"entry": 298, "date": "1999-12-17", "account": "Motor – Fleet", "currency": "JPY", "memo": "Inv 96744", "void": false, "amount": "-18379"}
+{"entry": 299, "date": "1999-12-23", "account": "Sales:Export", "currency": "JPY", "memo": "Löhne 12/99", "void": false, "amount": "103"}
+{"entry": 300, "date": "1999-12-27", "account": "Kasse Zürich", "currency": "ITL", "memo": "Standing order 25184 – rent for 12/99 per lease schedule", "void": false, "amount": "10606"}
+{"entry": 301, "date": "2000-01-02", "account": "Sundry", "currency": "ITL", "memo": "Chq    23877", "void": true, "amount": "1053548"}
+{"entry": 302, "date": "2000-01-07", "account": "Sundry", "currency": "ITL", "memo": "Payment – ref 62003", "void": false, "amount": "-32275"}
+{"entry": 303, "date": "1999-12-25", "account": "Réserve €", "currency": "ITL", "memo": "Chq 272 returned unpaid – “refer to drawer”   re-presented 12/99   bank charge …", "void": false, "amount": "18398"}
+{"entry": 304, "date": "2000-01-17", "account": "Rent & Rates", "currency": "ITL", "memo": "Inv 20991", "void": false, "amount": "12871"}
+{"entry": 305, "date": "2000-01-19", "account": "Réserve €", "currency": "ITL", "memo": "**** see file 77603 ****", "void": false, "amount": "-10829"}
+{"entry": 306, "date": "1999-12-03", "account": "Sundry", "currency": "ITL", "memo": "", "void": false, "amount": "1193395"}
+{"entry": 307, "date": "2000-01-31", "account": "Bank:Deutsche Bank", "currency": "ITL", "memo": "", "void": false, "amount": "7579"}
+{"entry": 308, "date": "2000-02-03", "account": "Creditors", "currency": "ITL", "memo": "Zinsen Q1/00", "void": false, "amount": "17188"}
+{"entry": 309, "date": "2000-02-09", "account": "Suspense", "currency": "ITL", "memo": "Zinsen Q1/00 – Festgeld 2241   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "18698"}
+{"entry": 310, "date": "2000-02-10", "account": "Debtors", "currency": "ITL", "memo": "", "void": true, "amount": "-2550"}
+{"entry": 311, "date": "2000-02-15", "account": "Rent & Rates", "currency": "ITL", "memo": "Zinsen Q1/00 – Festgeld 56371   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "8381"}
+{"entry": 312, "date": "2000-02-19", "account": "Wages", "currency": "KWD", "memo": "", "void": false, "amount": "14317.522"}
+{"entry": 313, "date": "2000-02-29", "account": "Bank:Crédit Lyonnais", "currency": "KWD", "memo": "Reçu n° 60269", "void": false, "amount": "873737.026"}
+{"entry": 314, "date": "2000-03-04", "account": "Sales:Home", "currency": "KWD", "memo": "", "void": false, "amount": "697828.809"}
+{"entry": 315, "date": "2000-03-11", "account": "Equity:Owner’s Capital", "currency": "KWD", "memo": "Reçu n° 10734", "void": false, "amount": "64154.965"}
+{"entry": 316, "date": "2000-03-13", "account": "Bank:Deutsche Bank", "currency": "USD", "memo": "Petty cash – 03/00", "void": false, "amount": "-803509.46"}
+{"entry": 317, "date": "2000-03-18", "account": "Kasse Zürich", "currency": "GBP", "memo": "**** see file 48415 ****", "void": false, "amount": "-3295.74"}
+{"entry": 318, "date": "2000-03-25", "account": "Creditors", "currency": "FRF", "memo": "Stationery --------------------", "void": false, "amount": "19890.16"}
+{"entry": 319, "date": "2000-03-27", "account": "Wages", "currency": "FRF", "memo": "", "void": false, "amount": "3341.08"}
+{"entry": 320, "date": "2000-04-02", "account": "Sales:Export", "currency": "FRF", "memo": "Stationery ----", "void": false, "amount": "-8010.84"}
+{"entry": 321, "date": "2000-04-05", "account": "Debtors", "currency": "FRF", "memo": "Bank chgs   04/00", "void": false, "amount": "946.18"}
+{"entry": 322, "date": "2000-04-10", "account": "Equity:Owner’s Capital", "currency": "FRF", "memo": "", "void": false, "amount": "12736.48"}
+{"entry": 323, "date": "2000-04-17", "account": "Motor – Fleet", "currency": "KWD", "memo": "BACS 41500", "void": false, "amount": "-16715.780"}
+{"entry": 324, "date": "2000-04-20", "account": "Suspense", "currency": "KWD", "memo": "Inv 41911", "void": false, "amount": "-14612.337"}
+{"entry": 325, "date": "2000-04-26", "account": "Motor – Fleet", "currency": "KWD", "memo": "Reçu n° 41164", "void": false, "amount": "-16312.109"}
+{"entry": 326, "date": "2000-05-01", "account": "Sundry", "currency": "GBP", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 05/00", "void": false, "amount": "-17780.25"}
+{"entry": 327, "date": "2000-05-02", "account": "Wages", "currency": "GBP", "memo": "BACS 60591 – salaries 05/00   net of deductions   see payroll file 60591   approved by FD", "void": false, "amount": "8979.04"}
+{"entry": 328, "date": "2000-05-09", "account": "Bank:Crédit Lyonnais", "currency": "GBP", "memo": "Inv 74008   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "-11474.42"}
+{"entry": 329, "date": "2000-05-14", "account": "Creditors", "currency": "GBP", "memo": "Transfer to reserve as agreed at the board meeting of 05/00   see minutes", "void": false, "amount": "-1945.90"}
+{"entry": 330, "date": "2000-04-01", "account": "Suspense", "currency": "GBP", "memo": "Rückerstattung 49602", "void": false, "amount": "362696.13"}
+{"entry": 331, "date": "2000-05-25", "account": "Equity:Owner’s Capital", "currency": "GBP", "memo": "Inv   34587   paid", "void": false, "amount": "18775.07"}
+{"entry": 332, "date": "2000-06-15", "account": "Zinsen & Gebühren", "currency": "KWD", "memo": "**** see file 70204 ****", "void": false, "amount": "17453.244"}
+{"entry": 333, "date": "2000-06-18", "account": "Bank:Deutsche Bank", "currency": "JPY", "memo": "Standing order 75579", "void": false, "amount": "9763"}
+{"entry": 334, "date": "2000-06-24", "account": "Kasse Zürich", "currency": "JPY", "memo": "", "void": false, "amount": "-19367"}
+{"entry": 335, "date": "2000-05-03", "account": "Réserve €", "currency": "JPY", "memo": "Café Nero 43100", "void": false, "amount": "-10369"}
+{"entry": 336, "date": "2000-07-07", "account": "Debtors", "currency": "DEM", "memo": "", "void": false, "amount": "-16964.53"}
+{"entry": 337, "date": "2000-07-13", "account": "Bank:Barclays", "currency": "DEM", "memo": "", "void": false, "amount": "877865619.10"}
+{"entry": 338, "date": "2000-07-16", "account": "Frais généraux", "currency": "DEM", "memo": "Zinsen Q3/00", "void": false, "amount": "17248.47"}
+{"entry": 339, "date": "2000-07-25", "account": "Sundry", "currency": "DEM", "memo": "BACS 34247 – salaries 07/00   net of deductions   see payroll file 34247   approved by FD", "void": false, "amount": "1804968.97"}
+{"entry": 340, "date": "2000-07-29", "account": "Equity:Owner’s Capital", "currency": "DEM", "memo": "Chq 17584 returned unpaid – “refer to drawer”   re-presented 07/00   bank charge …", "void": false, "amount": "7558.89"}
+{"entry": 341, "date": "2000-08-05", "account": "Sales:Export", "currency": "DEM", "memo": "Bank chgs   08/00", "void": false, "amount": "-17143.00"}
+{"entry": 342, "date": "2000-08-08", "account": "Sales:Home", "currency": "KWD", "memo": "Œuvre sociale 11818", "void": false, "amount": "-8057.869"}
+{"entry": 343, "date": "2000-08-12", "account": "Rent & Rates", "currency": "USD", "memo": "Stationery ----", "void": false, "amount": "1936418.02"}
+{"entry": 344, "date": "2000-07-07", "account": "Bank:Crédit Lyonnais", "currency": "FRF", "memo": "Zinsen Q3/00", "void": false, "amount": "455746092.15"}
+{"entry": 345, "date": "2000-08-23", "account": "Frais généraux", "currency": "FRF", "memo": "Frais d’agence 25248", "void": false, "amount": "-604241437.98"}
+{"entry": 346, "date": "2000-08-24", "account": "Rent & Rates", "currency": "FRF", "memo": "Adj.......74302", "void": false, "amount": "-12151.96"}
+{"entry": 347, "date": "2000-09-07", "account": "Bank:Barclays", "currency": "USD", "memo": "“Rush” order 18782", "void": false, "amount": "16122.59"}
+{"entry": 348, "date": "2000-09-17", "account": "Bank:Deutsche Bank", "currency": "USD", "memo": "", "void": false, "amount": "-2353.49"}
+{"entry": 349, "date": "2000-09-21", "account": "Bank:Barclays", "currency": "DEM", "memo": "Übertrag ——— 87703", "void": false, "amount": "18579.90"}
+{"entry": 350, "date": "2000-09-27", "account": "Motor – Fleet", "currency": "JPY", "memo": "Stationery --------------------", "void": false, "amount": "-9493"}
+{"entry": 351, "date": "2000-10-04", "account": "Wages", "currency": "JPY", "memo": "Transfer to reserve as agreed at the board meeting of 10/00   see minutes", "void": false, "amount": "11046"}
+{"entry": 352, "date": "2000-10-12", "account": "Motor – Fleet", "currency": "JPY", "memo": "Chq 40954", "void": false, "amount": "9783"}
+{"entry": 353, "date": "2000-10-18", "account": "Motor – Fleet", "currency": "JPY", "memo": "Rückerstattung 76122", "void": false, "amount": "592755"}
+{"entry": 354, "date": "2000-10-23", "account": "Sales:Home", "currency": "JPY", "memo": "Chq 37401 returned unpaid – “refer to drawer”   re-presented 10/00   bank charge …", "void": false, "amount": "-12438"}
+{"entry": 355, "date": "2000-09-06", "account": "Creditors", "currency": "ITL", "memo": "Porto & Gebühren", "void": false, "amount": "-5480"}
+{"entry": 356, "date": "2000-11-04", "account": "Sundry", "currency": "CHF", "memo": "Café Nero 21751", "void": false, "amount": "-1764433.71"}
+{"entry": 357, "date": "2000-11-05", "account": "Creditors", "currency": "GBP", "memo": "Löhne 11/00", "void": false, "amount": "8124.14"}
+{"entry": 358, "date": "2000-11-10", "account": "Suspense", "currency": "GBP", "memo": "", "void": false, "amount": "-928705.99"}
+{"entry": 359, "date": "2000-11-22", "account": "Debtors", "currency": "GBP", "memo": "==============================", "void": true, "amount": "-1787381.08"}
+{"entry": 360, "date": "2000-11-30", "account": "Kasse Zürich", "currency": "GBP", "memo": "Payment – ref 40319   balance of account settled in full", "void": false, "amount": "11822.12"}
+{"entry": 361, "date": "2000-12-03", "account": "Wages", "currency": "GBP", "memo": "Bank chgs   12/00", "void": false, "amount": "-10369.28"}
+{"entry": 362, "date": "2000-10-07", "account": "Sundry", "currency": "GBP", "memo": "Petty cash – 10/00", "void": false, "amount": "-1335642.83"}
+{"entry": 363, "date": "2000-12-12", "account": "Bank:Barclays", "currency": "GBP", "memo": "Bank chgs   12/00", "void": false, "amount": "19825.01"}
+{"entry": 364, "date": "2000-12-23", "account": "Suspense", "currency": "GBP", "memo": "Inv 9768   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "5970.87"}
+{"entry": 365, "date": "2001-01-02", "account": "Debtors", "currency": "GBP", "memo": "Adj.......80475", "void": true, "amount": "4963.33"}
+{"entry": 366, "date": "2001-01-07", "account": "Rent & Rates", "currency": "GBP", "memo": "Porto & Gebühren", "void": false, "amount": "15887.40"}
+{"entry": 367, "date": "2000-12-18", "account": "Rent & Rates", "currency": "GBP", "memo": "Inv   36320   paid", "void": false, "amount": "15688.67"}
+{"entry": 368, "date": "2000-11-28", "account": "Bank:Barclays", "currency": "GBP", "memo": "", "void": false, "amount": "569667.21"}
+{"entry": 369, "date": "2001-01-28", "account": "Bank:Deutsche Bank", "currency": "GBP", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 01/01", "void": false, "amount": "10176.48"}
+{"entry": 370, "date": "2001-02-05", "account": "Zinsen & Gebühren", "currency": "GBP", "memo": "Inv 91378   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "-1463656.13"}
+{"entry": 371, "date": "2001-02-11", "account": "Rent & Rates", "currency": "GBP", "memo": "Payment – ref 94094   balance of account settled in full", "void": false, "amount": "-9125.27"}
+{"entry": 372, "date": "2001-02-17", "account": "Sales:Home", "currency": "GBP", "memo": "Inv 58041   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "2048.61"}
+{"entry": 373, "date": "2001-02-24", "account": "Bank:Deutsche Bank", "currency": "CHF", "memo": "Chq 7058 returned unpaid – “refer to drawer”   re-presented 02/01   bank charge …", "void": false, "amount": "-1623448.73"}
+{"entry": 374, "date": "2001-03-04", "account": "Bank:Barclays", "currency": "CHF", "memo": "Stationery --------------------", "void": false, "amount": "8573.60"}
+{"entry": 375, "date": "2001-03-09", "account": "Sundry", "currency": "CHF", "memo": "Chq 47077 returned unpaid – “refer to drawer”   re-presented 03/01   bank charge …", "void": false, "amount": "-1583802.28"}
+{"entry": 376, "date": "2001-03-20", "account": "Suspense", "currency": "CHF", "memo": "Café Nero 82166", "void": false, "amount": "-7279.44"}
+{"entry": 377, "date": "2001-03-24", "account": "Frais généraux", "currency": "CHF", "memo": "€ float top-up", "void": false, "amount": "-11109.55"}
+{"entry": 378, "date": "2001-03-27", "account": "Bank:Deutsche Bank", "currency": "JPY", "memo": "Inv   17560   paid", "void": false, "amount": "2865"}
+{"entry": 379, "date": "2001-04-01", "account": "Creditors", "currency": "JPY", "memo": "Chq 13895", "void": false, "amount": "-15322"}
+{"entry": 380, "date": "2001-04-08", "account": "Bank:Barclays", "currency": "JPY", "memo": "Reçu n° 16544", "void": false, "amount": "3687"}
+{"entry": 381, "date": "2001-04-12", "account": "Bank:Deutsche Bank", "currency": "JPY", "memo": "Übertrag ——— 72415", "void": false, "amount": "4418"}
+{"entry": 382, "date": "2001-04-15", "account": "Sundry", "currency": "JPY", "memo": "BACS 40722", "void": true, "amount": "-2134"}
+{"entry": 383, "date": "2001-04-22", "account": "Debtors", "currency": "JPY", "memo": "Inv 28283", "void": false, "amount": "1897549"}
+{"entry": 384, "date": "2001-04-26", "account": "Sundry", "currency": "JPY", "memo": "Payment – ref 54139", "void": false, "amount": "0"}
+{"entry": 385, "date": "2001-04-30", "account": "Creditors", "currency": "JPY", "memo": "“Rush” order 41906", "void": false, "amount": "403686"}
+{"entry": 386, "date": "2001-05-04", "account": "Suspense", "currency": "JPY", "memo": "Chq 65965", "void": false, "amount": "4879"}
+{"entry": 387, "date": "2001-05-18", "account": "Frais généraux", "currency": "JPY", "memo": "Petty cash – 05/01", "void": false, "amount": "-24275807869"}
+{"entry": 388, "date": "2001-05-22", "account": "Bank:Crédit Lyonnais", "currency": "JPY", "memo": "Inv   33779   paid", "void": false, "amount": "-8171"}
+{"entry": 389, "date": "2001-05-26", "account": "Creditors", "currency": "JPY", "memo": "", "void": false, "amount": "2134"}
+{"entry": 390, "date": "2001-06-02", "account": "Rent & Rates", "currency": "JPY", "memo": "Porto & Gebühren", "void": false, "amount": "1412"}
+{"entry": 391, "date": "2001-06-10", "account": "Sundry", "currency": "JPY", "memo": "", "void": false, "amount": "13469"}
+{"entry": 392, "date": "2001-06-14", "account": "Sundry", "currency": "KWD", "memo": "Inv 4171   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "65898.161"}
+{"entry": 393, "date": "2001-06-17", "account": "Equity:Owner’s Capital", "currency": "KWD", "memo": "**** see file 20601 ****", "void": false, "amount": "-15559.273"}
+{"entry": 394, "date": "2001-06-29", "account": "Bank:Crédit Lyonnais", "currency": "CHF", "memo": "Bank chgs   06/01", "void": false, "amount": "-16113.72"}
+{"entry": 395, "date": "2001-07-06", "account": "Rent & Rates", "currency": "CHF", "memo": "Chq    9313", "void": false, "amount": "1775.04"}
+{"entry": 396, "date": "2001-07-12", "account": "Debtors", "currency": "FRF", "memo": "Standing order 17219", "void": false, "amount": "4888.07"}
+{"entry": 397, "date": "2001-07-20", "account": "Frais généraux", "currency": "FRF", "memo": "Bank chgs   07/01", "void": false, "amount": "3935.96"}
+{"entry": 398, "date": "2001-07-25", "account": "Sales:Export", "currency": "FRF", "memo": "Porto & Gebühren", "void": false, "amount": "0.00"}
+{"entry": 399, "date": "2001-07-28", "account": "Sundry", "currency": "FRF", "memo": "", "void": false, "amount": "-11718.99"}
+{"entry": 400, "date": "2001-08-05", "account": "Suspense", "currency": "FRF", "memo": "Inv 68448   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "4864.29"}
+{"entry": 401, "date": "2001-08-07", "account": "Bank:Deutsche Bank", "currency": "KWD", "memo": "Zinsen Q3/01 – Festgeld 37330   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "10276.885"}
+{"entry": 402, "date": "2001-08-11", "account": "Wages", "currency": "KWD", "memo": "Transfer to reserve as agreed at the board meeting of 08/01   see minutes", "void": false, "amount": "8961.373"}
+{"entry": 403, "date": "2001-08-21", "account": "Debtors", "currency": "KWD", "memo": "Standing order 2664 – rent for 08/01 per lease schedule", "void": false, "amount": "925.702"}
+{"entry": 404, "date": "2001-08-27", "account": "Suspense", "currency": "KWD", "memo": "Adj.......29567", "void": false, "amount": "1773948.928"}
+{"entry": 405, "date": "2001-09-03", "account": "Bank:Deutsche Bank", "currency": "KWD", "memo": "Zinsen Q3/01 – Festgeld 52440   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "596.086"}
+{"entry": 406, "date": "2001-09-10", "account": "Sales:Home", "currency": "KWD", "memo": "Café Nero 23396", "void": false, "amount": "-3921.042"}
+{"entry": 407, "date": "2001-09-15", "account": "Wages", "currency": "KWD", "memo": "Inv 99735", "void": false, "amount": "15295.453"}
+{"entry": 408, "date": "2001-09-18", "account": "Rent & Rates", "currency": "GBP", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 09/01", "void": false, "amount": "1910991.54"}
+{"entry": 409, "date": "2001-09-22", "account": "Debtors", "currency": "GBP", "memo": "", "void": false, "amount": "1685.08"}
+{"entry": 410, "date": "2001-09-30", "account": "Sales:Home", "currency": "GBP", "memo": "Café Nero 96673", "void": false, "amount": "678960.84"}
+{"entry": 411, "date": "2001-10-05", "account": "Rent & Rates", "currency": "GBP", "memo": "Standing order 84534 – rent for 10/01 per lease schedule", "void": true, "amount": "9383.96"}
+{"entry": 412, "date": "2001-10-12", "account": "Wages", "currency": "GBP", "memo": "Übertrag ——— 75863", "void": false, "amount": "1616396.84"}
+{"entry": 413, "date": "2001-10-16", "account": "Kasse Zürich", "currency": "GBP", "memo": "BACS 88914", "void": false, "amount": "4660.83"}
+{"entry": 414, "date": "2001-10-21", "account": "Sales:Home", "currency": "GBP", "memo": "Inv 81484", "void": false, "amount": "1625.32"}
+{"entry": 415, "date": "2001-10-25", "account": "Bank:Deutsche Bank", "currency": "GBP", "memo": "Löhne 10/01", "void": false, "amount": "9643.59"}
+{"entry": 416, "date": "2001-10-30", "account": "Zinsen & Gebühren", "currency": "GBP", "memo": "Chq 67549", "void": false, "amount": "-1797.11"}
+{"entry": 417, "date": "2001-11-14", "account": "Creditors", "currency": "ITL", "memo": "Übertrag ——— 26558", "void": false, "amount": "-5925"}
+{"entry": 418, "date": "2001-11-22", "account": "Wages", "currency": "USD", "memo": "Rückerstattung 66762", "void": false, "amount": "796247.43"}
+{"entry": 419, "date": "2001-11-29", "account": "Suspense", "currency": "USD", "memo": "Standing order 35449", "void": false, "amount": "14600.97"}
+{"entry": 420, "date": "2001-12-04", "account": "Suspense", "currency": "FRF", "memo": "Inv 89984   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "9962.22"}
+{"entry": 421, "date": "2001-12-08", "account": "Kasse Zürich", "currency": "FRF", "memo": "“Rush” order 53457", "void": false, "amount": "10455.82"}
+{"entry": 422, "date": "2001-12-13", "account": "Réserve €", "currency": "FRF", "memo": "", "void": false, "amount": "14033.38"}
+{"entry": 423, "date": "2001-12-17", "account": "Wages", "currency": "FRF", "memo": "Stationery ----", "void": false, "amount": "-435114.29"}
+{"entry": 424, "date": "2001-12-24", "account": "Frais généraux", "currency": "CHF", "memo": "", "void": false, "amount": "13918.74"}
+{"entry": 425, "date": "2001-12-30", "account": "Suspense", "currency": "CHF", "memo": "Stationery ----", "void": false, "amount": "-10819.69"}
+{"entry": 426, "date": "2002-01-05", "account": "Sales:Export", "currency": "EUR", "memo": "**** see file 98792 ****", "void": false, "amount": "12167.30"}
+{"entry": 427, "date": "2002-01-11", "account": "Suspense", "currency": "EUR", "memo": "€ float top-up", "void": false, "amount": "-13406.03"}
+{"entry": 428, "date": "2002-01-13", "account": "Sundry", "currency": "EUR", "memo": "Standing order 95279", "void": false, "amount": "603.12"}
+{"entry": 429, "date": "2002-01-18", "account": "Sales:Home", "currency": "EUR", "memo": "Inv 2829", "void": false, "amount": "538615333.58"}
+{"entry": 430, "date": "2002-01-25", "account": "Sales:Home", "currency": "EUR", "memo": "Chq 52677 returned unpaid – “refer to drawer”   re-presented 01/02   bank charge …", "void": false, "amount": "8883.27"}
+{"entry": 431, "date": "2002-01-29", "account": "Sales:Home", "currency": "CHF", "memo": "", "void": false, "amount": "6635.86"}
+{"entry": 432, "date": "2002-02-05", "account": "Zinsen & Gebühren", "currency": "CHF", "memo": "Transfer to reserve as agreed at the board meeting of 02/02   see minutes", "void": false, "amount": "1405.00"}
+{"entry": 433, "date": "2002-02-09", "account": "Rent & Rates", "currency": "CHF", "memo": "Payment – ref 24922", "void": false, "amount": "-1910283.99"}
+{"entry": 434, "date": "2002-02-19", "account": "Kasse Zürich", "currency": "CHF", "memo": "Standing order 96900 – rent for 02/02 per lease schedule", "void": false, "amount": "1562669.64"}
+{"entry": 435, "date": "2002-01-25", "account": "Réserve €", "currency": "CHF", "memo": "BACS 57978", "void": false, "amount": "1505872.01"}
+{"entry": 436, "date": "2002-02-27", "account": "Kasse Zürich", "currency": "CHF", "memo": "", "void": false, "amount": "18908.93"}
+{"entry": 437, "date": "2002-03-05", "account": "Sales:Home", "currency": "CHF", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 03/02", "void": false, "amount": "-820048.63"}
+{"entry": 438, "date": "2002-03-11", "account": "Rent & Rates", "currency": "CHF", "memo": "Payment – ref 78311", "void": true, "amount": "9167.85"}
+{"entry": 439, "date": "2002-03-16", "account": "Debtors", "currency": "CHF", "memo": "Löhne 03/02", "void": false, "amount": "17027.39"}
+{"entry": 440, "date": "2002-03-19", "account": "Kasse Zürich", "currency": "CHF", "memo": "Chq    92380", "void": false, "amount": "-8210.00"}
+{"entry": 441, "date": "2002-03-24", "account": "Zinsen & Gebühren", "currency": "CHF", "memo": "Zinsen Q1/02", "void": false, "amount": "60295323.67"}
+{"entry": 442, "date": "2002-03-30", "account": "Bank:Deutsche Bank", "currency": "CHF", "memo": "Inv 76944", "void": false, "amount": "-17734.13"}
+{"entry": 443, "date": "2002-03-18", "account": "Zinsen & Gebühren", "currency": "CHF", "memo": "BACS 22825", "void": true, "amount": "705369.37"}
+{"entry": 444, "date": "2002-04-08", "account": "Réserve €", "currency": "CHF", "memo": "Frais d’agence 74266", "void": false, "amount": "13657.20"}
+{"entry": 445, "date": "2002-04-09", "account": "Réserve €", "currency": "CHF", "memo": "Transfer to reserve as agreed at the board meeting of 04/02   see minutes", "void": false, "amount": "16421.84"}
+{"entry": 446, "date": "2002-04-17", "account": "Bank:Barclays", "currency": "CHF", "memo": "BACS 59749 – salaries 04/02   net of deductions   see payroll file 59749   approved by FD", "void": false, "amount": "3959.15"}
+{"entry": 447, "date": "2002-04-19", "account": "Kasse Zürich", "currency": "CHF", "memo": "BACS 65884 – salaries 04/02   net of deductions   see payroll file 65884   approved by FD", "void": false, "amount": "9513.50"}
+{"entry": 448, "date": "2002-04-28", "account": "Bank:Barclays", "currency": "CHF", "memo": "", "void": false, "amount": "309.87"}
+{"entry": 449, "date": "2002-03-11", "account": "Zinsen & Gebühren", "currency": "GBP", "memo": "Standing order 48630 – rent for 03/02 per lease schedule", "void": false, "amount": "-8143.44"}
+{"entry": 450, "date": "2002-05-07", "account": "Bank:Deutsche Bank", "currency": "GBP", "memo": "", "void": false, "amount": "12882.27"}
+{"entry": 451, "date": "2002-05-24", "account": "Bank:Crédit Lyonnais", "currency": "GBP", "memo": "Porto & Gebühren", "void": false, "amount": "4882.06"}
+{"entry": 452, "date": "2002-05-27", "account": "Zinsen & Gebühren", "currency": "GBP", "memo": "Löhne 05/02", "void": false, "amount": "394394205.20"}
+{"entry": 453, "date": "2002-06-05", "account": "Creditors", "currency": "GBP", "memo": "", "void": false, "amount": "2355.21"}
+{"entry": 454, "date": "2002-06-10", "account": "Bank:Crédit Lyonnais", "currency": "GBP", "memo": "“Rush” order 66887", "void": false, "amount": "-2849.25"}
+{"entry": 455, "date": "2002-06-13", "account": "Creditors", "currency": "GBP", "memo": "", "void": false, "amount": "7485.93"}
+{"entry": 456, "date": "2002-06-17", "account": "Sales:Home", "currency": "USD", "memo": "Chq    36107", "void": false, "amount": "-19839.70"}
+{"entry": 457, "date": "2002-06-27", "account": "Sundry", "currency": "USD", "memo": "Transfer to reserve as agreed at the board meeting of 06/02   see minutes", "void": false, "amount": "359775.89"}
+{"entry": 458, "date": "2002-07-04", "account": "Bank:Deutsche Bank", "currency": "USD", "memo": "", "void": false, "amount": "19145.58"}
+{"entry": 459, "date": "2002-06-14", "account": "Kasse Zürich", "currency": "USD", "memo": "Rückerstattung 71158", "void": false, "amount": "-3116.37"}
+{"entry": 460, "date": "2002-07-14", "account": "Bank:Deutsche Bank", "currency": "USD", "memo": "BACS 79884", "void": false, "amount": "-3179.46"}
+{"entry": 461, "date": "2002-07-21", "account": "Suspense", "currency": "USD", "memo": "Chq 52333 returned unpaid – “refer to drawer”   re-presented 07/02   bank charge …", "void": false, "amount": "875376.09"}
+{"entry": 462, "date": "2002-07-24", "account": "Debtors", "currency": "USD", "memo": "", "void": false, "amount": "-3117.12"}
+{"entry": 463, "date": "2002-07-30", "account": "Frais généraux", "currency": "USD", "memo": "Übertrag ——— 70141", "void": false, "amount": "3176.40"}
+{"entry": 464, "date": "2002-08-02", "account": "Sales:Export", "currency": "USD", "memo": "Bank chgs   08/02", "void": false, "amount": "8541.71"}
+{"entry": 465, "date": "2002-08-08", "account": "Debtors", "currency": "USD", "memo": "", "void": false, "amount": "-4355.92"}
+{"entry": 466, "date": "2002-08-14", "account": "Wages", "currency": "USD", "memo": "Übertrag ——— 92540", "void": false, "amount": "1337676.11"}
+{"entry": 467, "date": "2002-08-15", "account": "Suspense", "currency": "USD", "memo": "Petty cash – 08/02", "void": false, "amount": "1662155.51"}
+{"entry": 468, "date": "2002-08-20", "account": "Wages", "currency": "USD", "memo": "Café Nero 96088", "void": false, "amount": "-9723.51"}
+{"entry": 469, "date": "2002-08-25", "account": "Equity:Owner’s Capital", "currency": "USD", "memo": "Bank chgs   08/02", "void": false, "amount": "-275974.09"}
+{"entry": 470, "date": "2002-08-31", "account": "Frais généraux", "currency": "USD", "memo": "Reçu n° 99199", "void": true, "amount": "10920.62"}
+{"entry": 471, "date": "2002-09-08", "account": "Kasse Zürich", "currency": "USD", "memo": "Übertrag ——— 1401", "void": false, "amount": "4268.34"}
+{"entry": 472, "date": "2002-09-15", "account": "Bank:Barclays", "currency": "USD", "memo": "Café Nero 7218", "void": false, "amount": "19933.97"}
+{"entry": 473, "date": "2002-09-17", "account": "Wages", "currency": "USD", "memo": "**** see file 71081 ****", "void": false, "amount": "799090.94"}
+{"entry": 474, "date": "2002-09-26", "account": "Bank:Barclays", "currency": "USD", "memo": "Œuvre sociale 42808", "void": false, "amount": "6244.65"}
+{"entry": 475, "date": "2002-10-03", "account": "Sundry", "currency": "USD", "memo": "Chq    55675", "void": false, "amount": "-12050.59"}
+{"entry": 476, "date": "2002-10-05", "account": "Rent & Rates", "currency": "EUR", "memo": "Porto & Gebühren", "void": false, "amount": "13754.19"}
+{"entry": 477, "date": "2002-10-12", "account": "Motor – Fleet", "currency": "EUR", "memo": "", "void": false, "amount": "-9909.99"}
+{"entry": 478, "date": "2002-10-16", "account": "Rent & Rates", "currency": "EUR", "memo": "Rückerstattung 17084", "void": false, "amount": "-882.55"}
+{"entry": 479, "date": "2002-10-19", "account": "Sundry", "currency": "EUR", "memo": "“Rush” order 11213", "void": false, "amount": "9945.49"}
+{"entry": 480, "date": "2002-10-25", "account": "Motor – Fleet", "currency": "EUR", "memo": "==============================", "void": false, "amount": "-1527830.88"}
+{"entry": 481, "date": "2002-11-04", "account": "Bank:Crédit Lyonnais", "currency": "EUR", "memo": "Zinsen Q4/02", "void": false, "amount": "-15894.79"}
+{"entry": 482, "date": "2002-11-08", "account": "Zinsen & Gebühren", "currency": "EUR", "memo": "Petty cash – 11/02", "void": false, "amount": "98973599.52"}
+{"entry": 483, "date": "2002-11-13", "account": "Zinsen & Gebühren", "currency": "EUR", "memo": "**** see file 25104 ****", "void": false, "amount": "17348.50"}
+{"entry": 484, "date": "2002-11-19", "account": "Bank:Crédit Lyonnais", "currency": "EUR", "memo": "Inv 57506   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "-3581.00"}
+{"entry": 485, "date": "2002-11-26", "account": "Kasse Zürich", "currency": "EUR", "memo": "Rückerstattung 60099", "void": false, "amount": "-11327.58"}
+{"entry": 486, "date": "2002-12-01", "account": "Bank:Crédit Lyonnais", "currency": "EUR", "memo": "Stationery --------------------", "void": false, "amount": "10084.03"}
+{"entry": 487, "date": "2002-12-10", "account": "Bank:Crédit Lyonnais", "currency": "EUR", "memo": "", "void": false, "amount": "-19498.32"}
+{"entry": 488, "date": "2002-12-13", "account": "Frais généraux", "currency": "EUR", "memo": "Übertrag ——— 67940", "void": false, "amount": "-1775536.92"}
+{"entry": 489, "date": "2002-12-19", "account": "Frais généraux", "currency": "EUR", "memo": "Chq 22287 returned unpaid – “refer to drawer”   re-presented 12/02   bank charge …", "void": false, "amount": "1145631.51"}
+{"entry": 490, "date": "2002-12-23", "account": "Sundry", "currency": "EUR", "memo": "Frais d’agence 72527", "void": false, "amount": "-619612521.63"}
+{"entry": 491, "date": "2003-01-01", "account": "Zinsen & Gebühren", "currency": "USD", "memo": "€ float top-up", "void": false, "amount": "2217.69"}
+{"entry": 492, "date": "2003-01-08", "account": "Réserve €", "currency": "GBP", "memo": "Stationery ----", "void": false, "amount": "-4123.59"}
+{"entry": 493, "date": "2003-01-15", "account": "Réserve €", "currency": "JPY", "memo": "Zinsen Q1/03", "void": false, "amount": "17529"}
+{"entry": 494, "date": "2003-01-18", "account": "Debtors", "currency": "JPY", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 01/03", "void": false, "amount": "-500"}
+{"entry": 495, "date": "2003-01-23", "account": "Sales:Export", "currency": "JPY", "memo": "Adj.......23412", "void": false, "amount": "-8511"}
+{"entry": 496, "date": "2003-02-01", "account": "Suspense", "currency": "GBP", "memo": "Œuvre sociale 10051", "void": false, "amount": "-6172.75"}
+{"entry": 497, "date": "2003-02-07", "account": "Creditors", "currency": "GBP", "memo": "", "void": false, "amount": "981965.69"}
+{"entry": 498, "date": "2003-02-15", "account": "Suspense", "currency": "GBP", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 02/03", "void": false, "amount": "-1261304.72"}
+{"entry": 499, "date": "2003-02-26", "account": "Bank:Crédit Lyonnais", "currency": "GBP", "memo": "Stationery ----", "void": false, "amount": "3947.07"}
+{"entry": 500, "date": "2003-03-07", "account": "Equity:Owner’s Capital", "currency": "EUR", "memo": "Zinsen Q1/03 – Festgeld 33752   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "1620876.17"}
+{"entry": 501, "date": "2003-03-10", "account": "Creditors", "currency": "USD", "memo": "“Rush” order 88481", "void": false, "amount": "11681.43"}
+{"entry": 502, "date": "2003-03-16", "account": "Bank:Crédit Lyonnais", "currency": "USD", "memo": "", "void": false, "amount": "-2568.41"}
+{"entry": 503, "date": "2003-03-18", "account": "Creditors", "currency": "USD", "memo": "", "void": false, "amount": "-18748.19"}
+{"entry": 504, "date": "2003-03-24", "account": "Suspense", "currency": "CHF", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 03/03", "void": false, "amount": "19315.79"}
+{"entry": 505, "date": "2003-03-30", "account": "Sales:Export", "currency": "CHF", "memo": "BACS 69749", "void": false, "amount": "18151.02"}
+{"entry": 506, "date": "2003-04-03", "account": "Rent & Rates", "currency": "CHF", "memo": "", "void": false, "amount": "858505.79"}
+{"entry": 507, "date": "2003-04-07", "account": "Motor – Fleet", "currency": "EUR", "memo": "Zinsen Q2/03 – Festgeld 71172   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "-1098.61"}
+{"entry": 508, "date": "2003-04-12", "account": "Sales:Home", "currency": "EUR", "memo": "BACS 20429 – salaries 04/03   net of deductions   see payroll file 20429   approved by FD", "void": false, "amount": "-14568.11"}
+{"entry": 509, "date": "2003-04-19", "account": "Suspense", "currency": "EUR", "memo": "", "void": false, "amount": "8632.70"}
+{"entry": 510, "date": "2003-04-26", "account": "Debtors", "currency": "EUR", "memo": "Transfer to reserve as agreed at the board meeting of 04/03   see minutes", "void": false, "amount": "1728237.74"}
+{"entry": 511, "date": "2003-03-23", "account": "Rent & Rates", "currency": "EUR", "memo": "“Rush” order 42083", "void": false, "amount": "1687462.41"}
+{"entry": 512, "date": "2003-05-04", "account": "Motor – Fleet", "currency": "EUR", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 05/03", "void": false, "amount": "130281837.64"}
+{"entry": 513, "date": "2003-05-07", "account": "Debtors", "currency": "EUR", "memo": "", "void": false, "amount": "18547.59"}
+{"entry": 514, "date": "2003-05-12", "account": "Sales:Home", "currency": "EUR", "memo": "", "void": false, "amount": "968521419.27"}
+{"entry": 515, "date": "2003-05-23", "account": "Debtors", "currency": "EUR", "memo": "Übertrag ——— 80225", "void": false, "amount": "7579.76"}
+{"entry": 516, "date": "2003-06-01", "account": "Sales:Export", "currency": "EUR", "memo": "Bank chgs   06/03", "void": false, "amount": "-10459.74"}
+{"entry": 517, "date": "2003-06-05", "account": "Sales:Export", "currency": "EUR", "memo": "", "void": false, "amount": "-19021.37"}
+{"entry": 518, "date": "2003-06-08", "account": "Bank:Deutsche Bank", "currency": "EUR", "memo": "Frais d’agence 5925", "void": false, "amount": "18796.29"}
+{"entry": 519, "date": "2003-06-14", "account": "Rent & Rates", "currency": "EUR", "memo": "Stationery ----", "void": false, "amount": "-8040.94"}
+{"entry": 520, "date": "2003-06-27", "account": "Bank:Barclays", "currency": "KWD", "memo": "Porto & Gebühren", "void": false, "amount": "1332192.339"}
+{"entry": 521, "date": "2003-05-30", "account": "Zinsen & Gebühren", "currency": "EUR", "memo": "Bank chgs   05/03", "void": false, "amount": "-100574.39"}
+{"entry": 522, "date": "2003-07-06", "account": "Frais généraux", "currency": "GBP", "memo": "==============================", "void": true, "amount": "-18325.47"}
+{"entry": 523, "date": "2003-07-13", "account": "Frais généraux", "currency": "GBP", "memo": "", "void": false, "amount": "18335.99"}
+{"entry": 524, "date": "2003-07-16", "account": "Sales:Home", "currency": "GBP", "memo": "Œuvre sociale 10335", "void": false, "amount": "1907287.02"}
+{"entry": 525, "date": "2003-07-20", "account": "Sales:Export", "currency": "GBP", "memo": "Zinsen Q3/03", "void": false, "amount": "1479695.61"}
+{"entry": 526, "date": "2003-07-06", "account": "Sales:Export", "currency": "GBP", "memo": "Chq 65757 returned unpaid – “refer to drawer”   re-presented 07/03   bank charge …", "void": false, "amount": "4259.23"}
+{"entry": 527, "date": "2003-08-05", "account": "Réserve €", "currency": "GBP", "memo": "", "void": false, "amount": "-8634.72"}
+{"entry": 528, "date": "2003-08-06", "account": "Kasse Zürich", "currency": "GBP", "memo": "BACS 90016", "void": false, "amount": "325012.21"}
+{"entry": 529, "date": "2003-08-12", "account": "Kasse Zürich", "currency": "KWD", "memo": "€ float top-up", "void": false, "amount": "10619.463"}
+{"entry": 530, "date": "2003-08-15", "account": "Sales:Home", "currency": "GBP", "memo": "Bank chgs   08/03", "void": false, "amount": "-232776.39"}
+{"entry": 531, "date": "2003-08-20", "account": "Réserve €", "currency": "GBP", "memo": "BACS 17533 – salaries 08/03   net of deductions   see payroll file 17533   approved by FD", "void": false, "amount": "-17640.09"}
+{"entry": 532, "date": "2003-08-25", "account": "Bank:Crédit Lyonnais", "currency": "GBP", "memo": "Chq    81126", "void": false, "amount": "1607293.60"}
+{"entry": 533, "date": "2003-09-05", "account": "Zinsen & Gebühren", "currency": "KWD", "memo": "Porto & Gebühren", "void": false, "amount": "460497.008"}
+{"entry": 534, "date": "2003-09-10", "account": "Sales:Export", "currency": "KWD", "memo": "Chq 59724 returned unpaid – “refer to drawer”   re-presented 09/03   bank charge …", "void": false, "amount": "1451847.739"}
+{"entry": 535, "date": "2003-09-15", "account": "Sales:Home", "currency": "KWD", "memo": "Chq 80323 returned unpaid – “refer to drawer”   re-presented 09/03   bank charge …", "void": false, "amount": "956.078"}
+{"entry": 536, "date": "2003-09-18", "account": "Bank:Deutsche Bank", "currency": "KWD", "memo": "Rückerstattung 7690", "void": false, "amount": "17233.408"}
+{"entry": 537, "date": "2003-09-21", "account": "Bank:Deutsche Bank", "currency": "EUR", "memo": "BACS 98695", "void": false, "amount": "-11116.72"}
+{"entry": 538, "date": "2003-09-28", "account": "Bank:Barclays", "currency": "EUR", "memo": "Payment – ref 78773", "void": false, "amount": "-15249.78"}
+{"entry": 539, "date": "2003-10-02", "account": "Sundry", "currency": "EUR", "memo": "BACS 38341", "void": false, "amount": "780265.59"}
+{"entry": 540, "date": "2003-10-04", "account": "Sundry", "currency": "USD", "memo": "Chq 55895", "void": false, "amount": "1507351.02"}
+{"entry": 541, "date": "2003-10-10", "account": "Bank:Deutsche Bank", "currency": "USD", "memo": "Inv 51565   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "11323.57"}
+{"entry": 542, "date": "2003-10-15", "account": "Sales:Home", "currency": "USD", "memo": "Standing order 21637", "void": false, "amount": "6374.57"}
+{"entry": 543, "date": "2003-09-21", "account": "Frais généraux", "currency": "USD", "memo": "Zinsen Q3/03", "void": false, "amount": "11359.93"}
+{"entry": 544, "date": "2003-10-24", "account": "Wages", "currency": "USD", "memo": "Adj.......60858", "void": false, "amount": "-83701.70"}
+{"entry": 545, "date": "2003-09-18", "account": "Sales:Export", "currency": "USD", "memo": "==============================", "void": false, "amount": "245540959.56"}
+{"entry": 546, "date": "2003-11-07", "account": "Réserve €", "currency": "USD", "memo": "Übertrag ——— 88131", "void": false, "amount": "-16786.97"}
+{"entry": 547, "date": "2003-11-10", "account": "Sales:Export", "currency": "EUR", "memo": "", "void": false, "amount": "3693.70"}
+{"entry": 548, "date": "2003-11-16", "account": "Wages", "currency": "EUR", "memo": "Inv   67567   paid", "void": false, "amount": "1056176.70"}
+{"entry": 549, "date": "2003-11-19", "account": "Debtors", "currency": "EUR", "memo": "Payment – ref 37212", "void": false, "amount": "-14067.15"}
+{"entry": 550, "date": "2003-11-26", "account": "Bank:Barclays", "currency": "EUR", "memo": "Petty cash – 11/03", "void": false, "amount": "15190.85"}
+{"entry": 551, "date": "2003-11-11", "account": "Equity:Owner’s Capital", "currency": "GBP", "memo": "Adj.......46785", "void": false, "amount": "3480.61"}
+{"entry": 552, "date": "2003-12-05", "account": "Debtors", "currency": "EUR", "memo": "", "void": false, "amount": "-11565.07"}
+{"entry": 553, "date": "2003-12-10", "account": "Kasse Zürich", "currency": "EUR", "memo": "Rückerstattung 51881", "void": false, "amount": "19942.74"}
+{"entry": 554, "date": "2003-10-23", "account": "Bank:Deutsche Bank", "currency": "EUR", "memo": "Transfer to reserve as agreed at the board meeting of 10/03   see minutes", "void": false, "amount": "-492.83"}
+{"entry": 555, "date": "2003-12-27", "account": "Suspense", "currency": "GBP", "memo": "“Rush” order 40053", "void": false, "amount": "947208960.40"}
+{"entry": 556, "date": "2003-12-30", "account": "Sales:Home", "currency": "GBP", "memo": "Löhne 12/03", "void": false, "amount": "-1162138.79"}
+{"entry": 557, "date": "2004-01-07", "account": "Rent & Rates", "currency": "GBP", "memo": "Porto & Gebühren", "void": false, "amount": "13456.32"}
+{"entry": 558, "date": "2004-01-16", "account": "Sales:Export", "currency": "GBP", "memo": "BACS 63794 – salaries 01/04   net of deductions   see payroll file 63794   approved by FD", "void": false, "amount": "-5377.39"}
+{"entry": 559, "date": "2004-01-20", "account": "Kasse Zürich", "currency": "GBP", "memo": "Zinsen Q1/04", "void": false, "amount": "4659.94"}
+{"entry": 560, "date": "2004-01-25", "account": "Equity:Owner’s Capital", "currency": "GBP", "memo": "Übertrag ——— 51457", "void": false, "amount": "15091.44"}
+{"entry": 561, "date": "2004-01-28", "account": "Sundry", "currency": "GBP", "memo": "", "void": false, "amount": "18721.48"}
+{"entry": 562, "date": "2004-01-31", "account": "Kasse Zürich", "currency": "GBP", "memo": "Inv   27279   paid", "void": false, "amount": "-8196.51"}
+{"entry": 563, "date": "2004-02-08", "account": "Debtors", "currency": "EUR", "memo": "==============================", "void": false, "amount": "-11938.23"}
+{"entry": 564, "date": "2004-02-10", "account": "Réserve €", "currency": "EUR", "memo": "", "void": false, "amount": "2168.42"}
+{"entry": 565, "date": "2004-02-21", "account": "Sales:Home", "currency": "EUR", "memo": "Café Nero 49985", "void": false, "amount": "-14591.91"}
+{"entry": 566, "date": "2004-02-26", "account": "Creditors", "currency": "EUR", "memo": "", "void": false, "amount": "17915.03"}
+{"entry": 567, "date": "2004-02-28", "account": "Debtors", "currency": "EUR", "memo": "", "void": false, "amount": "-14344.14"}
+{"entry": 568, "date": "2004-03-06", "account": "Sales:Home", "currency": "EUR", "memo": "Reçu n° 79205", "void": false, "amount": "0.00"}
+{"entry": 569, "date": "2004-03-08", "account": "Sales:Home", "currency": "USD", "memo": "Payment – ref 11993", "void": false, "amount": "-642730.49"}
+{"entry": 570, "date": "2004-03-13", "account": "Bank:Crédit Lyonnais", "currency": "USD", "memo": "Chq    88644", "void": false, "amount": "19891.91"}
+{"entry": 571, "date": "2004-03-20", "account": "Motor – Fleet", "currency": "USD", "memo": "Reçu n° 51120", "void": false, "amount": "-6669.44"}
+{"entry": 572, "date": "2004-03-21", "account": "Bank:Barclays", "currency": "USD", "memo": "", "void": false, "amount": "-9482.52"}
+{"entry": 573, "date": "2004-03-29", "account": "Wages", "currency": "USD", "memo": "BACS 87818", "void": false, "amount": "5540.22"}
+{"entry": 574, "date": "2004-03-31", "account": "Creditors", "currency": "USD", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 03/04", "void": false, "amount": "-330138.33"}
+{"entry": 575, "date": "2004-04-05", "account": "Kasse Zürich", "currency": "USD", "memo": "Stationery --------------------", "void": false, "amount": "-7213.38"}
+{"entry": 576, "date": "2004-04-08", "account": "Motor – Fleet", "currency": "USD", "memo": "€ float top-up", "void": false, "amount": "-16581.42"}
+{"entry": 577, "date": "2004-04-13", "account": "Zinsen & Gebühren", "currency": "USD", "memo": "Café Nero 76314", "void": false, "amount": "-3133.15"}
+{"entry": 578, "date": "2004-04-23", "account": "Zinsen & Gebühren", "currency": "USD", "memo": "Adj.......55781", "void": false, "amount": "17791.71"}
+{"entry": 579, "date": "2004-04-28", "account": "Equity:Owner’s Capital", "currency": "EUR", "memo": "Stationery --------------------", "void": false, "amount": "38171955.67"}
+{"entry": 580, "date": "2004-05-04", "account": "Kasse Zürich", "currency": "EUR", "memo": "Reçu n° 93106", "void": true, "amount": "6907.41"}
+{"entry": 581, "date": "2004-05-06", "account": "Sales:Export", "currency": "GBP", "memo": "Bank chgs   05/04", "void": false, "amount": "-317217.60"}
+{"entry": 582, "date": "2004-05-22", "account": "Zinsen & Gebühren", "currency": "JPY", "memo": "Standing order 9048 – rent for 05/04 per lease schedule", "void": false, "amount": "1905717"}
+{"entry": 583, "date": "2004-05-29", "account": "Motor – Fleet", "currency": "EUR", "memo": "Inv 39930   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "-802968.29"}
+{"entry": 584, "date": "2004-06-04", "account": "Kasse Zürich", "currency": "EUR", "memo": "", "void": false, "amount": "12523.58"}
+{"entry": 585, "date": "2004-06-09", "account": "Equity:Owner’s Capital", "currency": "USD", "memo": "", "void": false, "amount": "1148890.02"}
+{"entry": 586, "date": "2004-05-29", "account": "Frais généraux", "currency": "GBP", "memo": "Inv   32669   paid", "void": false, "amount": "7227.41"}
+{"entry": 587, "date": "2004-06-19", "account": "Suspense", "currency": "GBP", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 06/04", "void": false, "amount": "18572.21"}
+{"entry": 588, "date": "2004-06-23", "account": "Réserve €", "currency": "GBP", "memo": "", "void": false, "amount": "6161.48"}
+{"entry": 589, "date": "2004-06-28", "account": "Sales:Export", "currency": "GBP", "memo": "€ float top-up", "void": false, "amount": "1336700.17"}
+{"entry": 590, "date": "2004-05-31", "account": "Debtors", "currency": "JPY", "memo": "Zinsen Q2/04", "void": false, "amount": "15438"}
+{"entry": 591, "date": "2004-06-11", "account": "Equity:Owner’s Capital", "currency": "GBP", "memo": "Zinsen Q2/04 – Festgeld 37408   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "-7003.12"}
+{"entry": 592, "date": "2004-07-12", "account": "Frais généraux", "currency": "GBP", "memo": "", "void": false, "amount": "-8609.84"}
+{"entry": 593, "date": "2004-07-20", "account": "Frais généraux", "currency": "GBP", "memo": "Standing order 28015", "void": false, "amount": "5987.48"}
+{"entry": 594, "date": "2004-07-24", "account": "Frais généraux", "currency": "EUR", "memo": "Chq    76605", "void": false, "amount": "-922534404.83"}
+{"entry": 595, "date": "2004-07-29", "account": "Bank:Barclays", "currency": "EUR", "memo": "", "void": false, "amount": "10989.02"}
+{"entry": 596, "date": "2004-06-10", "account": "Motor – Fleet", "currency": "EUR", "memo": "Payment – ref 66431", "void": false, "amount": "-4394.81"}
+{"entry": 597, "date": "2004-08-11", "account": "Bank:Crédit Lyonnais", "currency": "EUR", "memo": "Chq    81965", "void": false, "amount": "-1664045.41"}
+{"entry": 598, "date": "2004-08-10", "account": "Réserve €", "currency": "EUR", "memo": "Reçu n° 73000", "void": false, "amount": "3923.12"}
+{"entry": 599, "date": "2004-08-30", "account": "Kasse Zürich", "currency": "EUR", "memo": "Chq 58367 returned unpaid – “refer to drawer”   re-presented 08/04   bank charge …", "void": false, "amount": "-1286291.40"}
+{"entry": 600, "date": "2004-09-07", "account": "Zinsen & Gebühren", "currency": "EUR", "memo": "Transfer to reserve as agreed at the board meeting of 09/04   see minutes", "void": false, "amount": "3255.88"}
+{"entry": 601, "date": "2004-09-14", "account": "Wages", "currency": "EUR", "memo": "Zinsen Q3/04", "void": false, "amount": "-31910.80"}
+{"entry": 602, "date": "2004-09-15", "account": "Bank:Crédit Lyonnais", "currency": "USD", "memo": "Rückerstattung 39679", "void": false, "amount": "-10626.79"}
+{"entry": 603, "date": "2004-09-22", "account": "Sundry", "currency": "USD", "memo": "Œuvre sociale 61388", "void": false, "amount": "18830.09"}
+{"entry": 604, "date": "2004-10-02", "account": "Creditors", "currency": "KWD", "memo": "", "void": false, "amount": "808013.454"}
+{"entry": 605, "date": "2004-10-05", "account": "Sales:Home", "currency": "CHF", "memo": "", "void": false, "amount": "-7892.82"}
+{"entry": 606, "date": "2004-10-15", "account": "Frais généraux", "currency": "CHF", "memo": "Transfer to reserve as agreed at the board meeting of 10/04   see minutes", "void": false, "amount": "9566.26"}
+{"entry": 607, "date": "2004-10-18", "account": "Debtors", "currency": "CHF", "memo": "Standing order 6105", "void": false, "amount": "15835.13"}
+{"entry": 608, "date": "2004-10-22", "account": "Creditors", "currency": "CHF", "memo": "“Rush” order 38424", "void": false, "amount": "-9207.01"}
+{"entry": 609, "date": "2004-10-27", "account": "Bank:Crédit Lyonnais", "currency": "JPY", "memo": "", "void": false, "amount": "-1130215"}
+{"entry": 610, "date": "2004-10-31", "account": "Zinsen & Gebühren", "currency": "JPY", "memo": "Standing order 99302", "void": false, "amount": "1860537"}
+{"entry": 611, "date": "2004-11-06", "account": "Sales:Home", "currency": "JPY", "memo": "Frais d’agence 43648", "void": false, "amount": "-1966698"}
+{"entry": 612, "date": "2004-11-13", "account": "Bank:Crédit Lyonnais", "currency": "JPY", "memo": "Inv   59150   paid", "void": false, "amount": "8267"}
+{"entry": 613, "date": "2004-11-21", "account": "Zinsen & Gebühren", "currency": "JPY", "memo": "“Rush” order 33845", "void": false, "amount": "8687"}
+{"entry": 614, "date": "2004-11-23", "account": "Equity:Owner’s Capital", "currency": "JPY", "memo": "Inv   41399   paid", "void": false, "amount": "-13613"}
+{"entry": 615, "date": "2004-11-30", "account": "Sundry", "currency": "JPY", "memo": "“Rush” order 92976", "void": false, "amount": "4082"}
+{"entry": 616, "date": "2004-12-05", "account": "Bank:Barclays", "currency": "EUR", "memo": "BACS 58700 – salaries 12/04   net of deductions   see payroll file 58700   approved by FD", "void": false, "amount": "-930354.30"}
+{"entry": 617, "date": "2004-12-06", "account": "Kasse Zürich", "currency": "EUR", "memo": "Café Nero 20321", "void": false, "amount": "16365.91"}
+{"entry": 618, "date": "2004-12-21", "account": "Réserve €", "currency": "EUR", "memo": "Löhne 12/04", "void": false, "amount": "-5686.77"}
+{"entry": 619, "date": "2004-12-26", "account": "Bank:Crédit Lyonnais", "currency": "EUR", "memo": "**** see file 71739 ****", "void": false, "amount": "1198803.87"}
+{"entry": 620, "date": "2005-01-06", "account": "Zinsen & Gebühren", "currency": "EUR", "memo": "€ float top-up", "void": false, "amount": "7615.40"}
+{"entry": 621, "date": "2005-01-10", "account": "Bank:Crédit Lyonnais", "currency": "GBP", "memo": "€ float top-up", "void": true, "amount": "-8349.69"}
+{"entry": 622, "date": "2005-01-12", "account": "Debtors", "currency": "GBP", "memo": "Chq 75965", "void": true, "amount": "-1078300.61"}
+{"entry": 623, "date": "2005-01-17", "account": "Debtors", "currency": "GBP", "memo": "Inv   33936   paid", "void": false, "amount": "0.00"}
+{"entry": 624, "date": "2005-01-27", "account": "Equity:Owner’s Capital", "currency": "GBP", "memo": "Inv 7892   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "812.18"}
+{"entry": 625, "date": "2004-12-13", "account": "Motor – Fleet", "currency": "GBP", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 12/04", "void": false, "amount": "703387651.53"}
+{"entry": 626, "date": "2005-02-07", "account": "Debtors", "currency": "EUR", "memo": "Stationery ----", "void": false, "amount": "0.00"}
+{"entry": 627, "date": "2005-02-11", "account": "Suspense", "currency": "EUR", "memo": "", "void": false, "amount": "-518190743.18"}
+{"entry": 628, "date": "2005-02-13", "account": "Bank:Barclays", "currency": "CHF", "memo": "Zinsen Q1/05", "void": false, "amount": "11779.66"}
+{"entry": 629, "date": "2005-02-20", "account": "Equity:Owner’s Capital", "currency": "EUR", "memo": "Chq 41357", "void": false, "amount": "-19817.29"}
+{"entry": 630, "date": "2005-02-24", "account": "Kasse Zürich", "currency": "KWD", "memo": "Payment – ref 6951   balance of account settled in full", "void": false, "amount": "7653.143"}
+{"entry": 631, "date": "2005-01-23", "account": "Equity:Owner’s Capital", "currency": "JPY", "memo": "Payment – ref 51971   balance of account settled in full", "void": false, "amount": "18274"}
+{"entry": 632, "date": "2005-03-05", "account": "Bank:Crédit Lyonnais", "currency": "EUR", "memo": "BACS 77063", "void": false, "amount": "-15310.74"}
+{"entry": 633, "date": "2005-03-08", "account": "Debtors", "currency": "EUR", "memo": "Inv   80589   paid", "void": false, "amount": "2174.60"}
+{"entry": 634, "date": "2005-03-15", "account": "Sales:Export", "currency": "EUR", "memo": "Löhne 03/05", "void": false, "amount": "113023067.19"}
+{"entry": 635, "date": "2005-04-02", "account": "Bank:Deutsche Bank", "currency": "EUR", "memo": "", "void": false, "amount": "10460.92"}
+{"entry": 636, "date": "2005-04-07", "account": "Réserve €", "currency": "EUR", "memo": "Chq 27555 returned unpaid – “refer to drawer”   re-presented 04/05   bank charge …", "void": false, "amount": "-17484.06"}
+{"entry": 637, "date": "2005-04-08", "account": "Sales:Home", "currency": "EUR", "memo": "==============================", "void": false, "amount": "549.44"}
+{"entry": 638, "date": "2005-04-21", "account": "Bank:Crédit Lyonnais", "currency": "EUR", "memo": "Löhne 04/05", "void": false, "amount": "-13521.09"}
+{"entry": 639, "date": "2005-04-27", "account": "Sales:Home", "currency": "GBP", "memo": "Stationery ----", "void": false, "amount": "9170.62"}
+{"entry": 640, "date": "2005-05-01", "account": "Kasse Zürich", "currency": "GBP", "memo": "Standing order 29160 – rent for 05/05 per lease schedule", "void": false, "amount": "-359541.79"}
+{"entry": 641, "date": "2005-05-07", "account": "Zinsen & Gebühren", "currency": "GBP", "memo": "Chq 25332", "void": false, "amount": "12669.49"}
+{"entry": 642, "date": "2005-05-03", "account": "Frais généraux", "currency": "GBP", "memo": "Transfer to reserve as agreed at the board meeting of 05/05   see minutes", "void": false, "amount": "4455.85"}
+{"entry": 643, "date": "2005-05-22", "account": "Bank:Barclays", "currency": "GBP", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 05/05", "void": false, "amount": "819132938.01"}
+{"entry": 644, "date": "2005-05-27", "account": "Bank:Barclays", "currency": "GBP", "memo": "Payment – ref 89580   balance of account settled in full", "void": false, "amount": "19927.48"}
+{"entry": 645, "date": "2005-05-31", "account": "Bank:Crédit Lyonnais", "currency": "CHF", "memo": "Reçu n° 91658", "void": false, "amount": "1529198.33"}
+{"entry": 646, "date": "2005-06-05", "account": "Wages", "currency": "CHF", "memo": "Chq 46091", "void": false, "amount": "-19685.25"}
+{"entry": 647, "date": "2005-06-10", "account": "Kasse Zürich", "currency": "CHF", "memo": "Café Nero 71184", "void": false, "amount": "14151.16"}
+{"entry": 648, "date": "2005-06-12", "account": "Bank:Deutsche Bank", "currency": "CHF", "memo": "Inv 84480", "void": false, "amount": "-6794.50"}
+{"entry": 649, "date": "2005-06-17", "account": "Sales:Home", "currency": "CHF", "memo": "", "void": false, "amount": "-916070.32"}
+{"entry": 650, "date": "2005-05-22", "account": "Bank:Crédit Lyonnais", "currency": "CHF", "memo": "", "void": false, "amount": "-19031.96"}
+{"entry": 651, "date": "2005-06-25", "account": "Kasse Zürich", "currency": "CHF", "memo": "Chq 48601", "void": false, "amount": "-16703.09"}
+{"entry": 652, "date": "2005-07-04", "account": "Rent & Rates", "currency": "CHF", "memo": "Stationery --------------------", "void": false, "amount": "3515.51"}
+{"entry": 653, "date": "2005-07-10", "account": "Sundry", "currency": "CHF", "memo": "Inv   67854   paid", "void": false, "amount": "-3864.40"}
+{"entry": 654, "date": "2005-07-15", "account": "Sales:Home", "currency": "CHF", "memo": "Stationery --------------------", "void": false, "amount": "2101.95"}
+{"entry": 655, "date": "2005-07-19", "account": "Frais généraux", "currency": "CHF", "memo": "Bank chgs   07/05", "void": false, "amount": "5691.54"}
+{"entry": 656, "date": "2005-07-04", "account": "Bank:Barclays", "currency": "CHF", "memo": "Reclass from Sundry to Motor – Fleet   per auditors’ letter of 07/05", "void": false, "amount": "-1102605.41"}
+{"entry": 657, "date": "2005-07-30", "account": "Sundry", "currency": "KWD", "memo": "Rückerstattung 22312", "void": false, "amount": "13111.668"}
+{"entry": 658, "date": "2005-08-03", "account": "Wages", "currency": "KWD", "memo": "", "void": false, "amount": "-4623.340"}
+{"entry": 659, "date": "2005-08-06", "account": "Réserve €", "currency": "KWD", "memo": "Standing order 30073", "void": false, "amount": "-10878.561"}
+{"entry": 660, "date": "2005-08-13", "account": "Sundry", "currency": "KWD", "memo": "Porto & Gebühren", "void": false, "amount": "0.000"}
+{"entry": 661, "date": "2005-08-14", "account": "Kasse Zürich", "currency": "KWD", "memo": "", "void": false, "amount": "3681.518"}
+{"entry": 662, "date": "2005-08-19", "account": "Creditors", "currency": "KWD", "memo": "Stationery --------------------", "void": false, "amount": "1596.699"}
+{"entry": 663, "date": "2005-08-26", "account": "Frais généraux", "currency": "KWD", "memo": "€ float top-up", "void": false, "amount": "9154.398"}
+{"entry": 664, "date": "2005-09-06", "account": "Sundry", "currency": "KWD", "memo": "Chq 51793 returned unpaid – “refer to drawer”   re-presented 09/05   bank charge …", "void": false, "amount": "11285.336"}
+{"entry": 665, "date": "2005-09-13", "account": "Sales:Export", "currency": "GBP", "memo": "Rückerstattung 11539", "void": false, "amount": "-8306.17"}
+{"entry": 666, "date": "2005-09-16", "account": "Motor – Fleet", "currency": "GBP", "memo": "Chq 19457 returned unpaid – “refer to drawer”   re-presented 09/05   bank charge …", "void": false, "amount": "749.49"}
+{"entry": 667, "date": "2005-09-20", "account": "Zinsen & Gebühren", "currency": "EUR", "memo": "Stationery --------------------", "void": false, "amount": "-5037.26"}
+{"entry": 668, "date": "2005-09-25", "account": "Sales:Home", "currency": "EUR", "memo": "", "void": false, "amount": "1067312.36"}
+{"entry": 669, "date": "2005-09-30", "account": "Debtors", "currency": "EUR", "memo": "", "void": false, "amount": "693583.06"}
+{"entry": 670, "date": "2005-10-03", "account": "Bank:Barclays", "currency": "GBP", "memo": "Café Nero 22493", "void": false, "amount": "-1908516.13"}
+{"entry": 671, "date": "2005-10-08", "account": "Suspense", "currency": "GBP", "memo": "Chq 10775 returned unpaid – “refer to drawer”   re-presented 10/05   bank charge …", "void": false, "amount": "880141605.49"}
+{"entry": 672, "date": "2005-10-04", "account": "Bank:Crédit Lyonnais", "currency": "USD", "memo": "Rückerstattung 3819", "void": false, "amount": "7307.47"}
+{"entry": 673, "date": "2005-10-24", "account": "Bank:Deutsche Bank", "currency": "USD", "memo": "", "void": false, "amount": "-2091.36"}
+{"entry": 674, "date": "2005-10-27", "account": "Bank:Crédit Lyonnais", "currency": "USD", "memo": "", "void": false, "amount": "889259.65"}
+{"entry": 675, "date": "2005-11-02", "account": "Bank:Barclays", "currency": "CHF", "memo": "Stationery --------------------", "void": false, "amount": "1763883.83"}
+{"entry": 676, "date": "2005-11-06", "account": "Debtors", "currency": "GBP", "memo": "Standing order 55236 – rent for 11/05 per lease schedule", "void": false, "amount": "-2664.29"}
+{"entry": 677, "date": "2005-11-12", "account": "Rent & Rates", "currency": "KWD", "memo": "Adj.......48501", "void": false, "amount": "17678.062"}
+{"entry": 678, "date": "2005-11-15", "account": "Zinsen & Gebühren", "currency": "KWD", "memo": "€ float top-up", "void": false, "amount": "15161.337"}
+{"entry": 679, "date": "2005-11-18", "account": "Equity:Owner’s Capital", "currency": "KWD", "memo": "Stationery --------------------", "void": false, "amount": "1557359.993"}
+{"entry": 680, "date": "2005-11-24", "account": "Bank:Crédit Lyonnais", "currency": "KWD", "memo": "Œuvre sociale 91652", "void": false, "amount": "-7604.163"}
+{"entry": 681, "date": "2005-11-28", "account": "Bank:Crédit Lyonnais", "currency": "KWD", "memo": "", "void": false, "amount": "12680.036"}
+{"entry": 682, "date": "2005-12-05", "account": "Suspense", "currency": "KWD", "memo": "BACS 80609 – salaries 12/05   net of deductions   see payroll file 80609   approved by FD", "void": false, "amount": "-2548.333"}
+{"entry": 683, "date": "2005-12-07", "account": "Creditors", "currency": "KWD", "memo": "Reçu n° 25823", "void": false, "amount": "6804.821"}
+{"entry": 684, "date": "2005-12-11", "account": "Debtors", "currency": "KWD", "memo": "", "void": false, "amount": "0.000"}
+{"entry": 685, "date": "2005-12-17", "account": "Rent & Rates", "currency": "KWD", "memo": "", "void": false, "amount": "-6084.443"}
+{"entry": 686, "date": "2005-12-23", "account": "Bank:Crédit Lyonnais", "currency": "KWD", "memo": "", "void": false, "amount": "-12360.435"}
+{"entry": 687, "date": "2005-12-24", "account": "Creditors", "currency": "KWD", "memo": "Inv 60871", "void": false, "amount": "13566.785"}
+{"entry": 688, "date": "2005-12-30", "account": "Bank:Crédit Lyonnais", "currency": "KWD", "memo": "Stationery --------------------", "void": false, "amount": "15297.082"}
+{"entry": 689, "date": "2006-01-04", "account": "Debtors", "currency": "EUR", "memo": "Chq 61084", "void": false, "amount": "-15185.13"}
+{"entry": 690, "date": "2006-01-02", "account": "Bank:Crédit Lyonnais", "currency": "EUR", "memo": "Stationery --------------------", "void": false, "amount": "-7915.71"}
+{"entry": 691, "date": "2006-01-15", "account": "Bank:Deutsche Bank", "currency": "EUR", "memo": "Porto & Gebühren", "void": false, "amount": "17183.39"}
+{"entry": 692, "date": "2006-01-19", "account": "Frais généraux", "currency": "EUR", "memo": "", "void": false, "amount": "-597873.38"}
+{"entry": 693, "date": "2006-01-21", "account": "Equity:Owner’s Capital", "currency": "KWD", "memo": "Frais d’agence 6785", "void": false, "amount": "1541965.823"}
+{"entry": 694, "date": "2006-01-28", "account": "Suspense", "currency": "KWD", "memo": "Café Nero 24842", "void": false, "amount": "1061742.242"}
+{"entry": 695, "date": "2006-01-30", "account": "Wages", "currency": "GBP", "memo": "BACS 58550 – salaries 01/06   net of deductions   see payroll file 58550   approved by FD", "void": false, "amount": "19275.13"}
+{"entry": 696, "date": "2006-02-08", "account": "Creditors", "currency": "GBP", "memo": "BACS 74108", "void": false, "amount": "-16882.73"}
+{"entry": 697, "date": "2006-02-13", "account": "Bank:Deutsche Bank", "currency": "GBP", "memo": "**** see file 38085 ****", "void": false, "amount": "1650.70"}
+{"entry": 698, "date": "2006-02-20", "account": "Sundry", "currency": "GBP", "memo": "**** see file 75322 ****", "void": false, "amount": "901777747.99"}
+{"entry": 699, "date": "2006-02-24", "account": "Zinsen & Gebühren", "currency": "GBP", "memo": "Standing order 53080", "void": false, "amount": "-6283.41"}
+{"entry": 700, "date": "2006-03-01", "account": "Zinsen & Gebühren", "currency": "GBP", "memo": "Bank chgs   03/06", "void": false, "amount": "-13367.42"}
+{"entry": 701, "date": "2006-03-09", "account": "Zinsen & Gebühren", "currency": "EUR", "memo": "Frais d’agence 64168", "void": false, "amount": "16719.30"}
+{"entry": 702, "date": "2006-03-12", "account": "Réserve €", "currency": "EUR", "memo": "BACS 67501 – salaries 03/06   net of deductions   see payroll file 67501   approved by FD", "void": false, "amount": "-7781.49"}
+{"entry": 703, "date": "2006-03-19", "account": "Rent & Rates", "currency": "GBP", "memo": "Chq 6081", "void": false, "amount": "-9293.00"}
+{"entry": 704, "date": "2006-03-24", "account": "Suspense", "currency": "GBP", "memo": "**** see file 57357 ****", "void": false, "amount": "287836.80"}
+{"entry": 705, "date": "2006-02-18", "account": "Réserve €", "currency": "GBP", "memo": "€ float top-up", "void": false, "amount": "7720.31"}
+{"entry": 706, "date": "2006-04-02", "account": "Kasse Zürich", "currency": "GBP", "memo": "Zinsen Q2/06", "void": false, "amount": "11108.42"}
+{"entry": 707, "date": "2006-04-05", "account": "Bank:Crédit Lyonnais", "currency": "KWD", "memo": "Café Nero 52360", "void": false, "amount": "-6905.239"}
+{"entry": 708, "date": "2006-04-08", "account": "Motor – Fleet", "currency": "EUR", "memo": "==============================", "void": false, "amount": "1772140.15"}
+{"entry": 709, "date": "2006-04-15", "account": "Sales:Home", "currency": "EUR", "memo": "Inv   88012   paid", "void": false, "amount": "19866.81"}
+{"entry": 710, "date": "2006-04-18", "account": "Frais généraux", "currency": "JPY", "memo": "Petty cash – 04/06", "void": false, "amount": "10034"}
+{"entry": 711, "date": "2006-04-22", "account": "Zinsen & Gebühren", "currency": "JPY", "memo": "Löhne 04/06", "void": false, "amount": "-14055"}
+{"entry": 712, "date": "2006-03-05", "account": "Zinsen & Gebühren", "currency": "JPY", "memo": "Stationery --------------------", "void": false, "amount": "-1673"}
+{"entry": 713, "date": "2006-05-03", "account": "Sales:Home", "currency": "JPY", "memo": "“Rush” order 63931", "void": false, "amount": "-9783492490"}
+{"entry": 714, "date": "2006-05-06", "account": "Suspense", "currency": "JPY", "memo": "Übertrag ——— 69862", "void": false, "amount": "528"}
+{"entry": 715, "date": "2006-05-11", "account": "Debtors", "currency": "JPY", "memo": "Zinsen Q2/06", "void": false, "amount": "126901"}
+{"entry": 716, "date": "2006-05-18", "account": "Debtors", "currency": "JPY", "memo": "Bank chgs   05/06", "void": false, "amount": "-3737"}
+{"entry": 717, "date": "2006-05-20", "account": "Sundry", "currency": "JPY", "memo": "", "void": false, "amount": "-204418"}
+{"entry": 718, "date": "2006-05-24", "account": "Equity:Owner’s Capital", "currency": "JPY", "memo": "", "void": false, "amount": "-586877"}
+{"entry": 719, "date": "2006-05-29", "account": "Zinsen & Gebühren", "currency": "JPY", "memo": "Zinsen Q2/06 – Festgeld 47581   laut Bankauszug   ‘vorläufig’", "void": false, "amount": "1891"}
+{"entry": 720, "date": "2006-06-04", "account": "Rent & Rates", "currency": "EUR", "memo": "Inv 27490   paid   less early settlement discount   “agreed by phone”", "void": false, "amount": "-18834.20"}
+{"entry": 721, "date": "2006-06-09", "account": "Sales:Export", "currency": "EUR", "memo": "Stationery --------------------", "void": false, "amount": "-3548.17"}
+{"entry": 722, "date": "2006-06-12", "account": "Sundry", "currency": "EUR", "memo": "Stationery --------------------", "void": false, "amount": "667261115.67"}
+{"entry": 723, "date": "2006-06-19", "account": "Bank:Barclays", "currency": "EUR", "memo": "", "void": false, "amount": "9797.95"}
+{"entry": 724, "date": "2006-06-22", "account": "Debtors", "currency": "EUR", "memo": "", "void": false, "amount": "6950.23"}

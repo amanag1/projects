@@ -1,0 +1,169 @@
+{"entry": 1, "date": "2048-07-20", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "PO: 74120", "void": false, "amount": "2376"}
+{"entry": 2, "date": "2048-08-09", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "", "void": false, "amount": "777418"}
+{"entry": 3, "date": "2048-08-10", "account": "Assets:Receivables", "currency": "ISK", "memo": "Expense claim 27061", "void": false, "amount": "3102"}
+{"entry": 4, "date": "2048-08-13", "account": "Expenses:Payroll:Benefits", "currency": "ISK", "memo": "", "void": false, "amount": "495665795609"}
+{"entry": 5, "date": "2048-08-13", "account": "Assets:Bank:Payroll", "currency": "ISK", "memo": "", "void": false, "amount": "826913"}
+{"entry": 6, "date": "2048-08-13", "account": "Revenue:Sales:US", "currency": "ISK", "memo": "Accrual 2048-08", "void": false, "amount": "-296102"}
+{"entry": 7, "date": "2048-09-01", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Transfer ref 30022", "void": false, "amount": "-981317366673"}
+{"entry": 8, "date": "2048-09-02", "account": "Equity:Retained", "currency": "ISK", "memo": "Accrual 2048-09", "void": false, "amount": "1969"}
+{"entry": 9, "date": "2048-09-11", "account": "Revenue:Services", "currency": "ISK", "memo": "VAT return 2048-09", "void": false, "amount": "-411653"}
+{"entry": 10, "date": "2048-09-15", "account": "Expenses:Payroll:Salaries", "currency": "ISK", "memo": "Expense claim 30102", "void": false, "amount": "-186780"}
+{"entry": 11, "date": "2048-09-17", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "Batch 2048-09: payroll", "void": false, "amount": "747794"}
+{"entry": 12, "date": "2048-09-20", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "Batch 2048-09: payroll", "void": false, "amount": "-3819"}
+{"entry": 13, "date": "2048-10-02", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "Accrual 2048-10", "void": false, "amount": "4771"}
+{"entry": 14, "date": "2048-10-05", "account": "Liabilities:Payables", "currency": "ISK", "memo": "Payroll 2048-10", "void": false, "amount": "-984"}
+{"entry": 15, "date": "2048-10-11", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "PO: 44611", "void": false, "amount": "-2886"}
+{"entry": 16, "date": "2048-10-31", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "Payroll 2048-10", "void": false, "amount": "206366"}
+{"entry": 17, "date": "2048-10-31", "account": "Expenses:Travel:Air", "currency": "ISK", "memo": "", "void": false, "amount": "-876685"}
+{"entry": 18, "date": "2048-11-11", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "Transfer ref 22832", "void": false, "amount": "635518"}
+{"entry": 19, "date": "2048-11-11", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "Ref: 84294: approved", "void": false, "amount": "3702"}
+{"entry": 20, "date": "2048-11-22", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Invoice 8467 part payment", "void": false, "amount": "-4316"}
+{"entry": 21, "date": "2048-12-12", "account": "Expenses:Payroll:Benefits", "currency": "ISK", "memo": "Accrual 2048-12", "void": false, "amount": "-771461"}
+{"entry": 22, "date": "2048-12-22", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "Invoice 12322 part payment", "void": false, "amount": "-3866"}
+{"entry": 23, "date": "2049-01-10", "account": "Assets:Bank:Operating", "currency": "ISK", "memo": "Supplier credit note 89262", "void": false, "amount": "488297492528"}
+{"entry": 24, "date": "2049-01-26", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "", "void": false, "amount": "0"}
+{"entry": 25, "date": "2049-02-02", "account": "Expenses:Payroll:Benefits", "currency": "ISK", "memo": "Accrual 2049-02", "void": false, "amount": "3331"}
+{"entry": 26, "date": "2049-02-12", "account": "Expenses:Payroll:Benefits", "currency": "ISK", "memo": "Refund RMA-11922", "void": false, "amount": "802181"}
+{"entry": 27, "date": "2049-02-15", "account": "Assets:Bank:Operating", "currency": "ISK", "memo": "Ref: 82073: approved", "void": false, "amount": "-1801"}
+{"entry": 28, "date": "2049-02-25", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "Accrual 2049-02", "void": false, "amount": "-795032"}
+{"entry": 29, "date": "2049-03-15", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Accrual 2049-03", "void": false, "amount": "837517"}
+{"entry": 30, "date": "2049-03-23", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "", "void": false, "amount": "476236187266"}
+{"entry": 31, "date": "2049-03-27", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "", "void": false, "amount": "-4071"}
+{"entry": 32, "date": "2049-04-14", "account": "Assets:Bank:Operating", "currency": "ISK", "memo": "Accrual 2049-04", "void": false, "amount": "4470"}
+{"entry": 33, "date": "2049-04-22", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "", "void": false, "amount": "2396"}
+{"entry": 34, "date": "2049-04-30", "account": "Revenue:Services", "currency": "ISK", "memo": "Supplier credit note 95217", "void": false, "amount": "-3171"}
+{"entry": 35, "date": "2049-05-03", "account": "Revenue:Sales:EU", "currency": "ISK", "memo": "", "void": false, "amount": "-135706"}
+{"entry": 36, "date": "2049-05-07", "account": "Revenue:Sales:US", "currency": "ISK", "memo": "", "void": false, "amount": "4106"}
+{"entry": 37, "date": "2049-05-24", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Transfer ref 94428", "void": false, "amount": "1086"}
+{"entry": 38, "date": "2049-05-25", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "Card settlement 64273", "void": false, "amount": "-2329"}
+{"entry": 39, "date": "2049-05-30", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "", "void": false, "amount": "-39"}
+{"entry": 40, "date": "2049-05-31", "account": "Revenue:Sales:EU", "currency": "ISK", "memo": "Supplier credit note 82091", "void": false, "amount": "692494"}
+{"entry": 41, "date": "2049-06-08", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "Transfer ref 93942", "void": false, "amount": "3825"}
+{"entry": 42, "date": "2049-06-27", "account": "Assets:Bank:Payroll", "currency": "ISK", "memo": "Card settlement 31581", "void": false, "amount": "-1144"}
+{"entry": 43, "date": "2049-07-07", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "Ref: 29932: approved", "void": false, "amount": "-4290"}
+{"entry": 44, "date": "2049-07-13", "account": "Revenue:Sales:EU", "currency": "ISK", "memo": "Quarterly rent 2049-07", "void": false, "amount": "-1528"}
+{"entry": 45, "date": "2049-07-29", "account": "Expenses:Payroll:Salaries", "currency": "ISK", "memo": "Transfer ref 78079", "void": false, "amount": "-3062"}
+{"entry": 46, "date": "2049-08-12", "account": "Assets:Bank:Payroll", "currency": "ISK", "memo": "Transfer ref 33888", "void": false, "amount": "2210"}
+{"entry": 47, "date": "2049-08-25", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "Accrual 2049-08", "void": false, "amount": "1335"}
+{"entry": 48, "date": "2049-08-29", "account": "Assets:Receivables", "currency": "ISK", "memo": "Accrual 2049-08", "void": false, "amount": "328"}
+{"entry": 49, "date": "2049-09-12", "account": "Assets:Receivables", "currency": "ISK", "memo": "Invoice 48242 part payment", "void": false, "amount": "1755"}
+{"entry": 50, "date": "2049-09-22", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "Ref: 14907: approved", "void": false, "amount": "-3349"}
+{"entry": 51, "date": "2049-09-24", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "Accrual 2049-09", "void": false, "amount": "-489090"}
+{"entry": 52, "date": "2049-10-01", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "", "void": false, "amount": "344989"}
+{"entry": 53, "date": "2049-10-19", "account": "Expenses:Payroll:Benefits", "currency": "ISK", "memo": "VAT return 2049-10", "void": false, "amount": "0"}
+{"entry": 54, "date": "2049-11-07", "account": "Liabilities:Payables", "currency": "ISK", "memo": "", "void": false, "amount": "636172"}
+{"entry": 55, "date": "2049-11-15", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "", "void": false, "amount": "-343"}
+{"entry": 56, "date": "2049-12-02", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "Expense claim 83951", "void": false, "amount": "-337"}
+{"entry": 57, "date": "2049-12-02", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "", "void": false, "amount": "1960"}
+{"entry": 58, "date": "2049-12-02", "account": "Assets:Bank:Payroll", "currency": "ISK", "memo": "Quarterly rent 2049-12", "void": false, "amount": "604662"}
+{"entry": 59, "date": "2049-12-08", "account": "Assets:Bank:Payroll", "currency": "ISK", "memo": "", "void": false, "amount": "0"}
+{"entry": 60, "date": "2049-12-24", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "", "void": false, "amount": "-4198"}
+{"entry": 61, "date": "2050-01-04", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "Invoice 99406 part payment", "void": false, "amount": "-230301834581"}
+{"entry": 62, "date": "2050-01-06", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "", "void": false, "amount": "429209"}
+{"entry": 63, "date": "2050-01-25", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "Refund RMA-63550", "void": false, "amount": "3051"}
+{"entry": 64, "date": "2050-02-14", "account": "Expenses:Payroll:Benefits", "currency": "ISK", "memo": "Card settlement 63737", "void": false, "amount": "684197"}
+{"entry": 65, "date": "2050-02-19", "account": "Expenses:Payroll:Salaries", "currency": "ISK", "memo": "Ref: 5926: approved", "void": false, "amount": "-625158"}
+{"entry": 66, "date": "2050-02-24", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "", "void": false, "amount": "4779"}
+{"entry": 67, "date": "2050-03-15", "account": "Revenue:Sales:US", "currency": "ISK", "memo": "", "void": false, "amount": "-856386"}
+{"entry": 68, "date": "2050-04-03", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "Expense claim 43259", "void": false, "amount": "3011"}
+{"entry": 69, "date": "2050-04-13", "account": "Revenue:Services", "currency": "ISK", "memo": "", "void": false, "amount": "-581"}
+{"entry": 70, "date": "2050-04-27", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "Invoice 96275 part payment", "void": false, "amount": "1310"}
+{"entry": 71, "date": "2050-05-15", "account": "Revenue:Services", "currency": "ISK", "memo": "Invoice 58653 part payment", "void": false, "amount": "2214"}
+{"entry": 72, "date": "2050-05-26", "account": "Revenue:Sales:US", "currency": "ISK", "memo": "PO: 59116", "void": false, "amount": "292238"}
+{"entry": 73, "date": "2050-06-09", "account": "Assets:Bank:Payroll", "currency": "ISK", "memo": "", "void": false, "amount": "-66"}
+{"entry": 74, "date": "2050-06-26", "account": "Liabilities:Payables", "currency": "ISK", "memo": "", "void": false, "amount": "525450724477"}
+{"entry": 75, "date": "2050-07-01", "account": "Assets:Bank:Payroll", "currency": "ISK", "memo": "Quarterly rent 2050-07", "void": false, "amount": "4224"}
+{"entry": 76, "date": "2050-07-18", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Quarterly rent 2050-07", "void": false, "amount": "-2948"}
+{"entry": 77, "date": "2050-08-06", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "Card settlement 87800", "void": false, "amount": "-374415"}
+{"entry": 78, "date": "2050-08-14", "account": "Revenue:Sales:US", "currency": "ISK", "memo": "Accrual 2050-08", "void": false, "amount": "4"}
+{"entry": 79, "date": "2050-08-21", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "Accrual 2050-08", "void": false, "amount": "1284"}
+{"entry": 80, "date": "2050-09-04", "account": "Equity:Retained", "currency": "ISK", "memo": "", "void": false, "amount": "616"}
+{"entry": 81, "date": "2050-09-10", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "Expense claim 95622", "void": false, "amount": "351"}
+{"entry": 82, "date": "2050-09-15", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "Transfer ref 89405", "void": false, "amount": "2314"}
+{"entry": 83, "date": "2050-10-01", "account": "Revenue:Services", "currency": "ISK", "memo": "Transfer ref 81509", "void": false, "amount": "3935"}
+{"entry": 84, "date": "2050-10-03", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "Quarterly rent 2050-10", "void": false, "amount": "3524"}
+{"entry": 85, "date": "2050-10-09", "account": "Expenses:Payroll:Salaries", "currency": "ISK", "memo": "Invoice 62629 part payment", "void": false, "amount": "-2948"}
+{"entry": 86, "date": "2050-10-29", "account": "Expenses:Payroll:Salaries", "currency": "ISK", "memo": "", "void": false, "amount": "-802650"}
+{"entry": 87, "date": "2050-11-12", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "Invoice 91812 part payment", "void": false, "amount": "4371"}
+{"entry": 88, "date": "2050-11-28", "account": "Equity:Retained", "currency": "ISK", "memo": "Card settlement 78692", "void": false, "amount": "-881289481102"}
+{"entry": 89, "date": "2050-11-29", "account": "Assets:Bank:Operating", "currency": "ISK", "memo": "Quarterly rent 2050-11", "void": false, "amount": "3843"}
+{"entry": 90, "date": "2050-12-11", "account": "Assets:Receivables", "currency": "ISK", "memo": "Refund RMA-53244", "void": false, "amount": "-803307"}
+{"entry": 91, "date": "2050-12-19", "account": "Expenses:Payroll:Benefits", "currency": "ISK", "memo": "Transfer ref 18926", "void": false, "amount": "597933"}
+{"entry": 92, "date": "2051-01-04", "account": "Assets:Receivables", "currency": "ISK", "memo": "PO: 49839", "void": false, "amount": "235162"}
+{"entry": 93, "date": "2051-01-12", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "Payroll 2051-01", "void": false, "amount": "814"}
+{"entry": 94, "date": "2051-01-25", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "Quarterly rent 2051-01", "void": false, "amount": "374"}
+{"entry": 95, "date": "2051-02-02", "account": "Expenses:Payroll:Salaries", "currency": "ISK", "memo": "Ref: 29867: approved", "void": false, "amount": "134248"}
+{"entry": 96, "date": "2051-02-09", "account": "Liabilities:Payables", "currency": "ISK", "memo": "Invoice 43619", "void": false, "amount": "679119"}
+{"entry": 97, "date": "2051-02-25", "account": "Expenses:Payroll:Benefits", "currency": "ISK", "memo": "Accrual 2051-02", "void": false, "amount": "-321869"}
+{"entry": 98, "date": "2051-03-02", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "Expense claim 25627", "void": false, "amount": "251166"}
+{"entry": 99, "date": "2051-03-08", "account": "Equity:Retained", "currency": "ISK", "memo": "Invoice 88490 part payment", "void": false, "amount": "574118"}
+{"entry": 100, "date": "2051-03-10", "account": "Assets:Bank:Operating", "currency": "ISK", "memo": "Invoice 75937 part payment", "void": false, "amount": "-56968415736"}
+{"entry": 101, "date": "2051-03-24", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "", "void": false, "amount": "598708"}
+{"entry": 102, "date": "2051-04-05", "account": "Revenue:Services", "currency": "ISK", "memo": "Expense claim 91012", "void": false, "amount": "1046"}
+{"entry": 103, "date": "2051-04-22", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "Invoice 14464", "void": false, "amount": "3995"}
+{"entry": 104, "date": "2051-04-22", "account": "Assets:Receivables", "currency": "ISK", "memo": "Payroll 2051-04", "void": false, "amount": "3067"}
+{"entry": 105, "date": "2051-04-28", "account": "Assets:Bank:Payroll", "currency": "ISK", "memo": "Payroll 2051-04", "void": false, "amount": "4737"}
+{"entry": 106, "date": "2051-05-18", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Refund RMA-75492", "void": false, "amount": "166997"}
+{"entry": 107, "date": "2051-05-18", "account": "Liabilities:Payables", "currency": "ISK", "memo": "Quarterly rent 2051-05", "void": false, "amount": "292295065255"}
+{"entry": 108, "date": "2051-06-02", "account": "Expenses:Payroll:Benefits", "currency": "ISK", "memo": "Accrual 2051-06", "void": false, "amount": "761"}
+{"entry": 109, "date": "2051-06-11", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "Expense claim 72519", "void": false, "amount": "3521"}
+{"entry": 110, "date": "2051-06-24", "account": "Revenue:Sales:US", "currency": "ISK", "memo": "Accrual 2051-06", "void": false, "amount": "0"}
+{"entry": 111, "date": "2051-06-28", "account": "Revenue:Services", "currency": "ISK", "memo": "Batch 2051-06: payroll", "void": false, "amount": "1974"}
+{"entry": 112, "date": "2051-07-07", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "Ref: 85217: approved", "void": false, "amount": "3530"}
+{"entry": 113, "date": "2051-07-26", "account": "Revenue:Sales:EU", "currency": "ISK", "memo": "Invoice 8763 part payment", "void": false, "amount": "652854"}
+{"entry": 114, "date": "2051-08-09", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "Batch 2051-08: payroll", "void": false, "amount": "-196966"}
+{"entry": 115, "date": "2051-08-12", "account": "Equity:Retained", "currency": "ISK", "memo": "", "void": false, "amount": "-4822"}
+{"entry": 116, "date": "2051-08-16", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "Accrual 2051-08", "void": false, "amount": "237083"}
+{"entry": 117, "date": "2051-08-20", "account": "Assets:Receivables", "currency": "ISK", "memo": "Ref: 39213: approved", "void": false, "amount": "-527358319517"}
+{"entry": 118, "date": "2051-09-01", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "Ref: 94488: approved", "void": false, "amount": "207654823072"}
+{"entry": 119, "date": "2051-09-01", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Accrual 2051-09", "void": false, "amount": "50"}
+{"entry": 120, "date": "2051-09-10", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "Invoice 89162 part payment", "void": false, "amount": "1089"}
+{"entry": 121, "date": "2051-09-29", "account": "Equity:Retained", "currency": "ISK", "memo": "Ref: 68498: approved", "void": false, "amount": "-648347"}
+{"entry": 122, "date": "2051-10-14", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "Accrual 2051-10", "void": false, "amount": "-4486"}
+{"entry": 123, "date": "2051-10-30", "account": "Expenses:Payroll:Salaries", "currency": "ISK", "memo": "Supplier credit note 24529", "void": false, "amount": "511113142510"}
+{"entry": 124, "date": "2051-11-02", "account": "Equity:Retained", "currency": "ISK", "memo": "VAT return 2051-11", "void": false, "amount": "-885"}
+{"entry": 125, "date": "2051-11-04", "account": "Expenses:Travel:Air", "currency": "ISK", "memo": "Ref: 73644: approved", "void": false, "amount": "2102"}
+{"entry": 126, "date": "2051-11-22", "account": "Liabilities:Payables", "currency": "ISK", "memo": "Card settlement 16738", "void": false, "amount": "4255"}
+{"entry": 127, "date": "2051-11-25", "account": "Expenses:Payroll:Salaries", "currency": "ISK", "memo": "Refund RMA-59349", "void": false, "amount": "4529"}
+{"entry": 128, "date": "2051-12-10", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "PO: 54057", "void": false, "amount": "-3371"}
+{"entry": 129, "date": "2051-12-22", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "", "void": false, "amount": "-380250049566"}
+{"entry": 130, "date": "2052-01-05", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "Ref: 54330: approved", "void": false, "amount": "4254"}
+{"entry": 131, "date": "2052-01-22", "account": "Expenses:Payroll:Salaries", "currency": "ISK", "memo": "Payroll 2052-01", "void": false, "amount": "584944"}
+{"entry": 132, "date": "2052-02-06", "account": "Expenses:Travel:Air", "currency": "ISK", "memo": "Card settlement 16352", "void": false, "amount": "51"}
+{"entry": 133, "date": "2052-02-06", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "Card settlement 49726", "void": false, "amount": "1709"}
+{"entry": 134, "date": "2052-02-15", "account": "Expenses:Payroll:Salaries", "currency": "ISK", "memo": "Quarterly rent 2052-02", "void": false, "amount": "4439"}
+{"entry": 135, "date": "2052-02-27", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "Refund RMA-58113", "void": false, "amount": "-859999"}
+{"entry": 136, "date": "2052-03-10", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "", "void": false, "amount": "-4539"}
+{"entry": 137, "date": "2052-03-26", "account": "Assets:Receivables", "currency": "ISK", "memo": "VAT return 2052-03", "void": false, "amount": "3442"}
+{"entry": 138, "date": "2052-03-26", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "VAT return 2052-03", "void": false, "amount": "836"}
+{"entry": 139, "date": "2052-03-31", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "Invoice 35165 part payment", "void": false, "amount": "3515"}
+{"entry": 140, "date": "2052-04-15", "account": "Equity:Retained", "currency": "ISK", "memo": "Refund RMA-99636", "void": false, "amount": "1040"}
+{"entry": 141, "date": "2052-04-20", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "Payroll 2052-04", "void": false, "amount": "-1195"}
+{"entry": 142, "date": "2052-04-27", "account": "Assets:Bank:Operating", "currency": "ISK", "memo": "Invoice 76961", "void": false, "amount": "3911842093051"}
+{"entry": 143, "date": "2052-04-29", "account": "Revenue:Sales:US", "currency": "ISK", "memo": "", "void": false, "amount": "328149812238"}
+{"entry": 144, "date": "2052-05-02", "account": "Liabilities:Payables", "currency": "ISK", "memo": "Invoice 87458 part payment", "void": false, "amount": "817"}
+{"entry": 145, "date": "2052-05-05", "account": "Equity:Retained", "currency": "ISK", "memo": "", "void": false, "amount": "4650"}
+{"entry": 146, "date": "2052-05-25", "account": "Liabilities:Payables", "currency": "ISK", "memo": "Expense claim 68647", "void": false, "amount": "2209"}
+{"entry": 147, "date": "2052-06-08", "account": "Liabilities:Payables", "currency": "ISK", "memo": "", "void": false, "amount": "1031"}
+{"entry": 148, "date": "2052-06-26", "account": "Revenue:Sales:EU", "currency": "ISK", "memo": "", "void": false, "amount": "503590"}
+{"entry": 149, "date": "2052-06-29", "account": "Liabilities:Payables", "currency": "ISK", "memo": "Ref: 4020: approved", "void": false, "amount": "-3485"}
+{"entry": 150, "date": "2052-07-02", "account": "Liabilities:Payables", "currency": "ISK", "memo": "Quarterly rent 2052-07", "void": false, "amount": "701689"}
+{"entry": 151, "date": "2052-07-16", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "", "void": false, "amount": "-2007"}
+{"entry": 152, "date": "2052-07-30", "account": "Revenue:Sales:EU", "currency": "ISK", "memo": "Card settlement 70920", "void": false, "amount": "0"}
+{"entry": 153, "date": "2052-08-10", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "PO: 19374", "void": false, "amount": "-616663742191"}
+{"entry": 154, "date": "2052-08-11", "account": "Revenue:Services", "currency": "ISK", "memo": "Ref: 55854: approved", "void": false, "amount": "-4035"}
+{"entry": 155, "date": "2052-08-24", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "Refund RMA-48416", "void": false, "amount": "4485"}
+{"entry": 156, "date": "2052-09-11", "account": "Liabilities:Payables", "currency": "ISK", "memo": "", "void": false, "amount": "83304"}
+{"entry": 157, "date": "2052-09-27", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "Batch 2052-09: payroll", "void": false, "amount": "3016"}
+{"entry": 158, "date": "2052-10-09", "account": "Equity:Retained", "currency": "ISK", "memo": "Supplier credit note 30987", "void": false, "amount": "-700849"}
+{"entry": 159, "date": "2052-10-26", "account": "Liabilities:Payables", "currency": "ISK", "memo": "Batch 2052-10: payroll", "void": false, "amount": "787020"}
+{"entry": 160, "date": "2052-11-13", "account": "Revenue:Services", "currency": "ISK", "memo": "VAT return 2052-11", "void": false, "amount": "47034"}
+{"entry": 161, "date": "2052-11-24", "account": "Assets:Receivables", "currency": "ISK", "memo": "Quarterly rent 2052-11", "void": false, "amount": "321427875542"}
+{"entry": 162, "date": "2052-12-02", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "", "void": false, "amount": "235300"}
+{"entry": 163, "date": "2052-12-16", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "", "void": false, "amount": "383202206867"}
+{"entry": 164, "date": "2053-01-05", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "", "void": false, "amount": "3746"}
+{"entry": 165, "date": "2053-01-25", "account": "Assets:Receivables", "currency": "ISK", "memo": "", "void": false, "amount": "-1024"}
+{"entry": 166, "date": "2053-02-02", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Payroll 2053-02", "void": false, "amount": "2020"}
+{"entry": 167, "date": "2053-02-06", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "Accrual 2053-02", "void": false, "amount": "3963"}
+{"entry": 168, "date": "2053-02-18", "account": "Revenue:Sales:EU", "currency": "ISK", "memo": "Accrual 2053-02", "void": false, "amount": "4256"}
+{"entry": 169, "date": "2053-03-10", "account": "Revenue:Sales:EU", "currency": "ISK", "memo": "Transfer ref 89073", "void": false, "amount": "3227"}

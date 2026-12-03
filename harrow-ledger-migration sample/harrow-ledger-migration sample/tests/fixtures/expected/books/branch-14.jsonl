@@ -1,0 +1,3 @@
+{"entry": 1, "date": "2063-03-09", "account": "Rent", "currency": "SEK", "memo": "Miete January", "void": false, "amount": "-1970.72"}
+{"entry": 2, "date": "2063-03-19", "account": "Rent", "currency": "SEK", "memo": "Miete March", "void": false, "amount": "-2736769288.76"}
+{"entry": 3, "date": "2063-04-07", "account": "Rent", "currency": "SEK", "memo": "Miete April", "void": false, "amount": "-640.11"}

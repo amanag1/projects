@@ -1,0 +1,4 @@
+{"entry": 1, "date": "2046-07-22", "account": "Owner", "currency": "JPY", "memo": "Taxi", "void": true, "amount": "1204"}
+{"entry": 2, "date": "2046-08-07", "account": "Float", "currency": "JPY", "memo": "Loyer", "void": true, "amount": "690"}
+{"entry": 3, "date": "2046-08-14", "account": "Caja:Oficina", "currency": "JPY", "memo": "Ref: 83479: approved", "void": true, "amount": "579815"}
+{"entry": 4, "date": "2046-08-24", "account": "Løn", "currency": "JPY", "memo": "PO: 13640", "void": true, "amount": "-174"}

@@ -1,0 +1,15 @@
+{"entry": 1, "date": "2002-11-02", "account": "Debtors", "currency": "EUR", "memo": "Inv   92868   paid", "void": true, "amount": "-8459.45"}
+{"entry": 2, "date": "2002-11-03", "account": "Suspense", "currency": "USD", "memo": "Löhne 11/02", "void": false, "amount": "12527.55"}
+{"entry": 3, "date": "2002-11-09", "account": "Debtors", "currency": "CHF", "memo": "Chq    94687", "void": false, "amount": "-206267.73"}
+{"entry": 4, "date": "2002-11-25", "account": "Suspense", "currency": "GBP", "memo": "", "void": false, "amount": "-18187.99"}
+{"entry": 5, "date": "2002-11-30", "account": "Sales:Export", "currency": "EUR", "memo": "Stationery --------------------", "void": false, "amount": "-17727.04"}
+{"entry": 6, "date": "2002-12-06", "account": "Debtors", "currency": "JPY", "memo": "", "void": false, "amount": "14321"}
+{"entry": 7, "date": "2002-12-22", "account": "Debtors", "currency": "EUR", "memo": "Chq    46033", "void": false, "amount": "2200.72"}
+{"entry": 8, "date": "2002-12-26", "account": "Rent & Rates", "currency": "EUR", "memo": "“Rush” order 51510", "void": false, "amount": "-7464.52"}
+{"entry": 9, "date": "2003-01-04", "account": "Rent & Rates", "currency": "JPY", "memo": "Frais d’agence 69053", "void": false, "amount": "-13320"}
+{"entry": 10, "date": "2003-01-12", "account": "Debtors", "currency": "EUR", "memo": "Œuvre sociale 3397", "void": false, "amount": "-4254.37"}
+{"entry": 11, "date": "2003-01-13", "account": "Debtors", "currency": "CHF", "memo": "Löhne 01/03", "void": false, "amount": "641234.18"}
+{"entry": 12, "date": "2003-01-21", "account": "Sales:Export", "currency": "EUR", "memo": "Reçu n° 88797", "void": false, "amount": "-17868.32"}
+{"entry": 13, "date": "2003-01-24", "account": "Rent & Rates", "currency": "KWD", "memo": "", "void": false, "amount": "4220.566"}
+{"entry": 14, "date": "2003-01-24", "account": "Suspense", "currency": "CHF", "memo": "Payment – ref 11789", "void": false, "amount": "-5996.60"}
+{"entry": 15, "date": "2003-01-25", "account": "Rent & Rates", "currency": "CHF", "memo": "Œuvre sociale 28403", "void": false, "amount": "212897.92"}

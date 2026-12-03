@@ -1,0 +1,15 @@
+{"entry": 1, "date": "1996-07-10", "account": "Sundry", "currency": "KWD", "memo": "cole Vinet", "void": false, "amount": "1643.846"}
+{"entry": 2, "date": "1996-07-17", "account": "Suspense", "currency": "KWD", "memo": "", "void": false, "amount": "11503.249"}
+{"entry": 3, "date": "1996-07-17", "account": "Suspense", "currency": "DEM", "memo": "Grn & Shne", "void": true, "amount": "-7736.82"}
+{"entry": 4, "date": "1996-07-22", "account": "Suspense", "currency": "USD", "memo": "Bank chgs   07/96", "void": false, "amount": "0.00"}
+{"entry": 5, "date": "1996-07-27", "account": "Sundry", "currency": "KWD", "memo": "Stationery ----", "void": false, "amount": "7618.690"}
+{"entry": 6, "date": "1996-07-28", "account": "Mller GmbH", "currency": "GBP", "memo": "Dsseldorf", "void": false, "amount": "9516.15"}
+{"entry": 7, "date": "1996-08-10", "account": "Mller GmbH", "currency": "FRF", "memo": "Porto & Gebühren", "void": true, "amount": "-13154.40"}
+{"entry": 8, "date": "1996-08-10", "account": "Mller GmbH", "currency": "KWD", "memo": "sgaard", "void": false, "amount": "6885.732"}
+{"entry": 9, "date": "1996-08-20", "account": "Creditors", "currency": "JPY", "memo": "", "void": false, "amount": "-8063"}
+{"entry": 10, "date": "1996-08-22", "account": "Creditors", "currency": "ITL", "memo": "", "void": false, "amount": "-15285"}
+{"entry": 11, "date": "1996-09-02", "account": "Bank:Crédit Lyonnais", "currency": "FRF", "memo": "“Rush” order 967", "void": false, "amount": "-8767.29"}
+{"entry": 12, "date": "1996-09-20", "account": "Zrich Kasse", "currency": "FRF", "memo": "Œuvre sociale 83354", "void": true, "amount": "-1542732.47"}
+{"entry": 13, "date": "1996-09-27", "account": "Mller GmbH", "currency": "USD", "memo": "", "void": false, "amount": "-1970312.68"}
+{"entry": 14, "date": "1996-10-09", "account": "Zrich Kasse", "currency": "USD", "memo": "Chq    65630", "void": false, "amount": "-16580.88"}
+{"entry": 15, "date": "1996-10-16", "account": "Bank:Crédit Lyonnais", "currency": "GBP", "memo": " 5000 advance", "void": false, "amount": "5982.58"}

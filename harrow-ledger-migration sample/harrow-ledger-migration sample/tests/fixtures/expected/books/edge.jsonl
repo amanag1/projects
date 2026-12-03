@@ -1,0 +1,23 @@
+{"entry": 1, "date": "2000-01-01", "account": "Suspense", "currency": "CLF", "memo": "Suspense cleared", "void": true, "amount": "0.0001"}
+{"entry": 2, "date": "2000-01-01", "account": "Ops", "currency": "CLF", "memo": "Largest negative", "void": false, "amount": "-9999999999999.9999"}
+{"entry": 3, "date": "1990-01-01", "account": "Opening:Balances:Restated", "currency": "JPY", "memo": "Opening restated", "void": false, "amount": "42"}
+{"entry": 4, "date": "2099-12-31", "account": "Closing:Balances", "currency": "KRW", "memo": "", "void": false, "amount": "-9999999999999"}
+{"entry": 5, "date": "2099-12-31", "account": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", "currency": "ISK", "memo": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM", "void": false, "amount": "0"}
+{"entry": 6, "date": "2024-02-29", "account": "ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZy", "currency": "KWD", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "1.500"}
+{"entry": 7, "date": "2024-02-29", "account": "ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZy", "currency": "BHD", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééè", "void": false, "amount": "-0.001"}
+{"entry": 8, "date": "2024-03-01", "account": "Ops", "currency": "OMR", "memo": "", "void": false, "amount": "12.300"}
+{"entry": 9, "date": "2024-03-01", "account": "Ops", "currency": "USD", "memo": "Five cents", "void": false, "amount": "-0.05"}
+{"entry": 10, "date": "2024-03-01", "account": "Ops", "currency": "EUR", "memo": "Five cents", "void": false, "amount": "-0.05"}
+{"entry": 11, "date": "2024-03-01", "account": "Ops", "currency": "GBP", "memo": "Five cents", "void": false, "amount": "-0.05"}
+{"entry": 12, "date": "2024-03-01", "account": "Ops", "currency": "CHF", "memo": "Five cents", "void": false, "amount": "-0.05"}
+{"entry": 13, "date": "2024-03-01", "account": "Ops", "currency": "SEK", "memo": "Five cents", "void": false, "amount": "-0.05"}
+{"entry": 14, "date": "2024-03-01", "account": "Ops", "currency": "INR", "memo": "Five cents", "void": true, "amount": "-0.05"}
+{"entry": 15, "date": "2024-03-01", "account": "Ops", "currency": "DEM", "memo": "", "void": false, "amount": "-0.05"}
+{"entry": 16, "date": "2024-03-01", "account": "Ops", "currency": "FRF", "memo": "Five cents", "void": false, "amount": "-0.05"}
+{"entry": 17, "date": "2024-03-01", "account": "Ops", "currency": "ITL", "memo": "Five lire", "void": false, "amount": "-5"}
+{"entry": 18, "date": "1990-01-02", "account": "::", "currency": "USD", "memo": "::", "void": false, "amount": "1.00"}
+{"entry": 19, "date": "1990-01-02", "account": "Weird:", "currency": "USD", "memo": "Weird:", "void": false, "amount": "2.00"}
+{"entry": 20, "date": "2099-12-30", "account": "Weird:Weird:", "currency": "USD", "memo": "Weird:", "void": false, "amount": "3.00"}
+{"entry": 21, "date": "2099-12-30", "account": "Weird:", "currency": "USD", "memo": ":", "void": false, "amount": "0.00"}
+{"entry": 22, "date": "2024-03-01", "account": "Ops", "currency": "JPY", "memo": "Five cents", "void": false, "amount": "7"}
+{"entry": 23, "date": "1999-12-31", "account": "Ops", "currency": "JPY", "memo": "", "void": false, "amount": "7"}

@@ -1,0 +1,558 @@
+{"entry": 1, "date": "2045-03-13", "account": "  ", "currency": "JPY", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": true, "amount": "-106051"}
+{"entry": 2, "date": "2069-02-04", "account": "Trailing space ", "currency": "JPY", "memo": "\r\n", "void": true, "amount": "-101553"}
+{"entry": 3, "date": "2016-03-22", "account": "DEL", "currency": "DEM", "memo": "", "void": false, "amount": "1480.56"}
+{"entry": 4, "date": "2065-07-05", "account": "Family:👨‍👩‍👧", "currency": "FRF", "memo": "C:\\temp\\new", "void": false, "amount": "589.12"}
+{"entry": 5, "date": "2010-02-19", "account": "NELnext", "currency": "EUR", "memo": "", "void": false, "amount": "-417895.90"}
+{"entry": 6, "date": "2031-03-26", "account": "NELnext", "currency": "GBP", "memo": "", "void": false, "amount": "46351.94"}
+{"entry": 7, "date": "2020-12-31", "account": "-", "currency": "BHD", "memo": "", "void": true, "amount": "43852.566"}
+{"entry": 8, "date": "2092-12-16", "account": "null", "currency": "GBP", "memo": "</script>", "void": false, "amount": "-3851.73"}
+{"entry": 9, "date": "2052-04-11", "account": "Trailing space", "currency": "CLF", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "720278.3264"}
+{"entry": 10, "date": "2073-07-16", "account": "Trailing space", "currency": "INR", "memo": "null", "void": true, "amount": "-921.83"}
+{"entry": 11, "date": "2099-08-04", "account": "Line sep", "currency": "BHD", "memo": "'single'", "void": true, "amount": "4238.420"}
+{"entry": 12, "date": "2054-01-26", "account": "Trailing space ", "currency": "EUR", "memo": "'single'", "void": false, "amount": "541633.44"}
+{"entry": 13, "date": "2060-11-04", "account": "Trailing space", "currency": "INR", "memo": "مرحبا 123 بالعالم", "void": true, "amount": "-22217.84"}
+{"entry": 14, "date": "2050-06-10", "account": "Family:👨‍👩‍👧", "currency": "CHF", "memo": "line one\nline two", "void": false, "amount": "44.60"}
+{"entry": 15, "date": "1992-01-11", "account": "Zero​width", "currency": "BHD", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "165874.836"}
+{"entry": 16, "date": "2082-11-07", "account": "-", "currency": "DEM", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "-544.84"}
+{"entry": 17, "date": "1995-08-19", "account": "Zero​width", "currency": "SEK", "memo": "\\u0000", "void": false, "amount": "-2735.51"}
+{"entry": 18, "date": "2027-02-28", "account": "DEL", "currency": "EUR", "memo": "</script>", "void": false, "amount": "4243.70"}
+{"entry": 19, "date": "2058-04-24", "account": "  ", "currency": "OMR", "memo": "0", "void": false, "amount": "2733.907"}
+{"entry": 20, "date": "2001-03-25", "account": "\"Quoted\" account", "currency": "SEK", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "944.97"}
+{"entry": 21, "date": "2009-09-30", "account": "\"Quoted\" account", "currency": "DEM", "memo": "", "void": false, "amount": "4024.63"}
+{"entry": 22, "date": "2092-12-29", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "ITL", "memo": "", "void": true, "amount": "545083"}
+{"entry": 23, "date": "2033-12-16", "account": "Emoji:😀💶", "currency": "FRF", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "769.31"}
+{"entry": 24, "date": "2019-12-10", "account": "حساب:عربي", "currency": "KWD", "memo": "", "void": false, "amount": "4420.530"}
+{"entry": 25, "date": "2056-02-20", "account": "Café", "currency": "GBP", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "-2571.74"}
+{"entry": 26, "date": "2047-10-23", "account": "Trailing space ", "currency": "EUR", "memo": "", "void": false, "amount": "-6209529710.48"}
+{"entry": 27, "date": "2031-06-14", "account": "🇨🇭:Zürich", "currency": "BHD", "memo": "مرحبا 123 بالعالم", "void": true, "amount": "483898.192"}
+{"entry": 28, "date": "2034-09-05", "account": "NBSP name", "currency": "GBP", "memo": "", "void": false, "amount": "323289.26"}
+{"entry": 29, "date": "2045-05-03", "account": "Tab\there", "currency": "CLF", "memo": "", "void": false, "amount": "-1966.8163"}
+{"entry": 30, "date": "2089-09-25", "account": "NBSP name", "currency": "KRW", "memo": "-", "void": true, "amount": "325131"}
+{"entry": 31, "date": "2084-01-03", "account": "Trailing space", "currency": "EUR", "memo": "\\u0000", "void": false, "amount": "-2499.35"}
+{"entry": 32, "date": "2078-10-10", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "DEM", "memo": "RTL: שלום עולם", "void": false, "amount": "144866.16"}
+{"entry": 33, "date": "2006-11-23", "account": "עברית:חשבון", "currency": "JPY", "memo": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀", "void": true, "amount": "-368278"}
+{"entry": 34, "date": "2001-01-06", "account": "Family:👨‍👩‍👧", "currency": "JPY", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "2989"}
+{"entry": 35, "date": "2022-01-09", "account": "﻿BOM", "currency": "CLF", "memo": " paragraph", "void": false, "amount": "-4498.7316"}
+{"entry": 36, "date": "2065-01-12", "account": "null", "currency": "SEK", "memo": "0", "void": true, "amount": "240.42"}
+{"entry": 37, "date": "2037-01-07", "account": "Tab\there", "currency": "OMR", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-689050.592"}
+{"entry": 38, "date": "2091-09-12", "account": "NELnext", "currency": "USD", "memo": "\t", "void": false, "amount": "3571.95"}
+{"entry": 39, "date": "1996-04-26", "account": "  ", "currency": "CLF", "memo": " leading space", "void": true, "amount": "-413093.5177"}
+{"entry": 40, "date": "2067-03-07", "account": "NELnext", "currency": "FRF", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "-670765.99"}
+{"entry": 41, "date": "2036-03-09", "account": "Back\\slash:C:\\LEDGER", "currency": "CLF", "memo": "a", "void": true, "amount": "4826.1322"}
+{"entry": 42, "date": "2089-08-01", "account": "حساب:عربي", "currency": "EUR", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "482165.67"}
+{"entry": 43, "date": "2001-09-14", "account": "Emoji:😀💶", "currency": "KWD", "memo": "", "void": false, "amount": "99.265"}
+{"entry": 44, "date": "2057-01-24", "account": "حساب:عربي", "currency": "GBP", "memo": "", "void": true, "amount": "-1487.25"}
+{"entry": 45, "date": "1992-10-16", "account": "🇨🇭:Zürich", "currency": "JPY", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "813444996847"}
+{"entry": 46, "date": "2084-02-11", "account": "Emoji:😀💶", "currency": "BHD", "memo": "\n", "void": false, "amount": "3630.850"}
+{"entry": 47, "date": "2072-04-07", "account": "Bell\u0007", "currency": "GBP", "memo": "\\u0000", "void": false, "amount": "2751.38"}
+{"entry": 48, "date": "2015-01-26", "account": "Trailing space ", "currency": "GBP", "memo": "NBSP end ", "void": true, "amount": "717490.82"}
+{"entry": 49, "date": "2081-11-06", "account": "﻿BOM", "currency": "SEK", "memo": "0", "void": false, "amount": "-960.19"}
+{"entry": 50, "date": "2066-07-14", "account": "Family:👨‍👩‍👧", "currency": "OMR", "memo": "-", "void": false, "amount": "733233164.869"}
+{"entry": 51, "date": "2042-10-13", "account": "﻿BOM", "currency": "FRF", "memo": "null", "void": false, "amount": "545933.34"}
+{"entry": 52, "date": "2091-08-25", "account": "NELnext", "currency": "ISK", "memo": "C:\\temp\\new", "void": false, "amount": "-1764"}
+{"entry": 53, "date": "2082-04-10", "account": " Leading space", "currency": "FRF", "memo": "NBSP end ", "void": false, "amount": "-1462.90"}
+{"entry": 54, "date": "2013-07-28", "account": "Bell\u0007", "currency": "ITL", "memo": " ", "void": true, "amount": "-1725"}
+{"entry": 55, "date": "2056-07-04", "account": "null", "currency": "DEM", "memo": "", "void": false, "amount": "-5829917866.71"}
+{"entry": 56, "date": "2033-10-28", "account": "Trailing space", "currency": "BHD", "memo": "trailing space ", "void": false, "amount": "-1629.143"}
+{"entry": 57, "date": "2017-09-08", "account": "﻿BOM", "currency": "CHF", "memo": "0", "void": true, "amount": "346391.45"}
+{"entry": 58, "date": "2006-11-30", "account": "Bell\u0007", "currency": "FRF", "memo": "line one\nline two", "void": false, "amount": "4624.70"}
+{"entry": 59, "date": "2037-12-29", "account": "🇨🇭:Zürich", "currency": "JPY", "memo": "", "void": false, "amount": "834"}
+{"entry": 60, "date": "2097-05-30", "account": "\"Quoted\" account", "currency": "BHD", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "661.206"}
+{"entry": 61, "date": "2036-09-05", "account": "NBSP name", "currency": "BHD", "memo": " leading space", "void": true, "amount": "678.823"}
+{"entry": 62, "date": "2085-02-22", "account": "עברית:חשבון", "currency": "ITL", "memo": "\r\n", "void": true, "amount": "4887"}
+{"entry": 63, "date": "2053-10-22", "account": "Back\\slash:C:\\LEDGER", "currency": "BHD", "memo": "line one\nline two", "void": false, "amount": "0.000"}
+{"entry": 64, "date": "2099-07-01", "account": "Bell\u0007", "currency": "JPY", "memo": " leading space", "void": false, "amount": "2739"}
+{"entry": 65, "date": "2037-05-01", "account": "-", "currency": "CHF", "memo": "0", "void": true, "amount": "2465034535.06"}
+{"entry": 66, "date": "2036-05-04", "account": "Café", "currency": "ITL", "memo": "\\\\n", "void": true, "amount": "3807"}
+{"entry": 67, "date": "2012-10-10", "account": "Café", "currency": "BHD", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "4359.344"}
+{"entry": 68, "date": "2095-08-24", "account": "Line sep", "currency": "KRW", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "466291"}
+{"entry": 69, "date": "2099-07-29", "account": "Bell\u0007", "currency": "INR", "memo": " leading space", "void": true, "amount": "-869899.11"}
+{"entry": 70, "date": "2047-10-11", "account": "Trailing space", "currency": "BHD", "memo": "'single'", "void": false, "amount": "1178.723"}
+{"entry": 71, "date": "2077-02-08", "account": "Café", "currency": "INR", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "2899.68"}
+{"entry": 72, "date": "2005-08-15", "account": "DEL", "currency": "OMR", "memo": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀", "void": false, "amount": "205669.401"}
+{"entry": 73, "date": "2055-09-04", "account": "NBSP name", "currency": "KRW", "memo": "%s %d {0}", "void": true, "amount": "-625268"}
+{"entry": 74, "date": "2015-11-24", "account": "Café", "currency": "KWD", "memo": "%s %d {0}", "void": false, "amount": "-1650.590"}
+{"entry": 75, "date": "2043-06-03", "account": "0", "currency": "FRF", "memo": "\\u0000", "void": false, "amount": "214.49"}
+{"entry": 76, "date": "2015-04-14", "account": "Café", "currency": "INR", "memo": "{\"memo\": null}", "void": false, "amount": "483913.79"}
+{"entry": 77, "date": "2011-07-17", "account": "\"Quoted\" account", "currency": "KRW", "memo": "null", "void": false, "amount": "939617264522"}
+{"entry": 78, "date": "2064-02-06", "account": "Trailing space ", "currency": "ITL", "memo": "'single'", "void": false, "amount": "2095"}
+{"entry": 79, "date": "2043-05-17", "account": "Line sep", "currency": "JPY", "memo": "", "void": false, "amount": "-600212"}
+{"entry": 80, "date": "1999-08-27", "account": "Bell\u0007", "currency": "ISK", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "3502"}
+{"entry": 81, "date": "2018-11-14", "account": "Trailing space", "currency": "CHF", "memo": "-", "void": false, "amount": "5000465599.80"}
+{"entry": 82, "date": "2018-07-09", "account": "Trailing space", "currency": "KRW", "memo": "﻿BOM first", "void": false, "amount": "155"}
+{"entry": 83, "date": "1993-07-31", "account": "حساب:عربي", "currency": "KRW", "memo": "%s %d {0}", "void": true, "amount": "-3531"}
+{"entry": 84, "date": "2045-07-22", "account": "🇨🇭:Zürich", "currency": "ISK", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "2379"}
+{"entry": 85, "date": "2054-09-13", "account": "Café", "currency": "EUR", "memo": "</script>", "void": false, "amount": "506689.21"}
+{"entry": 86, "date": "2096-11-02", "account": "עברית:חשבון", "currency": "CLF", "memo": "", "void": true, "amount": "-3020.8870"}
+{"entry": 87, "date": "1997-06-15", "account": "DEL", "currency": "FRF", "memo": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀", "void": false, "amount": "8146782897.28"}
+{"entry": 88, "date": "2058-04-08", "account": "Zero​width", "currency": "CHF", "memo": "", "void": false, "amount": "6531328646.76"}
+{"entry": 89, "date": "2070-04-02", "account": "-", "currency": "GBP", "memo": "", "void": false, "amount": "379189.66"}
+{"entry": 90, "date": "2096-02-25", "account": "Café", "currency": "KRW", "memo": "\r", "void": false, "amount": "-331704"}
+{"entry": 91, "date": "2042-12-11", "account": "﻿BOM", "currency": "FRF", "memo": " ", "void": false, "amount": "2407.79"}
+{"entry": 92, "date": "1993-02-11", "account": "\"Quoted\" account", "currency": "USD", "memo": "\\\\n", "void": false, "amount": "227378.36"}
+{"entry": 93, "date": "2044-02-19", "account": "Zero​width", "currency": "FRF", "memo": "0", "void": true, "amount": "15553.16"}
+{"entry": 94, "date": "2069-04-20", "account": " Leading space", "currency": "ISK", "memo": "%s %d {0}", "void": false, "amount": "3299"}
+{"entry": 95, "date": "2045-06-23", "account": "null", "currency": "INR", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": true, "amount": "-138428.37"}
+{"entry": 96, "date": "2038-03-20", "account": "Back\\slash:C:\\LEDGER", "currency": "KRW", "memo": "\r\n", "void": false, "amount": "-67"}
+{"entry": 97, "date": "2074-06-19", "account": "Zero​width", "currency": "FRF", "memo": "﻿BOM first", "void": true, "amount": "-128371.16"}
+{"entry": 98, "date": "2028-10-21", "account": "Café", "currency": "ITL", "memo": "​", "void": false, "amount": "3003"}
+{"entry": 99, "date": "2000-04-14", "account": "Line sep", "currency": "DEM", "memo": "a", "void": false, "amount": "473.64"}
+{"entry": 100, "date": "1996-04-29", "account": "حساب:عربي", "currency": "KRW", "memo": "\"quoted\"", "void": false, "amount": "4737"}
+{"entry": 101, "date": "2031-05-07", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "ISK", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": true, "amount": "-462624"}
+{"entry": 102, "date": "2003-12-22", "account": "Family:👨‍👩‍👧", "currency": "ITL", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "813307"}
+{"entry": 103, "date": "2056-01-06", "account": "עברית:חשבון", "currency": "INR", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "-365.50"}
+{"entry": 104, "date": "2065-01-11", "account": "Line sep", "currency": "BHD", "memo": "\\", "void": true, "amount": "-2239.447"}
+{"entry": 105, "date": "1998-08-12", "account": " Leading space", "currency": "KRW", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "0"}
+{"entry": 106, "date": "2021-11-18", "account": "﻿BOM", "currency": "OMR", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "-439745.811"}
+{"entry": 107, "date": "2062-05-18", "account": "Café", "currency": "SEK", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "-1919877166.53"}
+{"entry": 108, "date": "2043-05-22", "account": "🇨🇭:Zürich", "currency": "OMR", "memo": "trailing space ", "void": false, "amount": "95293.445"}
+{"entry": 109, "date": "2043-11-16", "account": "﻿BOM", "currency": "KWD", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "722812332.823"}
+{"entry": 110, "date": "2065-08-03", "account": "Emoji:😀💶", "currency": "FRF", "memo": "\r", "void": false, "amount": "-182405.35"}
+{"entry": 111, "date": "2046-01-22", "account": "NELnext", "currency": "USD", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "-4437.42"}
+{"entry": 112, "date": "2016-08-17", "account": "Line sep", "currency": "FRF", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-1584.02"}
+{"entry": 113, "date": "2096-02-27", "account": "🇨🇭:Zürich", "currency": "EUR", "memo": "{\"memo\": null}", "void": false, "amount": "649447.17"}
+{"entry": 114, "date": "2021-12-31", "account": "NELnext", "currency": "CLF", "memo": "\\\\n", "void": false, "amount": "4693.9997"}
+{"entry": 115, "date": "2011-01-03", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "SEK", "memo": "مرحبا 123 بالعالم", "void": true, "amount": "3284.21"}
+{"entry": 116, "date": "2055-12-22", "account": "حساب:عربي", "currency": "USD", "memo": "NBSP end ", "void": false, "amount": "4388.29"}
+{"entry": 117, "date": "2013-03-18", "account": "\"Quoted\" account", "currency": "ITL", "memo": "'single'", "void": true, "amount": "-4497"}
+{"entry": 118, "date": "2004-03-16", "account": "Café", "currency": "FRF", "memo": "{\"memo\": null}", "void": false, "amount": "1263.42"}
+{"entry": 119, "date": "2068-02-19", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "CLF", "memo": "\r\n", "void": true, "amount": "485224.8892"}
+{"entry": 120, "date": "2090-09-02", "account": "0", "currency": "KRW", "memo": "-", "void": false, "amount": "4265"}
+{"entry": 121, "date": "2041-01-26", "account": "DEL", "currency": "CLF", "memo": "line one\nline two", "void": true, "amount": "1950.1528"}
+{"entry": 122, "date": "2024-01-13", "account": "  ", "currency": "ISK", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-365"}
+{"entry": 123, "date": "2065-01-31", "account": "עברית:חשבון", "currency": "KWD", "memo": " paragraph", "void": false, "amount": "72.627"}
+{"entry": 124, "date": "2086-06-03", "account": "﻿BOM", "currency": "INR", "memo": "﻿BOM first", "void": false, "amount": "230.39"}
+{"entry": 125, "date": "2056-03-13", "account": "NELnext", "currency": "BHD", "memo": "​", "void": false, "amount": "895.381"}
+{"entry": 126, "date": "2004-10-01", "account": "Family:👨‍👩‍👧", "currency": "CLF", "memo": " ", "void": false, "amount": "-627942.2569"}
+{"entry": 127, "date": "2056-01-29", "account": "Trailing space ", "currency": "FRF", "memo": "{\"memo\": null}", "void": false, "amount": "4461.49"}
+{"entry": 128, "date": "2075-04-07", "account": "NBSP name", "currency": "EUR", "memo": "-", "void": false, "amount": "461793.02"}
+{"entry": 129, "date": "2043-05-08", "account": "﻿BOM", "currency": "INR", "memo": "", "void": false, "amount": "-5515686340.46"}
+{"entry": 130, "date": "2048-02-26", "account": "\"Quoted\" account", "currency": "CLF", "memo": "trailing space ", "void": false, "amount": "2848.2491"}
+{"entry": 131, "date": "2007-12-01", "account": "🇨🇭:Zürich", "currency": "CLF", "memo": "line one\nline two", "void": false, "amount": "0.0000"}
+{"entry": 132, "date": "2038-05-27", "account": "Trailing space", "currency": "FRF", "memo": "", "void": false, "amount": "4431.66"}
+{"entry": 133, "date": "1994-10-13", "account": "Trailing space ", "currency": "ITL", "memo": " leading space", "void": true, "amount": "4646"}
+{"entry": 134, "date": "2074-12-17", "account": "Bell\u0007", "currency": "GBP", "memo": "\r\n", "void": false, "amount": "264466.90"}
+{"entry": 135, "date": "1992-12-05", "account": "Trailing space", "currency": "FRF", "memo": "", "void": false, "amount": "828348.14"}
+{"entry": 136, "date": "2006-06-28", "account": "Café", "currency": "EUR", "memo": "trailing space ", "void": false, "amount": "7073019031.02"}
+{"entry": 137, "date": "2045-03-28", "account": " Leading space", "currency": "OMR", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "3662.126"}
+{"entry": 138, "date": "2046-02-25", "account": "Café", "currency": "KWD", "memo": "0", "void": true, "amount": "2346.511"}
+{"entry": 139, "date": "2040-04-22", "account": "Line sep", "currency": "CLF", "memo": "", "void": false, "amount": "691704.7758"}
+{"entry": 140, "date": "2024-04-16", "account": "-", "currency": "EUR", "memo": "\r\n", "void": false, "amount": "-2225459628.21"}
+{"entry": 141, "date": "2038-12-05", "account": "🇨🇭:Zürich", "currency": "INR", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "0.00"}
+{"entry": 142, "date": "2098-07-12", "account": "Line sep", "currency": "FRF", "memo": "\"quoted\"", "void": false, "amount": "-3139.20"}
+{"entry": 143, "date": "2011-06-02", "account": "\"Quoted\" account", "currency": "FRF", "memo": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀", "void": false, "amount": "-3580.27"}
+{"entry": 144, "date": "2093-12-23", "account": "Family:👨‍👩‍👧", "currency": "USD", "memo": "\n", "void": false, "amount": "413.03"}
+{"entry": 145, "date": "2028-01-24", "account": "﻿BOM", "currency": "CLF", "memo": "", "void": false, "amount": "2649.8262"}
+{"entry": 146, "date": "2047-05-03", "account": "DEL", "currency": "FRF", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "-433229.89"}
+{"entry": 147, "date": "2093-05-11", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "INR", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "4497878302.98"}
+{"entry": 148, "date": "2011-03-23", "account": "حساب:عربي", "currency": "INR", "memo": "", "void": false, "amount": "1240.46"}
+{"entry": 149, "date": "2074-07-17", "account": "Café", "currency": "BHD", "memo": " paragraph", "void": false, "amount": "512987.226"}
+{"entry": 150, "date": "2065-12-22", "account": "  ", "currency": "CLF", "memo": "\"quoted\"", "void": false, "amount": "1021.4258"}
+{"entry": 151, "date": "2097-04-01", "account": "Line sep", "currency": "EUR", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "-2584.06"}
+{"entry": 152, "date": "2049-01-13", "account": "עברית:חשבון", "currency": "DEM", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "805.97"}
+{"entry": 153, "date": "2097-04-11", "account": "-", "currency": "ITL", "memo": "</script>", "void": false, "amount": "3329"}
+{"entry": 154, "date": "2018-03-17", "account": "حساب:عربي", "currency": "SEK", "memo": " leading space", "void": false, "amount": "800108.40"}
+{"entry": 155, "date": "2052-09-30", "account": "-", "currency": "BHD", "memo": "", "void": false, "amount": "2071.268"}
+{"entry": 156, "date": "2062-12-29", "account": "0", "currency": "ISK", "memo": " paragraph", "void": false, "amount": "-103238560539"}
+{"entry": 157, "date": "2050-11-22", "account": "Tab\there", "currency": "USD", "memo": "</script>", "void": false, "amount": "-2524.43"}
+{"entry": 158, "date": "2081-08-24", "account": "DEL", "currency": "DEM", "memo": "\t", "void": false, "amount": "638.64"}
+{"entry": 159, "date": "2050-10-30", "account": "null", "currency": "FRF", "memo": "\t", "void": false, "amount": "-996.35"}
+{"entry": 160, "date": "2043-02-18", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "ITL", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "1240"}
+{"entry": 161, "date": "1997-10-16", "account": "🇨🇭:Zürich", "currency": "OMR", "memo": "\n", "void": false, "amount": "433.334"}
+{"entry": 162, "date": "2033-11-01", "account": "Bell\u0007", "currency": "EUR", "memo": "", "void": false, "amount": "1298923787.70"}
+{"entry": 163, "date": "2041-03-10", "account": "Trailing space ", "currency": "ISK", "memo": "\n", "void": false, "amount": "-3874"}
+{"entry": 164, "date": "2027-08-04", "account": "עברית:חשבון", "currency": "JPY", "memo": "", "void": false, "amount": "410275"}
+{"entry": 165, "date": "2062-04-07", "account": "עברית:חשבון", "currency": "INR", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 166, "date": "2063-05-03", "account": "\"Quoted\" account", "currency": "INR", "memo": " ", "void": false, "amount": "3264.22"}
+{"entry": 167, "date": "2077-02-13", "account": "NELnext", "currency": "DEM", "memo": "null", "void": false, "amount": "-477.68"}
+{"entry": 168, "date": "2008-03-01", "account": "Bell\u0007", "currency": "GBP", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "149.31"}
+{"entry": 169, "date": "2080-03-18", "account": "DEL", "currency": "CHF", "memo": "﻿BOM first", "void": false, "amount": "4774.09"}
+{"entry": 170, "date": "2031-09-09", "account": "Back\\slash:C:\\LEDGER", "currency": "JPY", "memo": "", "void": false, "amount": "3068"}
+{"entry": 171, "date": "2010-10-07", "account": "Zero​width", "currency": "INR", "memo": "\n", "void": false, "amount": "3786.47"}
+{"entry": 172, "date": "2058-07-12", "account": "Café", "currency": "ISK", "memo": "\r", "void": true, "amount": "452653"}
+{"entry": 173, "date": "2082-04-09", "account": "Line sep", "currency": "CHF", "memo": "\\", "void": false, "amount": "-3202.28"}
+{"entry": 174, "date": "2023-12-06", "account": "NBSP name", "currency": "ITL", "memo": "\r\n", "void": true, "amount": "116739574556"}
+{"entry": 175, "date": "2037-03-30", "account": "NBSP name", "currency": "KRW", "memo": "\\", "void": false, "amount": "2226"}
+{"entry": 176, "date": "2073-09-20", "account": "Emoji:😀💶", "currency": "BHD", "memo": "\r\n", "void": false, "amount": "46701.770"}
+{"entry": 177, "date": "2089-07-21", "account": "NBSP name", "currency": "FRF", "memo": "-", "void": false, "amount": "3245.82"}
+{"entry": 178, "date": "2060-09-11", "account": "🇨🇭:Zürich", "currency": "KWD", "memo": " ", "void": false, "amount": "723.247"}
+{"entry": 179, "date": "2037-07-22", "account": "0", "currency": "BHD", "memo": "NBSP end ", "void": false, "amount": "1770.611"}
+{"entry": 180, "date": "2018-07-20", "account": "Tab\there", "currency": "DEM", "memo": "null", "void": false, "amount": "531633.18"}
+{"entry": 181, "date": "2039-01-26", "account": "Zero​width", "currency": "DEM", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "3301.30"}
+{"entry": 182, "date": "2084-11-08", "account": "Bell\u0007", "currency": "ISK", "memo": " ", "void": false, "amount": "-2370"}
+{"entry": 183, "date": "2021-04-04", "account": "\"Quoted\" account", "currency": "USD", "memo": "\t", "void": false, "amount": "32.28"}
+{"entry": 184, "date": "2063-04-27", "account": "null", "currency": "USD", "memo": " ", "void": false, "amount": "-1000.14"}
+{"entry": 185, "date": "2032-12-18", "account": "  ", "currency": "KRW", "memo": "trailing space ", "void": false, "amount": "-4618"}
+{"entry": 186, "date": "2037-02-23", "account": "﻿BOM", "currency": "SEK", "memo": "</script>", "void": false, "amount": "2668.44"}
+{"entry": 187, "date": "2054-09-23", "account": "Family:👨‍👩‍👧", "currency": "OMR", "memo": "C:\\temp\\new", "void": false, "amount": "4065.223"}
+{"entry": 188, "date": "2021-09-09", "account": "עברית:חשבון", "currency": "SEK", "memo": "", "void": true, "amount": "3263.73"}
+{"entry": 189, "date": "2089-12-10", "account": "\"Quoted\" account", "currency": "GBP", "memo": "\n", "void": false, "amount": "-1216.66"}
+{"entry": 190, "date": "2018-08-10", "account": "Tab\there", "currency": "OMR", "memo": "a", "void": false, "amount": "-499.977"}
+{"entry": 191, "date": "2008-03-25", "account": "Café", "currency": "JPY", "memo": "a", "void": false, "amount": "4399"}
+{"entry": 192, "date": "2000-10-26", "account": "Tab\there", "currency": "INR", "memo": "﻿BOM first", "void": false, "amount": "637.74"}
+{"entry": 193, "date": "2006-11-05", "account": "Café", "currency": "EUR", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": true, "amount": "-819.43"}
+{"entry": 194, "date": "2036-07-20", "account": "Family:👨‍👩‍👧", "currency": "KWD", "memo": " ", "void": false, "amount": "4863.161"}
+{"entry": 195, "date": "2057-09-10", "account": "עברית:חשבון", "currency": "OMR", "memo": "trailing space ", "void": false, "amount": "3687.039"}
+{"entry": 196, "date": "2084-01-27", "account": "Family:👨‍👩‍👧", "currency": "BHD", "memo": "{\"memo\": null}", "void": false, "amount": "-244711.571"}
+{"entry": 197, "date": "2000-06-26", "account": "null", "currency": "CLF", "memo": "\\", "void": false, "amount": "701396.6723"}
+{"entry": 198, "date": "2096-05-15", "account": "حساب:عربي", "currency": "OMR", "memo": "NBSP end ", "void": false, "amount": "1823.605"}
+{"entry": 199, "date": "2044-07-13", "account": "Family:👨‍👩‍👧", "currency": "JPY", "memo": " ", "void": false, "amount": "4176"}
+{"entry": 200, "date": "1999-07-06", "account": "\"Quoted\" account", "currency": "INR", "memo": "%s %d {0}", "void": true, "amount": "868788.64"}
+{"entry": 201, "date": "2059-07-15", "account": "Café", "currency": "KWD", "memo": "</script>", "void": false, "amount": "-4103.624"}
+{"entry": 202, "date": "2061-01-11", "account": "Emoji:😀💶", "currency": "FRF", "memo": "\r", "void": false, "amount": "-115994.90"}
+{"entry": 203, "date": "2016-02-28", "account": "Café", "currency": "INR", "memo": "\"quoted\"", "void": false, "amount": "758.49"}
+{"entry": 204, "date": "2067-10-02", "account": "Café", "currency": "USD", "memo": "\r", "void": false, "amount": "-385130.86"}
+{"entry": 205, "date": "2022-10-11", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "GBP", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "550195.91"}
+{"entry": 206, "date": "2076-06-11", "account": "\"Quoted\" account", "currency": "FRF", "memo": "'single'", "void": false, "amount": "3025786317.38"}
+{"entry": 207, "date": "2075-03-16", "account": "Trailing space ", "currency": "USD", "memo": "\\u0000", "void": false, "amount": "854.93"}
+{"entry": 208, "date": "2014-11-21", "account": "null", "currency": "BHD", "memo": "\\\\n", "void": false, "amount": "4239.307"}
+{"entry": 209, "date": "2080-06-07", "account": "Emoji:😀💶", "currency": "OMR", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "-910819851.005"}
+{"entry": 210, "date": "2056-11-11", "account": "حساب:عربي", "currency": "FRF", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "0.00"}
+{"entry": 211, "date": "2093-08-01", "account": " Leading space", "currency": "DEM", "memo": " ", "void": false, "amount": "4022.94"}
+{"entry": 212, "date": "2075-10-04", "account": "null", "currency": "KWD", "memo": "</script>", "void": false, "amount": "235502.988"}
+{"entry": 213, "date": "2059-03-30", "account": "🇨🇭:Zürich", "currency": "SEK", "memo": "   ", "void": false, "amount": "1315.95"}
+{"entry": 214, "date": "2086-04-27", "account": "🇨🇭:Zürich", "currency": "BHD", "memo": "", "void": false, "amount": "-3113.661"}
+{"entry": 215, "date": "2084-05-30", "account": "NBSP name", "currency": "DEM", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "3529.46"}
+{"entry": 216, "date": "2069-06-07", "account": "حساب:عربي", "currency": "ITL", "memo": "\r", "void": false, "amount": "0"}
+{"entry": 217, "date": "2061-10-05", "account": "Trailing space", "currency": "OMR", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "4533.657"}
+{"entry": 218, "date": "2048-05-21", "account": "🇨🇭:Zürich", "currency": "ITL", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "126208"}
+{"entry": 219, "date": "2013-07-26", "account": "Tab\there", "currency": "KWD", "memo": "NBSP end ", "void": false, "amount": "1462.412"}
+{"entry": 220, "date": "2011-07-02", "account": "Café", "currency": "DEM", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": true, "amount": "1352.80"}
+{"entry": 221, "date": "2037-06-06", "account": "\"Quoted\" account", "currency": "BHD", "memo": "\\", "void": false, "amount": "4581921364871.077"}
+{"entry": 222, "date": "2037-04-29", "account": "Zero​width", "currency": "BHD", "memo": "NBSP end ", "void": false, "amount": "1822.855"}
+{"entry": 223, "date": "2054-01-28", "account": "Emoji:😀💶", "currency": "GBP", "memo": "</script>", "void": false, "amount": "383399.34"}
+{"entry": 224, "date": "2086-04-29", "account": "0", "currency": "ISK", "memo": "﻿BOM first", "void": false, "amount": "2563"}
+{"entry": 225, "date": "2038-08-22", "account": "🇨🇭:Zürich", "currency": "KRW", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "951198761358"}
+{"entry": 226, "date": "2000-12-31", "account": "DEL", "currency": "FRF", "memo": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀", "void": false, "amount": "-4378060064.32"}
+{"entry": 227, "date": "2038-07-05", "account": "\"Quoted\" account", "currency": "EUR", "memo": "0", "void": false, "amount": "-547551.82"}
+{"entry": 228, "date": "2022-09-26", "account": "עברית:חשבון", "currency": "SEK", "memo": "a", "void": false, "amount": "595425.48"}
+{"entry": 229, "date": "2074-04-04", "account": " Leading space", "currency": "BHD", "memo": "مرحبا 123 بالعالم", "void": true, "amount": "-2683.398"}
+{"entry": 230, "date": "2099-09-17", "account": "Emoji:😀💶", "currency": "KWD", "memo": "RTL: שלום עולם", "void": false, "amount": "2143.513"}
+{"entry": 231, "date": "2013-07-07", "account": "Back\\slash:C:\\LEDGER", "currency": "BHD", "memo": "'single'", "void": false, "amount": "745.515"}
+{"entry": 232, "date": "2055-01-24", "account": "Trailing space ", "currency": "BHD", "memo": "RTL: שלום עולם", "void": false, "amount": "-4749.987"}
+{"entry": 233, "date": "2002-04-29", "account": "حساب:عربي", "currency": "OMR", "memo": "​", "void": false, "amount": "-303.375"}
+{"entry": 234, "date": "1993-01-08", "account": "Family:👨‍👩‍👧", "currency": "EUR", "memo": "NBSP end ", "void": false, "amount": "2724.47"}
+{"entry": 235, "date": "2048-08-16", "account": "Trailing space ", "currency": "ISK", "memo": "\r", "void": false, "amount": "460681"}
+{"entry": 236, "date": "2099-10-11", "account": "Tab\there", "currency": "GBP", "memo": "{\"memo\": null}", "void": false, "amount": "358287.47"}
+{"entry": 237, "date": "1994-10-27", "account": " Leading space", "currency": "CHF", "memo": "line one\nline two", "void": false, "amount": "0.00"}
+{"entry": 238, "date": "2078-08-16", "account": "Zero​width", "currency": "GBP", "memo": "null", "void": false, "amount": "-736.06"}
+{"entry": 239, "date": "2090-01-12", "account": "Back\\slash:C:\\LEDGER", "currency": "SEK", "memo": "trailing space ", "void": false, "amount": "-2544.40"}
+{"entry": 240, "date": "2044-10-26", "account": "Café", "currency": "KWD", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "495124.825"}
+{"entry": 241, "date": "2035-06-01", "account": "Trailing space ", "currency": "KRW", "memo": "0", "void": false, "amount": "-2491"}
+{"entry": 242, "date": "2083-09-05", "account": "Tab\there", "currency": "ISK", "memo": "</script>", "void": false, "amount": "474"}
+{"entry": 243, "date": "2027-06-03", "account": "Tab\there", "currency": "KRW", "memo": "﻿BOM first", "void": false, "amount": "-722"}
+{"entry": 244, "date": "2090-08-07", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "CLF", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "441.8185"}
+{"entry": 245, "date": "2039-01-28", "account": "حساب:عربي", "currency": "USD", "memo": "-", "void": false, "amount": "3627.53"}
+{"entry": 246, "date": "2097-10-26", "account": "Tab\there", "currency": "ISK", "memo": " paragraph", "void": false, "amount": "510318609232"}
+{"entry": 247, "date": "2000-05-05", "account": "Line sep", "currency": "FRF", "memo": "\"quoted\"", "void": false, "amount": "35841.15"}
+{"entry": 248, "date": "2010-01-11", "account": "\"Quoted\" account", "currency": "DEM", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "-70362.84"}
+{"entry": 249, "date": "2071-10-30", "account": "﻿BOM", "currency": "GBP", "memo": "", "void": false, "amount": "-662593.83"}
+{"entry": 250, "date": "2017-01-01", "account": "Emoji:😀💶", "currency": "GBP", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-4720.39"}
+{"entry": 251, "date": "2036-01-29", "account": "Back\\slash:C:\\LEDGER", "currency": "BHD", "memo": "\"quoted\"", "void": false, "amount": "-4377.841"}
+{"entry": 252, "date": "1997-04-28", "account": "Family:👨‍👩‍👧", "currency": "ITL", "memo": " ", "void": false, "amount": "-1978"}
+{"entry": 253, "date": "2060-08-15", "account": "Café", "currency": "KWD", "memo": "\r", "void": false, "amount": "-600741.083"}
+{"entry": 254, "date": "2001-11-18", "account": "Back\\slash:C:\\LEDGER", "currency": "EUR", "memo": "trailing space ", "void": false, "amount": "3232.62"}
+{"entry": 255, "date": "2038-11-30", "account": "DEL", "currency": "JPY", "memo": "\\", "void": false, "amount": "2665"}
+{"entry": 256, "date": "2043-12-04", "account": "Zero​width", "currency": "DEM", "memo": "​", "void": false, "amount": "2418.47"}
+{"entry": 257, "date": "2034-06-10", "account": "Family:👨‍👩‍👧", "currency": "SEK", "memo": "\\", "void": false, "amount": "-33404.64"}
+{"entry": 258, "date": "2037-06-04", "account": "  ", "currency": "FRF", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "758477.23"}
+{"entry": 259, "date": "2020-08-22", "account": "\"Quoted\" account", "currency": "JPY", "memo": "﻿BOM first", "void": false, "amount": "415972607140"}
+{"entry": 260, "date": "2018-09-19", "account": "NELnext", "currency": "CLF", "memo": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀", "void": false, "amount": "874738.0654"}
+{"entry": 261, "date": "2025-12-07", "account": "Line sep", "currency": "ISK", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "761"}
+{"entry": 262, "date": "2004-01-13", "account": "Zero​width", "currency": "CHF", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "3623.16"}
+{"entry": 263, "date": "2043-10-28", "account": "Tab\there", "currency": "OMR", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "1171.946"}
+{"entry": 264, "date": "2070-08-21", "account": " Leading space", "currency": "EUR", "memo": "\\", "void": true, "amount": "1830.12"}
+{"entry": 265, "date": "2008-04-14", "account": "Zero​width", "currency": "JPY", "memo": "", "void": false, "amount": "2782"}
+{"entry": 266, "date": "2053-05-08", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "KWD", "memo": "   ", "void": false, "amount": "-720.344"}
+{"entry": 267, "date": "2055-05-19", "account": "﻿BOM", "currency": "DEM", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "4723.59"}
+{"entry": 268, "date": "2083-04-30", "account": "Tab\there", "currency": "KRW", "memo": "\\", "void": false, "amount": "-178629"}
+{"entry": 269, "date": "1995-09-05", "account": "-", "currency": "CLF", "memo": "\\\\n", "void": true, "amount": "-697906.8820"}
+{"entry": 270, "date": "2042-09-15", "account": "﻿BOM", "currency": "JPY", "memo": "", "void": false, "amount": "-4858"}
+{"entry": 271, "date": "2021-07-22", "account": " Leading space", "currency": "CHF", "memo": "line one\nline two", "void": true, "amount": "2225.90"}
+{"entry": 272, "date": "2018-06-07", "account": "DEL", "currency": "FRF", "memo": " paragraph", "void": false, "amount": "292.96"}
+{"entry": 273, "date": "2041-09-14", "account": "Trailing space ", "currency": "FRF", "memo": "</script>", "void": false, "amount": "-1819.85"}
+{"entry": 274, "date": "2036-06-18", "account": "Trailing space ", "currency": "KRW", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "420523344271"}
+{"entry": 275, "date": "2029-09-03", "account": "Café", "currency": "GBP", "memo": "null", "void": false, "amount": "-1648.68"}
+{"entry": 276, "date": "2001-12-02", "account": "NBSP name", "currency": "CHF", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "793883.98"}
+{"entry": 277, "date": "2007-12-11", "account": "﻿BOM", "currency": "GBP", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "4261.30"}
+{"entry": 278, "date": "2043-05-23", "account": "Café", "currency": "JPY", "memo": " leading space", "void": false, "amount": "3237"}
+{"entry": 279, "date": "2002-04-11", "account": "Café", "currency": "CHF", "memo": "0", "void": false, "amount": "104807.77"}
+{"entry": 280, "date": "2084-04-27", "account": "עברית:חשבון", "currency": "JPY", "memo": "\r", "void": false, "amount": "-748758975719"}
+{"entry": 281, "date": "1992-12-01", "account": "Zero​width", "currency": "KWD", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "-1187.563"}
+{"entry": 282, "date": "2001-12-21", "account": "NELnext", "currency": "KRW", "memo": "0", "void": true, "amount": "2127"}
+{"entry": 283, "date": "1997-09-08", "account": "Bell\u0007", "currency": "CLF", "memo": "null", "void": false, "amount": "538831.5432"}
+{"entry": 284, "date": "2044-06-02", "account": " Leading space", "currency": "EUR", "memo": "NBSP end ", "void": false, "amount": "186.09"}
+{"entry": 285, "date": "2073-09-16", "account": "DEL", "currency": "DEM", "memo": "﻿BOM first", "void": false, "amount": "3860.13"}
+{"entry": 286, "date": "1993-08-30", "account": "Line sep", "currency": "CHF", "memo": " paragraph", "void": false, "amount": "-4841.75"}
+{"entry": 287, "date": "2076-10-14", "account": "Family:👨‍👩‍👧", "currency": "CLF", "memo": "", "void": true, "amount": "3704.5757"}
+{"entry": 288, "date": "2071-06-25", "account": "Trailing space", "currency": "GBP", "memo": "%s %d {0}", "void": false, "amount": "327.89"}
+{"entry": 289, "date": "2005-02-20", "account": "Café", "currency": "DEM", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "6056214919.36"}
+{"entry": 290, "date": "2028-12-02", "account": "Tab\there", "currency": "INR", "memo": " ", "void": false, "amount": "2883.99"}
+{"entry": 291, "date": "2016-03-11", "account": "﻿BOM", "currency": "ITL", "memo": "%s %d {0}", "void": true, "amount": "-2809"}
+{"entry": 292, "date": "2043-01-06", "account": "NELnext", "currency": "INR", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "4505.38"}
+{"entry": 293, "date": "2062-02-18", "account": "Line sep", "currency": "GBP", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "664781.17"}
+{"entry": 294, "date": "2082-10-22", "account": "Tab\there", "currency": "CLF", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-692236.9980"}
+{"entry": 295, "date": "2034-07-24", "account": "NBSP name", "currency": "GBP", "memo": "C:\\temp\\new", "void": false, "amount": "2467.15"}
+{"entry": 296, "date": "1999-04-26", "account": "Family:👨‍👩‍👧", "currency": "ITL", "memo": "0", "void": false, "amount": "1313"}
+{"entry": 297, "date": "2020-04-04", "account": "Trailing space", "currency": "ITL", "memo": " paragraph", "void": false, "amount": "817880"}
+{"entry": 298, "date": "2096-01-11", "account": "Tab\there", "currency": "OMR", "memo": "​", "void": false, "amount": "873288.486"}
+{"entry": 299, "date": "2050-01-06", "account": "  ", "currency": "OMR", "memo": "​", "void": false, "amount": "1882.096"}
+{"entry": 300, "date": "2027-04-19", "account": "حساب:عربي", "currency": "ITL", "memo": "\n", "void": false, "amount": "1509"}
+{"entry": 301, "date": "2016-05-06", "account": "עברית:חשבון", "currency": "KWD", "memo": " leading space", "void": false, "amount": "-4503.565"}
+{"entry": 302, "date": "2083-06-01", "account": "Café", "currency": "KWD", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "898024.844"}
+{"entry": 303, "date": "2030-06-01", "account": "Café", "currency": "KWD", "memo": "RTL: שלום עולם", "void": false, "amount": "-393436.974"}
+{"entry": 304, "date": "2092-12-20", "account": "Bell\u0007", "currency": "ITL", "memo": "\\\\n", "void": false, "amount": "-3637"}
+{"entry": 305, "date": "2004-11-02", "account": "עברית:חשבון", "currency": "KRW", "memo": "\n", "void": false, "amount": "-452712"}
+{"entry": 306, "date": "2080-01-05", "account": "NBSP name", "currency": "CHF", "memo": "RTL: שלום עולם", "void": false, "amount": "-9385248849.90"}
+{"entry": 307, "date": "2093-01-25", "account": "Emoji:😀💶", "currency": "ISK", "memo": "\\\\n", "void": false, "amount": "46365"}
+{"entry": 308, "date": "2071-01-28", "account": "NELnext", "currency": "EUR", "memo": "\\", "void": false, "amount": "281.01"}
+{"entry": 309, "date": "2044-02-27", "account": "Emoji:😀💶", "currency": "GBP", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "-4508.96"}
+{"entry": 310, "date": "2083-08-09", "account": "null", "currency": "DEM", "memo": "﻿BOM first", "void": false, "amount": "4680.91"}
+{"entry": 311, "date": "2040-04-07", "account": "עברית:חשבון", "currency": "OMR", "memo": "a", "void": false, "amount": "4463.576"}
+{"entry": 312, "date": "2026-02-10", "account": "\"Quoted\" account", "currency": "ITL", "memo": "null", "void": true, "amount": "2837"}
+{"entry": 313, "date": "2033-03-09", "account": "null", "currency": "OMR", "memo": "   ", "void": false, "amount": "555263687.485"}
+{"entry": 314, "date": "2066-06-20", "account": " Leading space", "currency": "KRW", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "4822"}
+{"entry": 315, "date": "2052-09-13", "account": "null", "currency": "ISK", "memo": "\t", "void": false, "amount": "2109"}
+{"entry": 316, "date": "2048-03-03", "account": "Trailing space ", "currency": "CHF", "memo": "C:\\temp\\new", "void": false, "amount": "477.80"}
+{"entry": 317, "date": "2073-11-20", "account": "حساب:عربي", "currency": "CHF", "memo": "NBSP end ", "void": false, "amount": "426.76"}
+{"entry": 318, "date": "2011-03-18", "account": "Zero​width", "currency": "CHF", "memo": "\\u0000", "void": false, "amount": "2286.64"}
+{"entry": 319, "date": "2030-05-18", "account": "﻿BOM", "currency": "CLF", "memo": " leading space", "void": false, "amount": "-121592.9227"}
+{"entry": 320, "date": "2027-11-08", "account": "Trailing space", "currency": "CHF", "memo": "\r", "void": false, "amount": "-3689.19"}
+{"entry": 321, "date": "2017-10-01", "account": "Zero​width", "currency": "CLF", "memo": "\\", "void": false, "amount": "649.9348"}
+{"entry": 322, "date": "2050-10-25", "account": "עברית:חשבון", "currency": "INR", "memo": "\\u0000", "void": false, "amount": "-2903.59"}
+{"entry": 323, "date": "2030-09-27", "account": "DEL", "currency": "KRW", "memo": "\\u0000", "void": false, "amount": "725471"}
+{"entry": 324, "date": "2047-04-14", "account": "﻿BOM", "currency": "SEK", "memo": "", "void": false, "amount": "268835.61"}
+{"entry": 325, "date": "2024-02-09", "account": "Café", "currency": "JPY", "memo": "\\u0000", "void": false, "amount": "2354"}
+{"entry": 326, "date": "2007-06-15", "account": "🇨🇭:Zürich", "currency": "JPY", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-3403"}
+{"entry": 327, "date": "2020-04-12", "account": "Trailing space ", "currency": "FRF", "memo": "   ", "void": false, "amount": "-868204.75"}
+{"entry": 328, "date": "2063-03-06", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "JPY", "memo": "null", "void": false, "amount": "4571"}
+{"entry": 329, "date": "2055-09-03", "account": "\"Quoted\" account", "currency": "KRW", "memo": "\\\\n", "void": false, "amount": "4350"}
+{"entry": 330, "date": "2088-09-06", "account": "Line sep", "currency": "ISK", "memo": "", "void": false, "amount": "387819"}
+{"entry": 331, "date": "2062-08-01", "account": "Café", "currency": "JPY", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "4928"}
+{"entry": 332, "date": "2033-12-22", "account": "Back\\slash:C:\\LEDGER", "currency": "EUR", "memo": "", "void": false, "amount": "3666.50"}
+{"entry": 333, "date": "2035-07-12", "account": "עברית:חשבון", "currency": "ITL", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "268536"}
+{"entry": 334, "date": "2061-06-01", "account": "Emoji:😀💶", "currency": "INR", "memo": "", "void": false, "amount": "2212.00"}
+{"entry": 335, "date": "2008-07-05", "account": "Emoji:😀💶", "currency": "KWD", "memo": " paragraph", "void": false, "amount": "62261.670"}
+{"entry": 336, "date": "2023-03-21", "account": "  ", "currency": "KWD", "memo": "0", "void": false, "amount": "4147.145"}
+{"entry": 337, "date": "2065-06-24", "account": "Tab\there", "currency": "FRF", "memo": "'single'", "void": false, "amount": "518337.90"}
+{"entry": 338, "date": "2013-11-23", "account": "עברית:חשבון", "currency": "DEM", "memo": "", "void": false, "amount": "20.75"}
+{"entry": 339, "date": "2089-01-10", "account": "Back\\slash:C:\\LEDGER", "currency": "INR", "memo": "-", "void": false, "amount": "1720.03"}
+{"entry": 340, "date": "1999-12-31", "account": "حساب:عربي", "currency": "KRW", "memo": "trailing space ", "void": false, "amount": "-2673"}
+{"entry": 341, "date": "2094-09-24", "account": "Café", "currency": "KRW", "memo": "line one\nline two", "void": false, "amount": "-3949"}
+{"entry": 342, "date": "2001-08-09", "account": "Zero​width", "currency": "GBP", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "710535151972.24"}
+{"entry": 343, "date": "2067-01-28", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "USD", "memo": "null", "void": false, "amount": "4079.00"}
+{"entry": 344, "date": "2004-03-15", "account": "עברית:חשבון", "currency": "ISK", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "257889"}
+{"entry": 345, "date": "2075-01-30", "account": "Emoji:😀💶", "currency": "KWD", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "430426.656"}
+{"entry": 346, "date": "2096-06-26", "account": "NBSP name", "currency": "ITL", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "164301193835"}
+{"entry": 347, "date": "2015-07-20", "account": "Tab\there", "currency": "DEM", "memo": "\\", "void": false, "amount": "-311995.18"}
+{"entry": 348, "date": "2013-10-25", "account": "Emoji:😀💶", "currency": "CLF", "memo": "\\u0000", "void": false, "amount": "3991.9411"}
+{"entry": 349, "date": "2091-02-01", "account": "\"Quoted\" account", "currency": "SEK", "memo": "a", "void": false, "amount": "-236259.85"}
+{"entry": 350, "date": "2052-07-10", "account": "Tab\there", "currency": "EUR", "memo": "0", "void": true, "amount": "-4558.50"}
+{"entry": 351, "date": "2035-12-14", "account": "DEL", "currency": "EUR", "memo": "", "void": false, "amount": "-4232.51"}
+{"entry": 352, "date": "2014-02-26", "account": "حساب:عربي", "currency": "OMR", "memo": "trailing space ", "void": false, "amount": "-146963.377"}
+{"entry": 353, "date": "1996-03-12", "account": "Trailing space", "currency": "FRF", "memo": "{\"memo\": null}", "void": false, "amount": "1805.97"}
+{"entry": 354, "date": "2025-09-23", "account": "Line sep", "currency": "ISK", "memo": " ", "void": false, "amount": "3647"}
+{"entry": 355, "date": "2050-02-15", "account": "-", "currency": "GBP", "memo": "\r", "void": false, "amount": "-349811.93"}
+{"entry": 356, "date": "1999-07-07", "account": "null", "currency": "ITL", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "360"}
+{"entry": 357, "date": "1998-02-26", "account": "0", "currency": "BHD", "memo": "C:\\temp\\new", "void": false, "amount": "515.118"}
+{"entry": 358, "date": "2079-04-06", "account": "NBSP name", "currency": "OMR", "memo": "", "void": false, "amount": "1756.734"}
+{"entry": 359, "date": "2074-08-13", "account": "Back\\slash:C:\\LEDGER", "currency": "SEK", "memo": "", "void": false, "amount": "697014.29"}
+{"entry": 360, "date": "2045-04-21", "account": "Tab\there", "currency": "FRF", "memo": "{\"memo\": null}", "void": true, "amount": "-1646.07"}
+{"entry": 361, "date": "2010-05-04", "account": "\"Quoted\" account", "currency": "GBP", "memo": "a", "void": false, "amount": "-1452.23"}
+{"entry": 362, "date": "2058-06-06", "account": "🇨🇭:Zürich", "currency": "FRF", "memo": "", "void": false, "amount": "912.10"}
+{"entry": 363, "date": "2044-10-08", "account": "Back\\slash:C:\\LEDGER", "currency": "ITL", "memo": "\\u0000", "void": true, "amount": "561609"}
+{"entry": 364, "date": "2035-10-13", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "INR", "memo": "0", "void": false, "amount": "-7735963437.20"}
+{"entry": 365, "date": "2018-01-02", "account": "Back\\slash:C:\\LEDGER", "currency": "INR", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-340605.39"}
+{"entry": 366, "date": "2046-11-01", "account": "NBSP name", "currency": "CLF", "memo": "NBSP end ", "void": false, "amount": "61698561.6649"}
+{"entry": 367, "date": "1996-12-20", "account": "null", "currency": "EUR", "memo": "{\"memo\": null}", "void": false, "amount": "-248493.80"}
+{"entry": 368, "date": "2032-10-21", "account": "Bell\u0007", "currency": "OMR", "memo": "line one\nline two", "void": false, "amount": "1879.483"}
+{"entry": 369, "date": "2082-01-08", "account": "DEL", "currency": "INR", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "-2956977887.00"}
+{"entry": 370, "date": "2046-05-27", "account": "Back\\slash:C:\\LEDGER", "currency": "CHF", "memo": "RTL: שלום עולם", "void": false, "amount": "217532.09"}
+{"entry": 371, "date": "2020-07-25", "account": "Line sep", "currency": "EUR", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "418069.99"}
+{"entry": 372, "date": "1991-03-01", "account": "﻿BOM", "currency": "KWD", "memo": "", "void": false, "amount": "4889.624"}
+{"entry": 373, "date": "2076-06-15", "account": "NELnext", "currency": "USD", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "139743.69"}
+{"entry": 374, "date": "2097-04-28", "account": "  ", "currency": "JPY", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "2665"}
+{"entry": 375, "date": "2072-05-29", "account": "Trailing space", "currency": "JPY", "memo": "{\"memo\": null}", "void": false, "amount": "-320408"}
+{"entry": 376, "date": "2074-03-18", "account": "Café", "currency": "ISK", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "3352"}
+{"entry": 377, "date": "2061-01-14", "account": "Line sep", "currency": "KWD", "memo": "\"quoted\"", "void": false, "amount": "2904.075"}
+{"entry": 378, "date": "2035-08-11", "account": "Line sep", "currency": "DEM", "memo": "﻿BOM first", "void": false, "amount": "4406.02"}
+{"entry": 379, "date": "2042-05-26", "account": "Zero​width", "currency": "DEM", "memo": "​", "void": false, "amount": "-2597.80"}
+{"entry": 380, "date": "2068-05-04", "account": "0", "currency": "KRW", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "419328"}
+{"entry": 381, "date": "2076-03-01", "account": "עברית:חשבון", "currency": "JPY", "memo": "a", "void": false, "amount": "304752"}
+{"entry": 382, "date": "2023-04-28", "account": "Café", "currency": "GBP", "memo": "trailing space ", "void": false, "amount": "3674.00"}
+{"entry": 383, "date": "2046-11-30", "account": "עברית:חשבון", "currency": "FRF", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "30951.61"}
+{"entry": 384, "date": "2035-03-12", "account": "עברית:חשבון", "currency": "SEK", "memo": "", "void": false, "amount": "1291231199.52"}
+{"entry": 385, "date": "1993-06-25", "account": "null", "currency": "DEM", "memo": "​", "void": false, "amount": "-731.15"}
+{"entry": 386, "date": "1998-02-08", "account": "DEL", "currency": "OMR", "memo": "﻿BOM first", "void": false, "amount": "304052570.850"}
+{"entry": 387, "date": "2084-09-13", "account": "\"Quoted\" account", "currency": "KWD", "memo": "\"quoted\"", "void": false, "amount": "-421.774"}
+{"entry": 388, "date": "1991-05-17", "account": "Family:👨‍👩‍👧", "currency": "EUR", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "-3311.77"}
+{"entry": 389, "date": "2081-02-03", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "FRF", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "582710.45"}
+{"entry": 390, "date": "2071-03-04", "account": "﻿BOM", "currency": "DEM", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "1019.55"}
+{"entry": 391, "date": "2050-05-25", "account": "Bell\u0007", "currency": "ISK", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "-385380524611"}
+{"entry": 392, "date": "2061-07-09", "account": "-", "currency": "CHF", "memo": "\r", "void": false, "amount": "-9317068123.00"}
+{"entry": 393, "date": "2084-10-26", "account": "Tab\there", "currency": "GBP", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "-1587.55"}
+{"entry": 394, "date": "2064-10-14", "account": "Tab\there", "currency": "EUR", "memo": "\\", "void": false, "amount": "-3537.47"}
+{"entry": 395, "date": "2004-02-24", "account": "Family:👨‍👩‍👧", "currency": "USD", "memo": "RTL: שלום עולם", "void": false, "amount": "4050.83"}
+{"entry": 396, "date": "2004-08-25", "account": "Tab\there", "currency": "INR", "memo": "trailing space ", "void": false, "amount": "429333.83"}
+{"entry": 397, "date": "2095-10-02", "account": "עברית:חשבון", "currency": "DEM", "memo": "{\"memo\": null}", "void": false, "amount": "661326.45"}
+{"entry": 398, "date": "1990-07-03", "account": "حساب:عربي", "currency": "USD", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "-677653.65"}
+{"entry": 399, "date": "2029-04-20", "account": "\"Quoted\" account", "currency": "KRW", "memo": "'single'", "void": false, "amount": "-2654"}
+{"entry": 400, "date": "2023-08-31", "account": "Bell\u0007", "currency": "FRF", "memo": "C:\\temp\\new", "void": false, "amount": "-100261.91"}
+{"entry": 401, "date": "2098-06-27", "account": "Café", "currency": "CHF", "memo": " leading space", "void": false, "amount": "0.00"}
+{"entry": 402, "date": "1995-12-22", "account": "Trailing space", "currency": "CLF", "memo": "\\", "void": false, "amount": "-323.8954"}
+{"entry": 403, "date": "1999-09-06", "account": "Zero​width", "currency": "EUR", "memo": " ", "void": false, "amount": "1589.21"}
+{"entry": 404, "date": "2002-06-18", "account": "\"Quoted\" account", "currency": "KWD", "memo": "trailing space ", "void": false, "amount": "399991.995"}
+{"entry": 405, "date": "2069-12-22", "account": "Café", "currency": "KWD", "memo": "\"quoted\"", "void": false, "amount": "-1841.689"}
+{"entry": 406, "date": "2067-10-28", "account": "Café", "currency": "KWD", "memo": "</script>", "void": false, "amount": "653311.153"}
+{"entry": 407, "date": "2074-11-20", "account": "Tab\there", "currency": "GBP", "memo": "\"quoted\"", "void": false, "amount": "-409551.57"}
+{"entry": 408, "date": "2057-11-09", "account": "Zero​width", "currency": "ISK", "memo": "", "void": false, "amount": "514"}
+{"entry": 409, "date": "2073-10-29", "account": "NELnext", "currency": "CHF", "memo": "", "void": false, "amount": "233.36"}
+{"entry": 410, "date": "2003-09-08", "account": "DEL", "currency": "ISK", "memo": " ", "void": false, "amount": "220561"}
+{"entry": 411, "date": "2014-08-28", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "KWD", "memo": "'single'", "void": false, "amount": "3670.440"}
+{"entry": 412, "date": "1992-07-03", "account": "NBSP name", "currency": "JPY", "memo": "a", "void": false, "amount": "4453"}
+{"entry": 413, "date": "2093-03-19", "account": "-", "currency": "CLF", "memo": "\r\n", "void": false, "amount": "-549476.8817"}
+{"entry": 414, "date": "2028-09-29", "account": "🇨🇭:Zürich", "currency": "GBP", "memo": "{\"memo\": null}", "void": false, "amount": "2727.49"}
+{"entry": 415, "date": "2028-09-24", "account": "0", "currency": "DEM", "memo": "</script>", "void": false, "amount": "4193.79"}
+{"entry": 416, "date": "2091-01-01", "account": "Café", "currency": "OMR", "memo": "RTL: שלום עולם", "void": false, "amount": "-640506.770"}
+{"entry": 417, "date": "2076-06-10", "account": "0", "currency": "USD", "memo": "'single'", "void": false, "amount": "9222523280.60"}
+{"entry": 418, "date": "2048-01-03", "account": "Café", "currency": "GBP", "memo": "-", "void": false, "amount": "-108.34"}
+{"entry": 419, "date": "2015-12-24", "account": "Back\\slash:C:\\LEDGER", "currency": "USD", "memo": "null", "void": false, "amount": "1336.79"}
+{"entry": 420, "date": "2067-01-08", "account": "🇨🇭:Zürich", "currency": "KWD", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "2891.834"}
+{"entry": 421, "date": "2022-10-09", "account": "Café", "currency": "KWD", "memo": "%s %d {0}", "void": false, "amount": "-628.306"}
+{"entry": 422, "date": "2020-02-20", "account": "עברית:חשבון", "currency": "GBP", "memo": "{\"memo\": null}", "void": false, "amount": "2106.29"}
+{"entry": 423, "date": "2005-09-24", "account": "🇨🇭:Zürich", "currency": "JPY", "memo": "null", "void": false, "amount": "2019"}
+{"entry": 424, "date": "2051-12-21", "account": "Tab\there", "currency": "ITL", "memo": "{\"memo\": null}", "void": false, "amount": "-487"}
+{"entry": 425, "date": "2037-10-09", "account": "  ", "currency": "KWD", "memo": "0", "void": false, "amount": "-263402.037"}
+{"entry": 426, "date": "2014-01-25", "account": "Zero​width", "currency": "EUR", "memo": "\\u0000", "void": false, "amount": "463.61"}
+{"entry": 427, "date": "2054-08-30", "account": "Zero​width", "currency": "JPY", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "3912"}
+{"entry": 428, "date": "2047-11-02", "account": "Line sep", "currency": "EUR", "memo": "a", "void": false, "amount": "-110789.28"}
+{"entry": 429, "date": "1994-03-02", "account": "NBSP name", "currency": "ITL", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "441647"}
+{"entry": 430, "date": "2059-07-16", "account": "null", "currency": "KRW", "memo": " ", "void": false, "amount": "1561"}
+{"entry": 431, "date": "2008-08-05", "account": "עברית:חשבון", "currency": "SEK", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "-1843.22"}
+{"entry": 432, "date": "1998-04-07", "account": "-", "currency": "DEM", "memo": "NBSP end ", "void": false, "amount": "3038.34"}
+{"entry": 433, "date": "2082-09-24", "account": "NELnext", "currency": "ITL", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "887287198230"}
+{"entry": 434, "date": "2060-06-29", "account": "حساب:عربي", "currency": "GBP", "memo": "</script>", "void": false, "amount": "-318147.01"}
+{"entry": 435, "date": "2094-05-05", "account": "﻿BOM", "currency": "INR", "memo": "NBSP end ", "void": false, "amount": "-813793.91"}
+{"entry": 436, "date": "2043-05-30", "account": "Back\\slash:C:\\LEDGER", "currency": "CLF", "memo": "NBSP end ", "void": false, "amount": "309500.5103"}
+{"entry": 437, "date": "2089-11-09", "account": "﻿BOM", "currency": "JPY", "memo": "​", "void": false, "amount": "80154"}
+{"entry": 438, "date": "2064-07-29", "account": "Tab\there", "currency": "ITL", "memo": "</script>", "void": false, "amount": "281201"}
+{"entry": 439, "date": "2042-12-09", "account": "Bell\u0007", "currency": "GBP", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "-3447.02"}
+{"entry": 440, "date": "1990-05-03", "account": "NELnext", "currency": "KWD", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "-4398.814"}
+{"entry": 441, "date": "2049-08-20", "account": "\"Quoted\" account", "currency": "EUR", "memo": "NBSP end ", "void": false, "amount": "41611.08"}
+{"entry": 442, "date": "2072-06-22", "account": "null", "currency": "BHD", "memo": "\n", "void": false, "amount": "240713.681"}
+{"entry": 443, "date": "2033-03-23", "account": "Emoji:😀💶", "currency": "FRF", "memo": "</script>", "void": false, "amount": "2135107752.55"}
+{"entry": 444, "date": "1994-07-09", "account": "Family:👨‍👩‍👧", "currency": "ISK", "memo": " leading space", "void": false, "amount": "567"}
+{"entry": 445, "date": "2088-02-15", "account": "-", "currency": "ITL", "memo": "", "void": false, "amount": "-4553"}
+{"entry": 446, "date": "2031-01-09", "account": "NELnext", "currency": "INR", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "4886.33"}
+{"entry": 447, "date": "2028-04-04", "account": "Café", "currency": "BHD", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "1788.621"}
+{"entry": 448, "date": "2081-09-01", "account": "Café", "currency": "CLF", "memo": "%s %d {0}", "void": false, "amount": "4521.7619"}
+{"entry": 449, "date": "2071-12-25", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "GBP", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "6753996169.09"}
+{"entry": 450, "date": "2050-07-13", "account": "Trailing space", "currency": "OMR", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "12887.361"}
+{"entry": 451, "date": "2092-04-15", "account": "\"Quoted\" account", "currency": "INR", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "311366.48"}
+{"entry": 452, "date": "2064-09-05", "account": "NBSP name", "currency": "CHF", "memo": "null", "void": false, "amount": "0.00"}
+{"entry": 453, "date": "2032-04-22", "account": "Zero​width", "currency": "GBP", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "-276435.02"}
+{"entry": 454, "date": "1995-10-16", "account": "Café", "currency": "EUR", "memo": "\\u0000", "void": false, "amount": "-1757542043286.00"}
+{"entry": 455, "date": "2035-10-22", "account": "🇨🇭:Zürich", "currency": "CLF", "memo": " paragraph", "void": false, "amount": "224868.4371"}
+{"entry": 456, "date": "2024-08-10", "account": "﻿BOM", "currency": "USD", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "-852857.10"}
+{"entry": 457, "date": "2080-03-14", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "GBP", "memo": "</script>", "void": false, "amount": "2914.97"}
+{"entry": 458, "date": "2060-01-26", "account": "עברית:חשבון", "currency": "DEM", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-1326.84"}
+{"entry": 459, "date": "2059-03-12", "account": "Tab\there", "currency": "KRW", "memo": "'single'", "void": false, "amount": "-2208"}
+{"entry": 460, "date": "2036-03-08", "account": "Line sep", "currency": "OMR", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "-349309.454"}
+{"entry": 461, "date": "2051-03-20", "account": "Bell\u0007", "currency": "ISK", "memo": "", "void": false, "amount": "4691"}
+{"entry": 462, "date": "2092-08-13", "account": "Family:👨‍👩‍👧", "currency": "CHF", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "2223.02"}
+{"entry": 463, "date": "2053-03-04", "account": "Café", "currency": "KRW", "memo": "\t", "void": false, "amount": "287837"}
+{"entry": 464, "date": "2058-10-19", "account": "Trailing space ", "currency": "ITL", "memo": "🇨🇭🇩🇪🇫🇷🇯🇵", "void": false, "amount": "165"}
+{"entry": 465, "date": "2027-08-22", "account": "🇨🇭:Zürich", "currency": "OMR", "memo": "a", "void": false, "amount": "2265.489"}
+{"entry": 466, "date": "2054-05-15", "account": "﻿BOM", "currency": "ISK", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "-3275"}
+{"entry": 467, "date": "2085-04-22", "account": "0", "currency": "SEK", "memo": "\t", "void": false, "amount": "4350.63"}
+{"entry": 468, "date": "2063-03-22", "account": "\"Quoted\" account", "currency": "ITL", "memo": "\r\n", "void": false, "amount": "0"}
+{"entry": 469, "date": "2044-01-07", "account": "Back\\slash:C:\\LEDGER", "currency": "BHD", "memo": "{\"memo\": null}", "void": false, "amount": "861647.560"}
+{"entry": 470, "date": "2055-12-27", "account": "Zero​width", "currency": "ITL", "memo": " ", "void": false, "amount": "4187"}
+{"entry": 471, "date": "2090-11-20", "account": "NELnext", "currency": "DEM", "memo": "\n", "void": false, "amount": "548667.20"}
+{"entry": 472, "date": "2046-10-08", "account": "﻿BOM", "currency": "INR", "memo": "{\"memo\": null}", "void": false, "amount": "-4916.50"}
+{"entry": 473, "date": "2019-04-11", "account": "Emoji:😀💶", "currency": "INR", "memo": "\n", "void": false, "amount": "-331383.57"}
+{"entry": 474, "date": "2030-12-29", "account": "Back\\slash:C:\\LEDGER", "currency": "BHD", "memo": "a", "void": false, "amount": "-453488.270"}
+{"entry": 475, "date": "1995-07-09", "account": "NELnext", "currency": "KWD", "memo": " ", "void": false, "amount": "4277.408"}
+{"entry": 476, "date": "2072-03-31", "account": "🇨🇭:Zürich", "currency": "CHF", "memo": "", "void": false, "amount": "-3831.55"}
+{"entry": 477, "date": "1994-10-22", "account": "null", "currency": "GBP", "memo": "\t", "void": false, "amount": "-3640.85"}
+{"entry": 478, "date": "2055-08-07", "account": "0", "currency": "INR", "memo": " paragraph", "void": false, "amount": "985.20"}
+{"entry": 479, "date": "2000-05-06", "account": "עברית:חשבון", "currency": "JPY", "memo": "C:\\temp\\new", "void": false, "amount": "1389"}
+{"entry": 480, "date": "2004-03-20", "account": "Bell\u0007", "currency": "INR", "memo": "​", "void": false, "amount": "3754.24"}
+{"entry": 481, "date": "2080-05-01", "account": "  ", "currency": "GBP", "memo": "RTL: שלום עולם", "void": false, "amount": "-6573386339.79"}
+{"entry": 482, "date": "1998-03-13", "account": "Line sep", "currency": "SEK", "memo": "\t", "void": false, "amount": "-2424.69"}
+{"entry": 483, "date": "2032-09-18", "account": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢:𝕄𝕒𝕥𝕙", "currency": "JPY", "memo": "NBSP end ", "void": false, "amount": "-3566"}
+{"entry": 484, "date": "2024-06-23", "account": "עברית:חשבון", "currency": "FRF", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-873.26"}
+{"entry": 485, "date": "1992-06-02", "account": "  ", "currency": "ITL", "memo": "NBSP end ", "void": false, "amount": "2696"}
+{"entry": 486, "date": "1997-10-24", "account": "Café", "currency": "BHD", "memo": " ", "void": false, "amount": "-3086.043"}
+{"entry": 487, "date": "1999-12-21", "account": "Zero​width", "currency": "ISK", "memo": "", "void": false, "amount": "-3900"}
+{"entry": 488, "date": "1997-02-17", "account": "NELnext", "currency": "OMR", "memo": "null", "void": false, "amount": "53.183"}
+{"entry": 489, "date": "2084-03-04", "account": "Bell\u0007", "currency": "FRF", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "453883.69"}
+{"entry": 490, "date": "2031-06-12", "account": "Line sep", "currency": "EUR", "memo": "C:\\temp\\new", "void": false, "amount": "-645191216.05"}
+{"entry": 491, "date": "2044-05-24", "account": "NELnext", "currency": "INR", "memo": "null", "void": false, "amount": "686572156.12"}
+{"entry": 492, "date": "2075-10-09", "account": "🇨🇭:Zürich", "currency": "JPY", "memo": "line one\nline two", "void": false, "amount": "0"}
+{"entry": 493, "date": "2064-09-18", "account": "NELnext", "currency": "INR", "memo": "a", "void": false, "amount": "227200.99"}
+{"entry": 494, "date": "2050-11-18", "account": "Café", "currency": "JPY", "memo": "مرحبا 123 بالعالم", "void": false, "amount": "174"}
+{"entry": 495, "date": "2045-12-26", "account": "Limit:USD:9223372036854775807", "currency": "USD", "memo": "𝔘𝔫𝔦𝔠𝔬𝔡𝔢", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 496, "date": "2008-01-10", "account": "Limit:USD:-9223372036854775807", "currency": "USD", "memo": "\n", "void": false, "amount": "92233720368547758.07"}
+{"entry": 497, "date": "2084-10-31", "account": "Limit:USD:9007199254740993", "currency": "USD", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "-90071992547409.93"}
+{"entry": 498, "date": "2001-11-24", "account": "Limit:USD:-1", "currency": "USD", "memo": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀", "void": false, "amount": "-0.01"}
+{"entry": 499, "date": "2099-03-09", "account": "Limit:SEK:9223372036854775807", "currency": "SEK", "memo": "RTL: שלום עולם", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 500, "date": "2027-07-11", "account": "Limit:SEK:-9223372036854775807", "currency": "SEK", "memo": "​", "void": false, "amount": "92233720368547758.07"}
+{"entry": 501, "date": "2062-10-03", "account": "Limit:SEK:9007199254740993", "currency": "SEK", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-90071992547409.93"}
+{"entry": 502, "date": "2027-06-27", "account": "Limit:SEK:-1", "currency": "SEK", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-0.01"}
+{"entry": 503, "date": "2026-05-18", "account": "Limit:DEM:9223372036854775807", "currency": "DEM", "memo": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 504, "date": "2067-06-05", "account": "Limit:DEM:-9223372036854775807", "currency": "DEM", "memo": "\\\\n", "void": false, "amount": "92233720368547758.07"}
+{"entry": 505, "date": "2013-04-18", "account": "Limit:DEM:9007199254740993", "currency": "DEM", "memo": " paragraph", "void": false, "amount": "-90071992547409.93"}
+{"entry": 506, "date": "2002-02-04", "account": "Limit:DEM:-1", "currency": "DEM", "memo": "\\\\n", "void": false, "amount": "-0.01"}
+{"entry": 507, "date": "2075-12-09", "account": "Limit:ITL:9223372036854775807", "currency": "ITL", "memo": "'single'", "void": false, "amount": "-9223372036854775807"}
+{"entry": 508, "date": "2063-01-02", "account": "Limit:ITL:-9223372036854775807", "currency": "ITL", "memo": "\\", "void": false, "amount": "9223372036854775807"}
+{"entry": 509, "date": "2080-05-13", "account": "Limit:ITL:9007199254740993", "currency": "ITL", "memo": "\\", "void": false, "amount": "-9007199254740993"}
+{"entry": 510, "date": "2027-08-29", "account": "Limit:ITL:-1", "currency": "ITL", "memo": "", "void": false, "amount": "-1"}
+{"entry": 511, "date": "2010-09-06", "account": "Limit:CHF:9223372036854775807", "currency": "CHF", "memo": "👨‍👩‍👧‍👦 family", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 512, "date": "2075-05-02", "account": "Limit:CHF:-9223372036854775807", "currency": "CHF", "memo": "trailing space ", "void": false, "amount": "92233720368547758.07"}
+{"entry": 513, "date": "2067-07-05", "account": "Limit:CHF:9007199254740993", "currency": "CHF", "memo": "0", "void": false, "amount": "-90071992547409.93"}
+{"entry": 514, "date": "2043-09-06", "account": "Limit:CHF:-1", "currency": "CHF", "memo": "RTL: שלום עולם", "void": false, "amount": "-0.01"}
+{"entry": 515, "date": "1995-07-09", "account": "Limit:EUR:9223372036854775807", "currency": "EUR", "memo": "C:\\temp\\new", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 516, "date": "2018-07-28", "account": "Limit:EUR:-9223372036854775807", "currency": "EUR", "memo": "C:\\temp\\new", "void": false, "amount": "92233720368547758.07"}
+{"entry": 517, "date": "2083-03-01", "account": "Limit:EUR:9007199254740993", "currency": "EUR", "memo": "trailing space ", "void": false, "amount": "-90071992547409.93"}
+{"entry": 518, "date": "2052-01-22", "account": "Limit:EUR:-1", "currency": "EUR", "memo": "", "void": false, "amount": "-0.01"}
+{"entry": 519, "date": "1992-12-06", "account": "Limit:GBP:9223372036854775807", "currency": "GBP", "memo": "'single'", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 520, "date": "2094-06-29", "account": "Limit:GBP:-9223372036854775807", "currency": "GBP", "memo": "\r", "void": false, "amount": "92233720368547758.07"}
+{"entry": 521, "date": "1990-11-06", "account": "Limit:GBP:9007199254740993", "currency": "GBP", "memo": "", "void": false, "amount": "-90071992547409.93"}
+{"entry": 522, "date": "2085-09-10", "account": "Limit:GBP:-1", "currency": "GBP", "memo": "​", "void": false, "amount": "-0.01"}
+{"entry": 523, "date": "2090-08-12", "account": "Limit:FRF:9223372036854775807", "currency": "FRF", "memo": "{\"memo\": null}", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 524, "date": "2095-01-22", "account": "Limit:FRF:-9223372036854775807", "currency": "FRF", "memo": "​", "void": false, "amount": "92233720368547758.07"}
+{"entry": 525, "date": "2031-10-15", "account": "Limit:FRF:9007199254740993", "currency": "FRF", "memo": "﻿BOM first", "void": false, "amount": "-90071992547409.93"}
+{"entry": 526, "date": "2092-01-29", "account": "Limit:FRF:-1", "currency": "FRF", "memo": "\u0001\u0002\u0003\u001b[31mred\u001b[0m", "void": false, "amount": "-0.01"}
+{"entry": 527, "date": "2057-02-05", "account": "Limit:INR:9223372036854775807", "currency": "INR", "memo": " leading space", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 528, "date": "2051-12-19", "account": "Limit:INR:-9223372036854775807", "currency": "INR", "memo": "0", "void": false, "amount": "92233720368547758.07"}
+{"entry": 529, "date": "2009-03-07", "account": "Limit:INR:9007199254740993", "currency": "INR", "memo": "﻿BOM first", "void": false, "amount": "-90071992547409.93"}
+{"entry": 530, "date": "2087-09-06", "account": "Limit:INR:-1", "currency": "INR", "memo": "null", "void": false, "amount": "-0.01"}
+{"entry": 531, "date": "2044-07-08", "account": "Limit:KWD:9223372036854775807", "currency": "KWD", "memo": "line one\nline two", "void": false, "amount": "-9223372036854775.807"}
+{"entry": 532, "date": "2021-11-21", "account": "Limit:KWD:-9223372036854775807", "currency": "KWD", "memo": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀", "void": false, "amount": "9223372036854775.807"}
+{"entry": 533, "date": "2003-06-17", "account": "Limit:KWD:9007199254740993", "currency": "KWD", "memo": "\\\\n", "void": false, "amount": "-9007199254740.993"}
+{"entry": 534, "date": "2095-03-02", "account": "Limit:KWD:-1", "currency": "KWD", "memo": "0", "void": false, "amount": "-0.001"}
+{"entry": 535, "date": "2093-01-22", "account": "Limit:BHD:9223372036854775807", "currency": "BHD", "memo": " leading space", "void": false, "amount": "-9223372036854775.807"}
+{"entry": 536, "date": "2023-11-12", "account": "Limit:BHD:-9223372036854775807", "currency": "BHD", "memo": "trailing space ", "void": false, "amount": "9223372036854775.807"}
+{"entry": 537, "date": "2088-07-04", "account": "Limit:BHD:9007199254740993", "currency": "BHD", "memo": "\r", "void": false, "amount": "-9007199254740.993"}
+{"entry": 538, "date": "1999-12-01", "account": "Limit:BHD:-1", "currency": "BHD", "memo": " ", "void": false, "amount": "-0.001"}
+{"entry": 539, "date": "2039-07-02", "account": "Limit:JPY:9223372036854775807", "currency": "JPY", "memo": "trailing space ", "void": false, "amount": "-9223372036854775807"}
+{"entry": 540, "date": "2090-05-25", "account": "Limit:JPY:-9223372036854775807", "currency": "JPY", "memo": "\r\n", "void": false, "amount": "9223372036854775807"}
+{"entry": 541, "date": "2063-08-01", "account": "Limit:JPY:9007199254740993", "currency": "JPY", "memo": " leading space", "void": false, "amount": "-9007199254740993"}
+{"entry": 542, "date": "2090-08-11", "account": "Limit:JPY:-1", "currency": "JPY", "memo": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "void": false, "amount": "-1"}
+{"entry": 543, "date": "2076-11-05", "account": "Limit:KRW:9223372036854775807", "currency": "KRW", "memo": "", "void": false, "amount": "-9223372036854775807"}
+{"entry": 544, "date": "2002-06-13", "account": "Limit:KRW:-9223372036854775807", "currency": "KRW", "memo": "\\", "void": false, "amount": "9223372036854775807"}
+{"entry": 545, "date": "2062-05-12", "account": "Limit:KRW:9007199254740993", "currency": "KRW", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "-9007199254740993"}
+{"entry": 546, "date": "2008-03-19", "account": "Limit:KRW:-1", "currency": "KRW", "memo": "RTL: שלום עולם", "void": false, "amount": "-1"}
+{"entry": 547, "date": "2047-08-30", "account": "Limit:CLF:9223372036854775807", "currency": "CLF", "memo": " leading space", "void": false, "amount": "-922337203685477.5807"}
+{"entry": 548, "date": "2066-06-29", "account": "Limit:CLF:-9223372036854775807", "currency": "CLF", "memo": "null", "void": false, "amount": "922337203685477.5807"}
+{"entry": 549, "date": "2031-08-15", "account": "Limit:CLF:9007199254740993", "currency": "CLF", "memo": "", "void": false, "amount": "-900719925474.0993"}
+{"entry": 550, "date": "2014-06-10", "account": "Limit:CLF:-1", "currency": "CLF", "memo": "\t", "void": false, "amount": "-0.0001"}
+{"entry": 551, "date": "2042-05-07", "account": "Limit:OMR:9223372036854775807", "currency": "OMR", "memo": "'single'", "void": false, "amount": "-9223372036854775.807"}
+{"entry": 552, "date": "2067-11-26", "account": "Limit:OMR:-9223372036854775807", "currency": "OMR", "memo": "line one\nline two", "void": false, "amount": "9223372036854775.807"}
+{"entry": 553, "date": "2051-11-21", "account": "Limit:OMR:9007199254740993", "currency": "OMR", "memo": "C:\\temp\\new", "void": false, "amount": "-9007199254740.993"}
+{"entry": 554, "date": "2080-11-14", "account": "Limit:OMR:-1", "currency": "OMR", "memo": "null", "void": false, "amount": "-0.001"}
+{"entry": 555, "date": "2083-03-04", "account": "Limit:ISK:9223372036854775807", "currency": "ISK", "memo": "C:\\temp\\new", "void": false, "amount": "-9223372036854775807"}
+{"entry": 556, "date": "2019-10-10", "account": "Limit:ISK:-9223372036854775807", "currency": "ISK", "memo": "0", "void": false, "amount": "9223372036854775807"}
+{"entry": 557, "date": "2012-10-12", "account": "Limit:ISK:9007199254740993", "currency": "ISK", "memo": "{\"memo\": null}", "void": false, "amount": "-9007199254740993"}
+{"entry": 558, "date": "2041-09-04", "account": "Limit:ISK:-1", "currency": "ISK", "memo": "", "void": false, "amount": "-1"}

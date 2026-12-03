@@ -1,0 +1,28 @@
+{"entry": 1, "date": "1994-01-01", "account": "Suspense", "currency": "GBP", "memo": "Opening", "void": true, "amount": "0.00"}
+{"entry": 2, "date": "1999-12-31", "account": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX€", "currency": "KWD", "memo": "“Largest” – KWD €€€ ‘quoted’", "void": false, "amount": "999999999999.999"}
+{"entry": 3, "date": "1999-12-31", "account": "Suspense", "currency": "GBP", "memo": "", "void": false, "amount": "0.01"}
+{"entry": 4, "date": "1999-12-31", "account": "Suspense", "currency": "GBP", "memo": "Y", "void": false, "amount": "0.02"}
+{"entry": 5, "date": "2000-01-01", "account": "Bank:Barclays", "currency": "GBP", "memo": "", "void": false, "amount": "-999999999999.99"}
+{"entry": 6, "date": "2000-02-29", "account": "Kasse Zürich", "currency": "ITL", "memo": "ŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒ", "void": false, "amount": "-4"}
+{"entry": 7, "date": "2008-12-31", "account": "Sundry", "currency": "JPY", "memo": "", "void": false, "amount": "-1"}
+{"entry": 8, "date": "1994-01-01", "account": "Réserve €", "currency": "FRF", "memo": "Five centimes", "void": false, "amount": "0.05"}
+{"entry": 9, "date": "2001-07-04", "account": "Equity:Owner’s Capital", "currency": "DEM", "memo": "Kapital – Einlage (korr.)", "void": false, "amount": "1234.56"}
+{"entry": 10, "date": "2001-07-04", "account": "Motor – Fleet", "currency": "KWD", "memo": "", "void": false, "amount": "-0.001"}
+{"entry": 11, "date": "2003-01-01", "account": "Wages", "currency": "EUR", "memo": "Löhne 01/03", "void": false, "amount": "1500.00"}
+{"entry": 12, "date": "2003-02-01", "account": "Wages", "currency": "EUR", "memo": "Löhne 02/03", "void": false, "amount": "1500.01"}
+{"entry": 13, "date": "2003-03-04", "account": "Wages", "currency": "EUR", "memo": "Löhne 03/03", "void": true, "amount": "1500.02"}
+{"entry": 14, "date": "2003-04-04", "account": "Wages", "currency": "EUR", "memo": "Löhne 04/03", "void": false, "amount": "1500.03"}
+{"entry": 15, "date": "2003-05-05", "account": "Wages", "currency": "EUR", "memo": "Löhne 05/03", "void": false, "amount": "1500.04"}
+{"entry": 16, "date": "2003-06-05", "account": "Wages", "currency": "EUR", "memo": "Löhne 06/03", "void": false, "amount": "1500.05"}
+{"entry": 17, "date": "2003-07-06", "account": "Wages", "currency": "EUR", "memo": "Löhne 07/03", "void": false, "amount": "1500.06"}
+{"entry": 18, "date": "2003-08-06", "account": "Wages", "currency": "EUR", "memo": "Löhne 08/03", "void": false, "amount": "1500.07"}
+{"entry": 19, "date": "2003-09-06", "account": "Wages", "currency": "EUR", "memo": "Löhne 09/03", "void": false, "amount": "1500.08"}
+{"entry": 20, "date": "2003-10-07", "account": "Wages", "currency": "EUR", "memo": "Löhne 10/03", "void": false, "amount": "1500.09"}
+{"entry": 21, "date": "2003-11-07", "account": "Wages", "currency": "EUR", "memo": "Löhne 11/03", "void": false, "amount": "1500.10"}
+{"entry": 22, "date": "2003-12-08", "account": "Wages", "currency": "EUR", "memo": "Löhne 12/03", "void": false, "amount": "1500.11"}
+{"entry": 23, "date": "2004-05-05", "account": "Suspense", "currency": "GBP", "memo": "Year-end accrual reversed per  auditors", "void": false, "amount": "0.07"}
+{"entry": 24, "date": "2004-05-05", "account": "Suspense", "currency": "GBP", "memo": "Transfer between cost centres      A–B", "void": false, "amount": "0.08"}
+{"entry": 25, "date": "2004-05-06", "account": "Suspense", "currency": "GBP", "memo": "Shortened later", "void": false, "amount": "0.09"}
+{"entry": 26, "date": "2004-05-06", "account": "Suspense", "currency": "GBP", "memo": "Standing order – full field of 78 ============================================", "void": false, "amount": "0.10"}
+{"entry": 27, "date": "2004-05-07", "account": "Suspense", "currency": "GBP", "memo": "QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ", "void": false, "amount": "0.11"}
+{"entry": 28, "date": "2004-05-07", "account": "Suspense", "currency": "GBP", "memo": "“Rush” “Rush” “Rush” “Rush” “Rush” “Rush” “Rush” “Rush” “Rush” “Rush” “Rush” “Rush” “Rush” !", "void": false, "amount": "0.12"}

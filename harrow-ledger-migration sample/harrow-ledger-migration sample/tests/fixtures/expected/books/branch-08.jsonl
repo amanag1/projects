@@ -1,0 +1,32 @@
+{"entry": 1, "date": "2099-12-31", "account": "Limit:JPY:0", "currency": "JPY", "memo": "Limit", "void": false, "amount": "9223372036854775807"}
+{"entry": 2, "date": "1990-01-01", "account": "Limit:FRF:1", "currency": "FRF", "memo": "Float", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 3, "date": "2099-12-31", "account": "Limit:ITL:2", "currency": "ITL", "memo": "Limit", "void": false, "amount": "9007199254740993"}
+{"entry": 4, "date": "1990-01-01", "account": "Limit:EUR:3", "currency": "EUR", "memo": "Limit", "void": false, "amount": "-90071992547409.93"}
+{"entry": 5, "date": "2099-12-31", "account": "Limit:DEM:4", "currency": "DEM", "memo": "", "void": false, "amount": "0.01"}
+{"entry": 6, "date": "1990-01-01", "account": "Limit:GBP:5", "currency": "GBP", "memo": "Limit", "void": false, "amount": "-0.01"}
+{"entry": 7, "date": "2099-12-31", "account": "Limit:OMR:6", "currency": "OMR", "memo": "Limit", "void": false, "amount": "0.000"}
+{"entry": 8, "date": "1990-01-01", "account": "Limit:USD:7", "currency": "USD", "memo": "", "void": false, "amount": "92233720368547758.06"}
+{"entry": 9, "date": "2099-12-31", "account": "Limit:SEK:8", "currency": "SEK", "memo": "Stamps", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 10, "date": "1990-01-01", "account": "Limit:INR:9", "currency": "INR", "memo": "Limit", "void": false, "amount": "92233720368547758.07"}
+{"entry": 11, "date": "2099-12-31", "account": "Limit:CLF:10", "currency": "CLF", "memo": "Limit", "void": false, "amount": "-922337203685477.5807"}
+{"entry": 12, "date": "1990-01-01", "account": "Limit:KRW:11", "currency": "KRW", "memo": "Limit", "void": false, "amount": "9007199254740993"}
+{"entry": 13, "date": "2099-12-31", "account": "Limit:KWD:12", "currency": "KWD", "memo": "Float", "void": false, "amount": "-9007199254740.993"}
+{"entry": 14, "date": "1990-01-01", "account": "Limit:CHF:13", "currency": "CHF", "memo": "", "void": false, "amount": "0.01"}
+{"entry": 15, "date": "2099-12-31", "account": "Limit:BHD:14", "currency": "BHD", "memo": "Limit", "void": false, "amount": "-0.001"}
+{"entry": 16, "date": "1990-01-01", "account": "Limit:ISK:15", "currency": "ISK", "memo": "Kaffi", "void": false, "amount": "0"}
+{"entry": 17, "date": "2099-12-31", "account": "Limit:JPY:16", "currency": "JPY", "memo": "Bin hire", "void": false, "amount": "9223372036854775806"}
+{"entry": 18, "date": "1990-01-01", "account": "Limit:FRF:17", "currency": "FRF", "memo": "", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 19, "date": "2099-12-31", "account": "Limit:ITL:18", "currency": "ITL", "memo": "Bin hire", "void": false, "amount": "9223372036854775807"}
+{"entry": 20, "date": "1990-01-01", "account": "Limit:EUR:19", "currency": "EUR", "memo": "", "void": false, "amount": "-92233720368547758.07"}
+{"entry": 21, "date": "2099-12-31", "account": "Limit:DEM:20", "currency": "DEM", "memo": "Stamps", "void": false, "amount": "90071992547409.93"}
+{"entry": 22, "date": "1990-01-01", "account": "Limit:GBP:21", "currency": "GBP", "memo": "Limit", "void": false, "amount": "-90071992547409.93"}
+{"entry": 23, "date": "2099-12-31", "account": "Limit:OMR:22", "currency": "OMR", "memo": "Limit", "void": false, "amount": "0.001"}
+{"entry": 24, "date": "1990-01-01", "account": "Limit:USD:23", "currency": "USD", "memo": "", "void": false, "amount": "-0.01"}
+{"entry": 25, "date": "2099-12-31", "account": "Limit:SEK:24", "currency": "SEK", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 26, "date": "1990-01-01", "account": "Limit:INR:25", "currency": "INR", "memo": "Ice", "void": false, "amount": "92233720368547758.06"}
+{"entry": 27, "date": "2099-12-31", "account": "Limit:CLF:26", "currency": "CLF", "memo": "Miete", "void": false, "amount": "-922337203685477.5807"}
+{"entry": 28, "date": "1990-01-01", "account": "Limit:KRW:27", "currency": "KRW", "memo": "Limit", "void": false, "amount": "9223372036854775807"}
+{"entry": 29, "date": "2099-12-31", "account": "Limit:KWD:28", "currency": "KWD", "memo": "Keys", "void": false, "amount": "-9223372036854775.807"}
+{"entry": 30, "date": "1990-01-01", "account": "Limit:CHF:29", "currency": "CHF", "memo": "Keys", "void": false, "amount": "90071992547409.93"}
+{"entry": 31, "date": "2099-12-31", "account": "Limit:BHD:30", "currency": "BHD", "memo": "Limit", "void": false, "amount": "-9007199254740.993"}
+{"entry": 32, "date": "1990-01-01", "account": "Limit:ISK:31", "currency": "ISK", "memo": "", "void": false, "amount": "1"}

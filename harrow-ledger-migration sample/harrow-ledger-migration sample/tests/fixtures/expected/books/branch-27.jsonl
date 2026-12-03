@@ -1,0 +1,7 @@
+{"entry": 1, "date": "2045-12-06", "account": "Gjöld:Laun", "currency": "ISK", "memo": "", "void": false, "amount": "566"}
+{"entry": 2, "date": "2045-12-07", "account": "ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZé", "currency": "ISK", "memo": "Taxi", "void": false, "amount": "-4703"}
+{"entry": 3, "date": "2045-12-09", "account": "Z", "currency": "ISK", "memo": "", "void": false, "amount": "-2234"}
+{"entry": 4, "date": "2045-12-28", "account": "éééééééééééééééééééééééééééééééé", "currency": "ISK", "memo": "", "void": false, "amount": "1693"}
+{"entry": 5, "date": "2046-01-08", "account": "Gjöld:Laun", "currency": "ISK", "memo": "", "void": false, "amount": "326486"}
+{"entry": 6, "date": "2046-01-23", "account": "Tekjur:Sala:Ísland", "currency": "ISK", "memo": "Fuel", "void": false, "amount": "1534"}
+{"entry": 7, "date": "2046-01-30", "account": "ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZé", "currency": "ISK", "memo": "Tips", "void": false, "amount": "-590206"}

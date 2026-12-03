@@ -1,0 +1,1098 @@
+{"entry": 1, "date": "2004-09-04", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Inv   80013   paid", "void": true, "amount": "537993"}
+{"entry": 2, "date": "2004-09-04", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "     ", "void": true, "amount": "-1746"}
+{"entry": 3, "date": "2004-09-04", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Opening      balance   b/f", "void": true, "amount": "1540"}
+{"entry": 4, "date": "2004-09-04", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": true, "amount": "-187505"}
+{"entry": 5, "date": "2004-09-04", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "------------ 0", "void": false, "amount": "2994"}
+{"entry": 6, "date": "2004-09-04", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "Rechnung Nr. 78005; según contrato marco; según contrato marco; includes late-payment interest; per the agreement signed on site; enligt avtal; gemäß Rahmenvertrag", "void": true, "amount": "731537.74"}
+{"entry": 7, "date": "2004-09-04", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "     ", "void": false, "amount": "4033.48"}
+{"entry": 8, "date": "2004-09-04", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "Opening      balance   b/f", "void": true, "amount": "546295.94"}
+{"entry": 9, "date": "2004-09-04", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": true, "amount": "2773.31"}
+{"entry": 10, "date": "2004-09-04", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "請求書 12095", "void": true, "amount": "3217.54"}
+{"entry": 11, "date": "2004-09-08", "account": "Kostnader:Resor", "currency": "JPY", "memo": "Factura nº 16067", "void": false, "amount": "-2517"}
+{"entry": 12, "date": "2004-09-08", "account": "Kostnader:Resor", "currency": "JPY", "memo": "     ", "void": false, "amount": "629967141275"}
+{"entry": 13, "date": "2004-09-08", "account": "Kostnader:Resor", "currency": "JPY", "memo": "Adj.......52514; reversal of prior accrual; per the agreement signed on site; samkvæmt samningi; approved by the regional controller; includes late-payment interest; gemäß Rahmenvertrag", "void": true, "amount": "-1875"}
+{"entry": 14, "date": "2004-09-08", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": false, "amount": "233417904359"}
+{"entry": 15, "date": "2004-09-08", "account": "Revenue:Services", "currency": "JPY", "memo": "------------ 3", "void": true, "amount": "739"}
+{"entry": 16, "date": "2004-09-10", "account": "Gjöld:Laun", "currency": "JPY", "memo": "Café Nero 31781", "void": false, "amount": "2353"}
+{"entry": 17, "date": "2004-09-11", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "Facture n° 7585; see attached schedule; voir le détail en annexe; approved by the regional controller; voir le détail en annexe; voir le détail en annexe; reversal of prior accrual", "void": false, "amount": "-1417"}
+{"entry": 18, "date": "2004-09-16", "account": "Assets:Bank:Operating", "currency": "JPY", "memo": "", "void": false, "amount": "645490175254"}
+{"entry": 19, "date": "2004-09-16", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "Réf : 30734; gemäß Rahmenvertrag; samkvæmt samningi; includes late-payment interest; enligt avtal; según contrato marco; reversal of prior accrual; see attached schedule; según contrato marco", "void": true, "amount": "819"}
+{"entry": 20, "date": "2004-09-16", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "“Rush” order 55499", "void": false, "amount": "-485"}
+{"entry": 21, "date": "2004-09-21", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "", "void": false, "amount": "3063.25"}
+{"entry": 22, "date": "2004-09-21", "account": "Ventas:España:Málaga", "currency": "EUR", "memo": "Rechnung Nr. 57247", "void": true, "amount": "2211.26"}
+{"entry": 23, "date": "2004-09-18", "account": "Liabilities:Payables", "currency": "JPY", "memo": "請求書 20287", "void": false, "amount": "170585"}
+{"entry": 24, "date": "2004-09-25", "account": "Charges:Déplacements:Train", "currency": "JPY", "memo": "53042 ........ 2004-09", "void": false, "amount": "441"}
+{"entry": 25, "date": "2004-09-25", "account": "Gjöld:Laun", "currency": "JPY", "memo": "", "void": false, "amount": "-186227400829"}
+{"entry": 26, "date": "2004-08-28", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "Batch 2004-08: 58408; 月末締め翌月払い; gemäß Rahmenvertrag; includes late-payment interest; includes late-payment interest; voir le détail en annexe; voir le détail en annexe", "void": false, "amount": "-774816"}
+{"entry": 27, "date": "2004-09-25", "account": "Aufwand:Büro:Bedarf", "currency": "JPY", "memo": "Inv 10554", "void": false, "amount": "2661"}
+{"entry": 28, "date": "2004-09-27", "account": "経費:交際費", "currency": "JPY", "memo": "Nómina 2004-09", "void": true, "amount": "-1202"}
+{"entry": 29, "date": "2004-09-28", "account": "売上:海外", "currency": "JPY", "memo": "Übertrag 2004-09", "void": false, "amount": "797978"}
+{"entry": 30, "date": "2004-10-01", "account": "売上:国内", "currency": "JPY", "memo": "Corrected", "void": false, "amount": "3738"}
+{"entry": 31, "date": "2004-10-02", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "Nómina 2004-10", "void": false, "amount": "-3834"}
+{"entry": 32, "date": "2004-10-06", "account": "Aufwand:Büro:Bedarf", "currency": "GBP", "memo": "“Rush” order 96005", "void": true, "amount": "-1274.99"}
+{"entry": 33, "date": "2004-09-20", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Frais d’agence 9870", "void": false, "amount": "817610.00"}
+{"entry": 34, "date": "2004-10-11", "account": "Kostnader:Resor", "currency": "GBP", "memo": "Œuvre sociale 49754; reversal of prior accrual; según contrato marco; 月末締め翌月払い; includes late-payment interest; samkvæmt samningi; según contrato marco; voir le détail en annexe", "void": false, "amount": "-4287.84"}
+{"entry": 35, "date": "2004-10-15", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "Bank chgs   10/04", "void": false, "amount": "-4019.48"}
+{"entry": 36, "date": "2004-10-15", "account": "経費:交際費", "currency": "GBP", "memo": "Réglé, réglé, réglé 51672", "void": false, "amount": "-1489.91"}
+{"entry": 37, "date": "2004-10-10", "account": "Kostnader:Resor", "currency": "GBP", "memo": "", "void": false, "amount": "-8591906234.80"}
+{"entry": 38, "date": "2004-10-16", "account": "Aufwand:Büro:Miete", "currency": "GBP", "memo": "Übertrag 2004-10; reversal of prior accrual; enligt avtal; includes late-payment interest; enligt avtal; per the agreement signed on site; según contrato marco; 月末締め翌月払い", "void": true, "amount": "137213.30"}
+{"entry": 39, "date": "2004-10-17", "account": "売上:海外", "currency": "EUR", "memo": "", "void": true, "amount": "3675.76"}
+{"entry": 40, "date": "2004-10-19", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "", "void": false, "amount": "880666.21"}
+{"entry": 41, "date": "2004-10-22", "account": "Erlöse:Ausland", "currency": "EUR", "memo": "Endurgreiðsla 30694", "void": false, "amount": "3169.98"}
+{"entry": 42, "date": "2004-10-26", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Batch 2004-10: 51368: 51368", "void": false, "amount": "2143.72"}
+{"entry": 43, "date": "2004-10-27", "account": "Equity:Retained", "currency": "EUR", "memo": "", "void": false, "amount": "-770871.05"}
+{"entry": 44, "date": "2004-11-01", "account": "Assets:Receivables", "currency": "JPY", "memo": "491064910649106", "void": false, "amount": "3557"}
+{"entry": 45, "date": "2004-11-06", "account": "Charges:Déplacements:Train", "currency": "JPY", "memo": "Übertrag 2004-11", "void": true, "amount": "833583"}
+{"entry": 46, "date": "2004-11-06", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "日本日本日本 29953", "void": true, "amount": "1369"}
+{"entry": 47, "date": "2004-11-07", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "", "void": false, "amount": "496.12"}
+{"entry": 48, "date": "2004-11-11", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "", "void": false, "amount": "2579.14"}
+{"entry": 49, "date": "2004-11-11", "account": "Aufwand:Büro:Porto", "currency": "EUR", "memo": "Déjeuner client 24413", "void": false, "amount": "560724.46"}
+{"entry": 50, "date": "2004-10-22", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "", "void": true, "amount": "104432.54"}
+{"entry": 51, "date": "2004-11-11", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "3350 ........ 2004-11; según contrato marco; includes late-payment interest; split across three cost centres; voir le détail en annexe; según contrato marco; 月末締め翌月払い", "void": false, "amount": "-43868.90"}
+{"entry": 52, "date": "2004-10-14", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "注文:69492:確定", "void": true, "amount": "163509.71"}
+{"entry": 53, "date": "2004-11-12", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "Nómina 2004-11", "void": false, "amount": "4967"}
+{"entry": 54, "date": "2004-11-12", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "Dîner client 69516", "void": false, "amount": "3747"}
+{"entry": 55, "date": "2004-11-16", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "", "void": false, "amount": "-832656.74"}
+{"entry": 56, "date": "2004-11-18", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "", "void": false, "amount": "-463263.84"}
+{"entry": 57, "date": "2004-11-21", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Stationery ----", "void": false, "amount": "4405.30"}
+{"entry": 58, "date": "2004-11-24", "account": "Charges:Réceptions", "currency": "EUR", "memo": "Chq    69824", "void": true, "amount": "-2730.31"}
+{"entry": 59, "date": "2004-11-26", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "Batch 2004-11: 83379", "void": false, "amount": "283857.80"}
+{"entry": 60, "date": "2004-12-01", "account": "Liabilities:Payables", "currency": "EUR", "memo": "Petty cash – 10/06", "void": false, "amount": "145.06"}
+{"entry": 61, "date": "2004-12-04", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Löhne 12/04", "void": true, "amount": "-726675.70"}
+{"entry": 62, "date": "2004-12-08", "account": "Erlöse:Inland", "currency": "EUR", "memo": "", "void": false, "amount": "-413003.69"}
+{"entry": 63, "date": "2004-12-09", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "", "void": true, "amount": "1689.13"}
+{"entry": 64, "date": "2004-12-09", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "", "void": false, "amount": "2606.840"}
+{"entry": 65, "date": "2004-12-13", "account": "Revenue:Sales:US", "currency": "KWD", "memo": "Rückerstattung 75355", "void": false, "amount": "-25579.730"}
+{"entry": 66, "date": "2004-12-18", "account": "経費:交際費", "currency": "KWD", "memo": "Ref    90446    ok", "void": false, "amount": "781722.004"}
+{"entry": 67, "date": "2004-12-21", "account": "Försäljning:Sverige", "currency": "KWD", "memo": "Rechnung Nr. 48425; gemäß Rahmenvertrag; includes late-payment interest; see attached schedule; reversal of prior accrual; 月末締め翌月払い; gemäß Rahmenvertrag", "void": false, "amount": "0.000"}
+{"entry": 68, "date": "2004-12-19", "account": "Kostnader:Resor", "currency": "KWD", "memo": "Chq 86114", "void": false, "amount": "-560324200.517"}
+{"entry": 69, "date": "2004-12-21", "account": "経費:交通費", "currency": "GBP", "memo": "", "void": true, "amount": "112.43"}
+{"entry": 70, "date": "2004-12-21", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "éééééééééééééééééééééééééééééé 35558", "void": false, "amount": "3133.88"}
+{"entry": 71, "date": "2004-12-23", "account": "Revenue:Sales:EU", "currency": "KWD", "memo": "Dîner client 34418; voir le détail en annexe; see attached schedule; per the agreement signed on site; split across three cost centres; approved by the regional controller", "void": true, "amount": "2850.035"}
+{"entry": 72, "date": "2004-12-23", "account": "Ventas:España:Málaga", "currency": "KWD", "memo": "Frais — 28624 — réglé; reversal of prior accrual; samkvæmt samningi; según contrato marco; gemäß Rahmenvertrag; 月末締め翌月払い; per the agreement signed on site", "void": false, "amount": "4736.397"}
+{"entry": 73, "date": "2004-12-12", "account": "Liabilities:Tax:VAT", "currency": "KWD", "memo": "Stationery --------------------", "void": false, "amount": "571189.064"}
+{"entry": 74, "date": "2004-12-27", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "Faktura 17826 – Göteborg", "void": true, "amount": "-223561.78"}
+{"entry": 75, "date": "2004-12-18", "account": "売上:国内", "currency": "EUR", "memo": "", "void": false, "amount": "-3947.75"}
+{"entry": 76, "date": "2004-12-28", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "", "void": false, "amount": "6315432807.76"}
+{"entry": 77, "date": "2004-12-28", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "Löhne 12/04", "void": false, "amount": "855874005482.25"}
+{"entry": 78, "date": "2004-12-29", "account": "Revenue:Sales:EU", "currency": "KWD", "memo": "Rückerstattung 30418; 月末締め翌月払い; reversal of prior accrual; reversal of prior accrual; split across three cost centres; según contrato marco; split across three cost centres", "void": true, "amount": "4424.566"}
+{"entry": 79, "date": "2004-12-30", "account": "Erlöse:Inland", "currency": "KWD", "memo": "", "void": false, "amount": "2830.144"}
+{"entry": 80, "date": "2005-01-04", "account": "Ventas:España:Málaga", "currency": "KWD", "memo": "", "void": false, "amount": "4842.854"}
+{"entry": 81, "date": "2005-01-07", "account": "Expenses:Office:Supplies", "currency": "KWD", "memo": "", "void": false, "amount": "2526.651"}
+{"entry": 82, "date": "2005-01-07", "account": "Revenue:Sales:US", "currency": "KWD", "memo": "", "void": false, "amount": "700405.322"}
+{"entry": 83, "date": "2005-01-07", "account": "Försäljning:Sverige", "currency": "KWD", "memo": "Ω≈ç√ 38307 Ω≈ç√", "void": true, "amount": "-526.986"}
+{"entry": 84, "date": "2005-01-11", "account": "Liabilities:Tax:Payroll", "currency": "KWD", "memo": "", "void": false, "amount": "-126094.649"}
+{"entry": 85, "date": "2004-12-26", "account": "Charges:Réceptions", "currency": "KWD", "memo": "Transfer ------ 12554", "void": true, "amount": "233578742.630"}
+{"entry": 86, "date": "2005-01-11", "account": "Liabilities:Tax:VAT", "currency": "KWD", "memo": "Dîner client 81887", "void": false, "amount": "1483.468"}
+{"entry": 87, "date": "2005-01-11", "account": "Liabilities:Payables", "currency": "KWD", "memo": "", "void": false, "amount": "2834.022"}
+{"entry": 88, "date": "2005-01-12", "account": "Charges:Réceptions", "currency": "KWD", "memo": "Réglé, réglé, réglé 35783", "void": false, "amount": "-133995.498"}
+{"entry": 89, "date": "2005-01-15", "account": "Equity:Retained", "currency": "EUR", "memo": "Übertrag 2005-01", "void": true, "amount": "7371859795.54"}
+{"entry": 90, "date": "2005-01-20", "account": "売上:海外", "currency": "KWD", "memo": "Frais — 70123 — réglé", "void": true, "amount": "426231.346"}
+{"entry": 91, "date": "2005-01-25", "account": "Expenses:Payroll:Salaries", "currency": "KWD", "memo": "Frais d’agence 40722", "void": true, "amount": "-553750.403"}
+{"entry": 92, "date": "2005-01-25", "account": "Kostnader:Resor", "currency": "GBP", "memo": "", "void": false, "amount": "1203.53"}
+{"entry": 93, "date": "2005-01-27", "account": "Kostnader:Resor", "currency": "GBP", "memo": "Ref    7447    ok", "void": false, "amount": "-970.06"}
+{"entry": 94, "date": "2005-01-27", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "95017 ........ 2005-01", "void": false, "amount": "1197.40"}
+{"entry": 95, "date": "2005-01-27", "account": "Liabilities:Payables", "currency": "JPY", "memo": "Löhne 01/05", "void": true, "amount": "557734"}
+{"entry": 96, "date": "2005-01-29", "account": "Assets:Receivables", "currency": "JPY", "memo": "Œuvre sociale 19297", "void": false, "amount": "0"}
+{"entry": 97, "date": "2005-01-26", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "Réf : 73844", "void": true, "amount": "-4044"}
+{"entry": 98, "date": "2005-01-29", "account": "Assets:Receivables", "currency": "JPY", "memo": "Nómina 2005-01", "void": true, "amount": "-520303895677"}
+{"entry": 99, "date": "2005-01-29", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "==== 56198 ====", "void": false, "amount": "-441846.76"}
+{"entry": 100, "date": "2005-01-30", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "abababababab 34920", "void": false, "amount": "2859.99"}
+{"entry": 101, "date": "2005-02-02", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "BACS 76334", "void": false, "amount": "639305.41"}
+{"entry": 102, "date": "2004-12-31", "account": "売上:海外", "currency": "EUR", "memo": "", "void": false, "amount": "2993.80"}
+{"entry": 103, "date": "2005-01-26", "account": "Liabilities:Payables", "currency": "EUR", "memo": "€ float top-up", "void": false, "amount": "2234.56"}
+{"entry": 104, "date": "2005-02-06", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "", "void": false, "amount": "-664627.33"}
+{"entry": 105, "date": "2005-02-08", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Übertrag 2005-02", "void": false, "amount": "536.36"}
+{"entry": 106, "date": "2005-02-09", "account": "Försäljning:Sverige", "currency": "JPY", "memo": "Dîner client 71806", "void": false, "amount": "-1494"}
+{"entry": 107, "date": "2005-02-10", "account": "Revenue:Services", "currency": "KWD", "memo": "Batch 2005-02: 88737", "void": false, "amount": "-1715.522"}
+{"entry": 108, "date": "2005-02-12", "account": "Revenue:Sales:US", "currency": "KWD", "memo": "Ref    29768    ok; gemäß Rahmenvertrag; includes late-payment interest; split across three cost centres; enligt avtal; 月末締め翌月払い; samkvæmt samningi; includes late-payment interest", "void": true, "amount": "1532.381"}
+{"entry": 109, "date": "2005-02-14", "account": "Tekjur:Sala:Ísland", "currency": "KWD", "memo": "Überweisung 55594", "void": false, "amount": "-275684.418"}
+{"entry": 110, "date": "2005-02-14", "account": "Charges:Déplacements:Train", "currency": "KWD", "memo": "Adj.......53813", "void": false, "amount": "3498.109"}
+{"entry": 111, "date": "2005-02-15", "account": "Revenue:Sales:EU", "currency": "KWD", "memo": "Adj.......48763", "void": false, "amount": "-2184.767"}
+{"entry": 112, "date": "2005-02-18", "account": "Charges:Réceptions", "currency": "KWD", "memo": "", "void": false, "amount": "-412.189"}
+{"entry": 113, "date": "2005-02-21", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "Ω≈ç√ 74611 Ω≈ç√", "void": false, "amount": "1214.27"}
+{"entry": 114, "date": "2005-02-26", "account": "Ventas:España:Málaga", "currency": "EUR", "memo": "Nómina 2005-02", "void": true, "amount": "-3787.35"}
+{"entry": 115, "date": "2005-02-26", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "Bank chgs   02/05", "void": false, "amount": "69607"}
+{"entry": 116, "date": "2005-02-27", "account": "Aufwand:Büro:Bedarf", "currency": "KWD", "memo": "Petty cash – 02/05", "void": false, "amount": "-988.912"}
+{"entry": 117, "date": "2005-03-02", "account": "売上:海外", "currency": "KWD", "memo": "", "void": true, "amount": "-468085.487"}
+{"entry": 118, "date": "2005-03-05", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "", "void": true, "amount": "-3008.87"}
+{"entry": 119, "date": "2005-03-05", "account": "Ventas:España:Madrid", "currency": "GBP", "memo": "Faktura 86019 – Göteborg; includes late-payment interest; per the agreement signed on site; per the agreement signed on site; gemäß Rahmenvertrag; split across three cost centres", "void": false, "amount": "-3418.39"}
+{"entry": 120, "date": "2005-03-10", "account": "Charges:Déplacements:Hôtel", "currency": "GBP", "memo": "Übertrag 2005-03", "void": false, "amount": "-108110.68"}
+{"entry": 121, "date": "2005-03-11", "account": "Erlöse:Inland", "currency": "GBP", "memo": "BACS 91226; reversal of prior accrual; 月末締め翌月払い; enligt avtal; split across three cost centres; approved by the regional controller; samkvæmt samningi; voir le détail en annexe", "void": false, "amount": "-268880.91"}
+{"entry": 122, "date": "2005-03-13", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "", "void": false, "amount": "656261"}
+{"entry": 123, "date": "2005-03-13", "account": "Charges:Déplacements:Train", "currency": "JPY", "memo": "", "void": false, "amount": "708165"}
+{"entry": 124, "date": "2005-02-04", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "注文:12866:確定", "void": false, "amount": "3436"}
+{"entry": 125, "date": "2005-03-17", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "Überweisung 30530", "void": true, "amount": "315888"}
+{"entry": 126, "date": "2005-03-22", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "Porto & Gebühren", "void": false, "amount": "2599"}
+{"entry": 127, "date": "2005-03-24", "account": "Liabilities:Payables", "currency": "JPY", "memo": "28453 ........ 2005-03", "void": true, "amount": "-80804"}
+{"entry": 128, "date": "2005-03-24", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "", "void": false, "amount": "1088"}
+{"entry": 129, "date": "2005-03-24", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Zinsen Q1/05", "void": false, "amount": "0"}
+{"entry": 130, "date": "2005-03-24", "account": "Assets:Bank:Operating", "currency": "KWD", "memo": "", "void": false, "amount": "849899062.761"}
+{"entry": 131, "date": "2005-03-24", "account": "Expenses:Office:Supplies", "currency": "KWD", "memo": "Corrected", "void": true, "amount": "795.623"}
+{"entry": 132, "date": "2005-03-29", "account": "経費:交際費", "currency": "GBP", "memo": "交通費 26903", "void": false, "amount": "830236.57"}
+{"entry": 133, "date": "2005-03-31", "account": "売上:国内", "currency": "GBP", "memo": "", "void": false, "amount": "2323.50"}
+{"entry": 134, "date": "2005-04-05", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "", "void": false, "amount": "796656.03"}
+{"entry": 135, "date": "2005-04-09", "account": "Equity:Retained", "currency": "GBP", "memo": "", "void": false, "amount": "82557.35"}
+{"entry": 136, "date": "2005-04-11", "account": "Equity:Retained", "currency": "GBP", "memo": "Bank chgs   04/05", "void": false, "amount": "-7277157729.84"}
+{"entry": 137, "date": "2005-04-07", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Frais d’agence 75931", "void": true, "amount": "-242757.41"}
+{"entry": 138, "date": "2005-04-11", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Übertrag ……… 2005-04", "void": true, "amount": "1787.19"}
+{"entry": 139, "date": "2005-04-11", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "", "void": false, "amount": "280180.38"}
+{"entry": 140, "date": "2005-04-11", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "Payment – ref 33353; según contrato marco; includes late-payment interest; según contrato marco; approved by the regional controller; approved by the regional controller; voir le détail en annexe", "void": false, "amount": "836588.67"}
+{"entry": 141, "date": "2005-04-15", "account": "Liabilities:Payables", "currency": "EUR", "memo": "57014 ........ 2005-05", "void": false, "amount": "2755.47"}
+{"entry": 142, "date": "2005-04-15", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "", "void": false, "amount": "405182"}
+{"entry": 143, "date": "2005-04-19", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "Übertrag ……… 2005-04", "void": false, "amount": "2822"}
+{"entry": 144, "date": "2005-04-21", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "Übertrag ——— 39386; approved by the regional controller; gemäß Rahmenvertrag; samkvæmt samningi; gemäß Rahmenvertrag; includes late-payment interest; see attached schedule", "void": true, "amount": "3899"}
+{"entry": 145, "date": "2005-04-21", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "Standing order 55097", "void": false, "amount": "2302"}
+{"entry": 146, "date": "2005-04-26", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "Stationery ----", "void": false, "amount": "-330"}
+{"entry": 147, "date": "2005-04-27", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "Café Nero 25617", "void": false, "amount": "113815"}
+{"entry": 148, "date": "2005-05-01", "account": "売上:海外", "currency": "JPY", "memo": "", "void": false, "amount": "1083"}
+{"entry": 149, "date": "2005-05-01", "account": "Tekjur:Sala:Ísland", "currency": "KWD", "memo": "", "void": true, "amount": "2452.207"}
+{"entry": 150, "date": "2005-05-05", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "abababababab 9223", "void": false, "amount": "-312.77"}
+{"entry": 151, "date": "2005-05-10", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "==== 14292 ====", "void": false, "amount": "3510"}
+{"entry": 152, "date": "2005-05-10", "account": "経費:交際費", "currency": "JPY", "memo": "€ float top-up; samkvæmt samningi; según contrato marco; enligt avtal; según contrato marco; includes late-payment interest; see attached schedule; includes late-payment interest", "void": false, "amount": "2447"}
+{"entry": 153, "date": "2005-05-10", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "", "void": false, "amount": "2144.17"}
+{"entry": 154, "date": "2005-05-11", "account": "売上:海外", "currency": "EUR", "memo": "", "void": true, "amount": "582978.47"}
+{"entry": 155, "date": "2005-05-12", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Überweisung 67130", "void": false, "amount": "0.00"}
+{"entry": 156, "date": "2005-05-12", "account": "Tekjur:Sala:Ísland", "currency": "KWD", "memo": "Rückerstattung 5042; 月末締め翌月払い; enligt avtal; según contrato marco; see attached schedule; 月末締め翌月払い; voir le détail en annexe; 月末締め翌月払い", "void": false, "amount": "3620.593"}
+{"entry": 157, "date": "2005-05-15", "account": "Assets:Receivables", "currency": "KWD", "memo": "", "void": false, "amount": "842569.776"}
+{"entry": 158, "date": "2005-05-15", "account": "Expenses:Payroll:Benefits", "currency": "KWD", "memo": "", "void": false, "amount": "707315.705"}
+{"entry": 159, "date": "2005-05-19", "account": "Assets:Bank:Operating", "currency": "KWD", "memo": "", "void": false, "amount": "-2434.768"}
+{"entry": 160, "date": "2005-05-20", "account": "売上:海外", "currency": "KWD", "memo": "", "void": false, "amount": "-189996.347"}
+{"entry": 161, "date": "2005-05-24", "account": "Liabilities:Tax:Payroll", "currency": "KWD", "memo": "Überweisung 55025", "void": false, "amount": "4754.950"}
+{"entry": 162, "date": "2005-05-20", "account": "Charges:Réceptions", "currency": "KWD", "memo": "", "void": true, "amount": "2403.686"}
+{"entry": 163, "date": "2005-05-29", "account": "Revenue:Sales:EU", "currency": "KWD", "memo": "", "void": false, "amount": "309840.723"}
+{"entry": 164, "date": "2005-05-16", "account": "Liabilities:Payables", "currency": "GBP", "memo": "", "void": true, "amount": "3594.16"}
+{"entry": 165, "date": "2005-05-30", "account": "Ventas:España:Madrid", "currency": "GBP", "memo": "**** see file 41577 ****", "void": false, "amount": "-3106.04"}
+{"entry": 166, "date": "2005-05-07", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "", "void": true, "amount": "7353442067.60"}
+{"entry": 167, "date": "2005-05-31", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "", "void": false, "amount": "251.11"}
+{"entry": 168, "date": "2005-05-31", "account": "Equity:Retained", "currency": "EUR", "memo": "", "void": false, "amount": "1798.17"}
+{"entry": 169, "date": "2005-05-31", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "Zinsen Q2/05", "void": false, "amount": "2787.27"}
+{"entry": 170, "date": "2005-06-04", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "ÄÖÜ ÄÖÜ ÄÖÜ 91775; approved by the regional controller; per the agreement signed on site; per the agreement signed on site; 月末締め翌月払い; gemäß Rahmenvertrag", "void": false, "amount": "3195.28"}
+{"entry": 171, "date": "2005-06-04", "account": "経費:会議費", "currency": "EUR", "memo": "Batch 2005-06: 61344", "void": false, "amount": "934.68"}
+{"entry": 172, "date": "2005-06-04", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "請求書 46867", "void": false, "amount": "-454140.24"}
+{"entry": 173, "date": "2005-06-07", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "Réf : 1949", "void": false, "amount": "3330.67"}
+{"entry": 174, "date": "2005-06-07", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "Faktura 61612 – Göteborg", "void": false, "amount": "1695.60"}
+{"entry": 175, "date": "2005-06-07", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "Payment – ref 24418", "void": true, "amount": "629.546"}
+{"entry": 176, "date": "2005-05-17", "account": "Revenue:Services", "currency": "KWD", "memo": "Übertrag ——— 78819", "void": false, "amount": "395720.545"}
+{"entry": 177, "date": "2005-06-11", "account": "経費:交通費", "currency": "KWD", "memo": "Übertrag ……… 2005-06", "void": true, "amount": "1113.691"}
+{"entry": 178, "date": "2005-06-14", "account": "Expenses:Office:Supplies", "currency": "KWD", "memo": "注文:74166:確定", "void": false, "amount": "-3054.293"}
+{"entry": 179, "date": "2005-06-19", "account": "Assets:Bank:Operating", "currency": "JPY", "memo": "Nómina 2005-06; voir le détail en annexe; voir le détail en annexe; 月末締め翌月払い; includes late-payment interest; split across three cost centres; includes late-payment interest", "void": false, "amount": "320114"}
+{"entry": 180, "date": "2005-06-19", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "Inv   81067   paid", "void": false, "amount": "1123"}
+{"entry": 181, "date": "2005-06-19", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "Faktura 86886 – Göteborg", "void": false, "amount": "644360"}
+{"entry": 182, "date": "2005-06-23", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "Inv   51555   paid", "void": false, "amount": "930"}
+{"entry": 183, "date": "2005-05-20", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Übertrag ——— 39921", "void": false, "amount": "0"}
+{"entry": 184, "date": "2005-06-27", "account": "経費:交通費", "currency": "KWD", "memo": "Überweisung 54661", "void": false, "amount": "4003.321"}
+{"entry": 185, "date": "2005-06-27", "account": "Erlöse:Ausland", "currency": "KWD", "memo": "Standing order 5908; split across three cost centres; según contrato marco; approved by the regional controller; enligt avtal; gemäß Rahmenvertrag; gemäß Rahmenvertrag; samkvæmt samningi", "void": false, "amount": "1974.115"}
+{"entry": 186, "date": "2005-07-02", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "", "void": false, "amount": "598092.773"}
+{"entry": 187, "date": "2005-07-02", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "日本日本日本 13182", "void": false, "amount": "-2793.56"}
+{"entry": 188, "date": "2005-07-02", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "Œuvre sociale 30969", "void": false, "amount": "-546841.64"}
+{"entry": 189, "date": "2005-07-02", "account": "Ventas:España:Málaga", "currency": "KWD", "memo": "", "void": false, "amount": "35.590"}
+{"entry": 190, "date": "2005-07-02", "account": "Expenses:Travel:Rail", "currency": "KWD", "memo": "Inv   9284   paid", "void": false, "amount": "246624.733"}
+{"entry": 191, "date": "2005-05-23", "account": "Assets:Receivables", "currency": "EUR", "memo": "Frais — 27399 — réglé", "void": false, "amount": "-1831.07"}
+{"entry": 192, "date": "2005-07-07", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "Porto & Gebühren; per the agreement signed on site; includes late-payment interest; gemäß Rahmenvertrag; 月末締め翌月払い; voir le détail en annexe; see attached schedule", "void": false, "amount": "-2746.37"}
+{"entry": 193, "date": "2005-07-11", "account": "Erlöse:Inland", "currency": "GBP", "memo": "921149211492114", "void": false, "amount": "1857.46"}
+{"entry": 194, "date": "2005-07-15", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "Nómina 2005-07", "void": false, "amount": "-721074.89"}
+{"entry": 195, "date": "2005-07-15", "account": "Gjöld:Laun", "currency": "JPY", "memo": "Faktura 3568 – Göteborg; gemäß Rahmenvertrag; approved by the regional controller; see attached schedule; split across three cost centres; approved by the regional controller", "void": false, "amount": "2739"}
+{"entry": 196, "date": "2005-07-20", "account": "売上:海外", "currency": "JPY", "memo": "日本日本日本 63816", "void": false, "amount": "3166"}
+{"entry": 197, "date": "2005-07-25", "account": "売上:国内", "currency": "JPY", "memo": "", "void": false, "amount": "-790011671770"}
+{"entry": 198, "date": "2005-07-25", "account": "Kostnader:Resor", "currency": "JPY", "memo": "Zinsen Q3/05", "void": false, "amount": "-4548"}
+{"entry": 199, "date": "2005-07-26", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "", "void": false, "amount": "367611"}
+{"entry": 200, "date": "2005-07-27", "account": "Revenue:Sales:UK", "currency": "KWD", "memo": "Réglé, réglé, réglé 43154", "void": false, "amount": "285506.515"}
+{"entry": 201, "date": "2005-07-29", "account": "Charges:Réceptions", "currency": "EUR", "memo": "", "void": true, "amount": "-112109.59"}
+{"entry": 202, "date": "2005-07-31", "account": "Gjöld:Laun", "currency": "EUR", "memo": "abababababab 8301", "void": false, "amount": "691.13"}
+{"entry": 203, "date": "2005-08-04", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "", "void": true, "amount": "403671.81"}
+{"entry": 204, "date": "2005-08-05", "account": "Charges:Réceptions", "currency": "EUR", "memo": "abababababab 74676", "void": false, "amount": "-1220.15"}
+{"entry": 205, "date": "2005-08-05", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "", "void": false, "amount": "201.35"}
+{"entry": 206, "date": "2005-08-08", "account": "Försäljning:Sverige", "currency": "EUR", "memo": "Factura nº 64919; split across three cost centres; reversal of prior accrual; per the agreement signed on site; approved by the regional controller; includes late-payment interest", "void": false, "amount": "1409.87"}
+{"entry": 207, "date": "2005-08-10", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "Stationery --------------------", "void": false, "amount": "2566.40"}
+{"entry": 208, "date": "2005-08-10", "account": "売上:国内", "currency": "EUR", "memo": "Zinsen Q3/05", "void": false, "amount": "-2149.95"}
+{"entry": 209, "date": "2005-08-14", "account": "Ventas:España:Málaga", "currency": "EUR", "memo": "Frais de réception — séminaire 3845", "void": false, "amount": "-24414.36"}
+{"entry": 210, "date": "2005-08-18", "account": "Aufwand:Büro:Bedarf", "currency": "GBP", "memo": "abababababab 15638", "void": false, "amount": "-3041836593.97"}
+{"entry": 211, "date": "2005-08-19", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "Adj.......99759; según contrato marco; enligt avtal; approved by the regional controller; see attached schedule; approved by the regional controller; gemäß Rahmenvertrag", "void": false, "amount": "4631"}
+{"entry": 212, "date": "2005-08-19", "account": "Equity:Retained", "currency": "EUR", "memo": "Inv 37870", "void": false, "amount": "4586.17"}
+{"entry": 213, "date": "2005-08-24", "account": "Erlöse:Inland", "currency": "GBP", "memo": "Bank chgs   08/05", "void": false, "amount": "684698.26"}
+{"entry": 214, "date": "2005-08-24", "account": "Aufwand:Büro:Bedarf", "currency": "GBP", "memo": "", "void": false, "amount": "4825.13"}
+{"entry": 215, "date": "2005-07-16", "account": "Liabilities:Payables", "currency": "GBP", "memo": "Inv   47071   paid", "void": false, "amount": "3119.18"}
+{"entry": 216, "date": "2005-08-25", "account": "Ventas:España:Madrid", "currency": "GBP", "memo": "Adj.......24078; voir le détail en annexe; approved by the regional controller; includes late-payment interest; see attached schedule; voir le détail en annexe; enligt avtal", "void": true, "amount": "0.00"}
+{"entry": 217, "date": "2005-08-28", "account": "経費:交際費", "currency": "GBP", "memo": "Stationery --------------------", "void": false, "amount": "1264.75"}
+{"entry": 218, "date": "2005-09-01", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "Rückerstattung 52404", "void": false, "amount": "-145429.12"}
+{"entry": 219, "date": "2005-09-06", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "交際費 11210", "void": false, "amount": "3041"}
+{"entry": 220, "date": "2005-08-09", "account": "売上:国内", "currency": "JPY", "memo": "請求書 33214", "void": false, "amount": "-3071"}
+{"entry": 221, "date": "2005-09-09", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "Reikningur 65950", "void": true, "amount": "1592"}
+{"entry": 222, "date": "2005-08-02", "account": "Charges:Déplacements:Train", "currency": "JPY", "memo": "Batch 2005-08: 97996: 97996", "void": false, "amount": "522828"}
+{"entry": 223, "date": "2005-09-14", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "==== 66290 ====; see attached schedule; split across three cost centres; split across three cost centres; enligt avtal; voir le détail en annexe; voir le détail en annexe", "void": false, "amount": "-589.33"}
+{"entry": 224, "date": "2005-09-14", "account": "Aufwand:Büro:Porto", "currency": "EUR", "memo": "527785277852778", "void": false, "amount": "3121.20"}
+{"entry": 225, "date": "2005-09-14", "account": "Charges:Déplacements:Hôtel", "currency": "KWD", "memo": "“Rush” order 96963", "void": false, "amount": "-487428.580"}
+{"entry": 226, "date": "2005-09-16", "account": "Expenses:Office:Rent", "currency": "KWD", "memo": "", "void": false, "amount": "389541.758"}
+{"entry": 227, "date": "2005-09-18", "account": "Erlöse:Inland", "currency": "EUR", "memo": "", "void": false, "amount": "2624.62"}
+{"entry": 228, "date": "2005-09-21", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "", "void": false, "amount": "1501.15"}
+{"entry": 229, "date": "2005-09-23", "account": "Erlöse:Inland", "currency": "EUR", "memo": "Café Nero 90587", "void": false, "amount": "-429.72"}
+{"entry": 230, "date": "2005-09-26", "account": "Equity:Retained", "currency": "EUR", "memo": "Rechnung Nr. 80514; see attached schedule; see attached schedule; gemäß Rahmenvertrag; approved by the regional controller; reversal of prior accrual; enligt avtal; samkvæmt samningi", "void": false, "amount": "194508.41"}
+{"entry": 231, "date": "2005-10-01", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "Œuvre sociale 44634", "void": false, "amount": "89658.38"}
+{"entry": 232, "date": "2005-10-01", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "Corrected", "void": false, "amount": "509384.72"}
+{"entry": 233, "date": "2005-10-06", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "Stationery ----", "void": false, "amount": "2439.48"}
+{"entry": 234, "date": "2005-10-09", "account": "Charges:Réceptions", "currency": "EUR", "memo": "", "void": false, "amount": "3201.54"}
+{"entry": 235, "date": "2005-10-10", "account": "Gjöld:Laun", "currency": "GBP", "memo": "éééééééééééééééééééééééééééééé 69963", "void": false, "amount": "-847210.03"}
+{"entry": 236, "date": "2005-10-10", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "Überweisung 43315", "void": false, "amount": "536522131624"}
+{"entry": 237, "date": "2005-10-12", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "", "void": false, "amount": "3776.11"}
+{"entry": 238, "date": "2005-10-12", "account": "経費:交通費", "currency": "GBP", "memo": "abababababab 36253", "void": false, "amount": "3695.45"}
+{"entry": 239, "date": "2005-10-16", "account": "Försäljning:Sverige", "currency": "GBP", "memo": "Reçu n° 50767", "void": false, "amount": "4621.90"}
+{"entry": 240, "date": "2005-10-16", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "", "void": false, "amount": "-4000750112.08"}
+{"entry": 241, "date": "2005-10-17", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "交通費 50950", "void": false, "amount": "-2685539952.97"}
+{"entry": 242, "date": "2005-10-20", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "Corrected", "void": false, "amount": "2365.23"}
+{"entry": 243, "date": "2005-10-25", "account": "Aufwand:Büro:Miete", "currency": "GBP", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 244, "date": "2005-10-25", "account": "Expenses:Payroll:Benefits", "currency": "GBP", "memo": "Batch 2005-10: 37847", "void": false, "amount": "-466620.43"}
+{"entry": 245, "date": "2005-10-30", "account": "Assets:Bank:Operating", "currency": "JPY", "memo": "Porto & Gebühren", "void": false, "amount": "-705037"}
+{"entry": 246, "date": "2005-11-03", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "", "void": true, "amount": "4597"}
+{"entry": 247, "date": "2005-11-07", "account": "Liabilities:Tax:VAT", "currency": "JPY", "memo": "", "void": false, "amount": "2256"}
+{"entry": 248, "date": "2005-11-09", "account": "Kostnader:Resor", "currency": "EUR", "memo": "注文:97877:確定", "void": false, "amount": "-625875.22"}
+{"entry": 249, "date": "2005-11-10", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "Standing order 56069; samkvæmt samningi; voir le détail en annexe; según contrato marco; voir le détail en annexe; gemäß Rahmenvertrag; gemäß Rahmenvertrag; reversal of prior accrual", "void": false, "amount": "-170037.64"}
+{"entry": 250, "date": "2005-11-12", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "Nómina 2005-11; voir le détail en annexe; see attached schedule; split across three cost centres; approved by the regional controller; gemäß Rahmenvertrag; voir le détail en annexe", "void": false, "amount": "3982.74"}
+{"entry": 251, "date": "2005-10-23", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "éééééééééééééééééééééééééééééé 16669", "void": false, "amount": "-875.822"}
+{"entry": 252, "date": "2005-11-16", "account": "売上:海外", "currency": "JPY", "memo": "", "void": false, "amount": "3724"}
+{"entry": 253, "date": "2005-11-16", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "", "void": false, "amount": "166074"}
+{"entry": 254, "date": "2005-11-19", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "Stationery ----", "void": false, "amount": "2875"}
+{"entry": 255, "date": "2005-11-23", "account": "経費:交際費", "currency": "JPY", "memo": "Zinsen Q4/05", "void": false, "amount": "373713"}
+{"entry": 256, "date": "2005-11-26", "account": "Aufwand:Büro:Bedarf", "currency": "JPY", "memo": "Facture n° 45516; reversal of prior accrual; gemäß Rahmenvertrag; 月末締め翌月払い; voir le détail en annexe; per the agreement signed on site; voir le détail en annexe", "void": false, "amount": "567349"}
+{"entry": 257, "date": "2005-11-26", "account": "Liabilities:Tax:VAT", "currency": "JPY", "memo": "", "void": true, "amount": "4853"}
+{"entry": 258, "date": "2005-11-28", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "", "void": false, "amount": "-603170"}
+{"entry": 259, "date": "2005-11-28", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "Ω≈ç√ 16636 Ω≈ç√", "void": true, "amount": "-3570"}
+{"entry": 260, "date": "2005-12-02", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "Factura nº 43022", "void": false, "amount": "778"}
+{"entry": 261, "date": "2005-12-02", "account": "売上:国内", "currency": "JPY", "memo": "“Rush” order 15453", "void": false, "amount": "-510637"}
+{"entry": 262, "date": "2005-12-07", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "", "void": true, "amount": "277198"}
+{"entry": 263, "date": "2005-12-07", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "", "void": false, "amount": "-3872.03"}
+{"entry": 264, "date": "2005-12-08", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "**** see file 25089 ****", "void": false, "amount": "233.90"}
+{"entry": 265, "date": "2005-12-12", "account": "売上:海外", "currency": "EUR", "memo": "Faktura 93806 – Göteborg", "void": false, "amount": "-1202.12"}
+{"entry": 266, "date": "2005-12-17", "account": "Försäljning:Sverige", "currency": "GBP", "memo": "", "void": false, "amount": "-5524516758.27"}
+{"entry": 267, "date": "2005-12-20", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "Faktura 59217 – Göteborg", "void": false, "amount": "6817110962.22"}
+{"entry": 268, "date": "2005-12-25", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "Chq 90612", "void": false, "amount": "-438.09"}
+{"entry": 269, "date": "2005-12-30", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "€ float top-up", "void": false, "amount": "-638.86"}
+{"entry": 270, "date": "2006-01-01", "account": "Charges:Déplacements:Train", "currency": "GBP", "memo": "", "void": false, "amount": "201331.94"}
+{"entry": 271, "date": "2006-01-06", "account": "Erlöse:Inland", "currency": "GBP", "memo": "315823158231582; enligt avtal; per the agreement signed on site; split across three cost centres; per the agreement signed on site; split across three cost centres; 月末締め翌月払い", "void": false, "amount": "-2375.54"}
+{"entry": 272, "date": "2006-01-07", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "", "void": false, "amount": "853816.56"}
+{"entry": 273, "date": "2006-01-07", "account": "Erlöse:Ausland", "currency": "KWD", "memo": "Déjeuner client 57569; gemäß Rahmenvertrag; includes late-payment interest; see attached schedule; approved by the regional controller; samkvæmt samningi; gemäß Rahmenvertrag; enligt avtal", "void": false, "amount": "897011704.392"}
+{"entry": 274, "date": "2006-01-07", "account": "Assets:Bank:Payroll", "currency": "KWD", "memo": "", "void": false, "amount": "-583731.627"}
+{"entry": 275, "date": "2006-01-07", "account": "経費:交際費", "currency": "KWD", "memo": "", "void": false, "amount": "1335.071"}
+{"entry": 276, "date": "2005-12-26", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "€ float top-up; según contrato marco; split across three cost centres; see attached schedule; enligt avtal; enligt avtal; voir le détail en annexe; voir le détail en annexe", "void": false, "amount": "86494.74"}
+{"entry": 277, "date": "2006-01-11", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "Batch 2006-01: 38918: 38918", "void": false, "amount": "-43823.57"}
+{"entry": 278, "date": "2006-01-15", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "", "void": true, "amount": "-884992"}
+{"entry": 279, "date": "2006-01-19", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "Déjeuner client 95831", "void": false, "amount": "4467"}
+{"entry": 280, "date": "2006-01-20", "account": "売上:海外", "currency": "JPY", "memo": "", "void": true, "amount": "877308"}
+{"entry": 281, "date": "2006-01-21", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "", "void": false, "amount": "463622928005"}
+{"entry": 282, "date": "2006-01-22", "account": "Equity:Retained", "currency": "JPY", "memo": "", "void": true, "amount": "824"}
+{"entry": 283, "date": "2006-01-24", "account": "Kostnader:Resor", "currency": "JPY", "memo": "Petty cash – 01/06", "void": false, "amount": "1212"}
+{"entry": 284, "date": "2006-01-24", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "Petty cash – 01/06", "void": false, "amount": "554005582248"}
+{"entry": 285, "date": "2006-01-25", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "Facture n° 40590", "void": true, "amount": "618893"}
+{"entry": 286, "date": "2006-01-30", "account": "Erlöse:Inland", "currency": "JPY", "memo": "Standing order 80986; reversal of prior accrual; see attached schedule; voir le détail en annexe; según contrato marco; samkvæmt samningi; per the agreement signed on site; según contrato marco", "void": false, "amount": "-4610"}
+{"entry": 287, "date": "2006-02-04", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "", "void": false, "amount": "-2772"}
+{"entry": 288, "date": "2006-01-07", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "請求書 10913", "void": false, "amount": "483014.80"}
+{"entry": 289, "date": "2006-02-05", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "Chq    84626", "void": false, "amount": "8017492648.61"}
+{"entry": 290, "date": "2006-02-08", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Endurgreiðsla 5482", "void": true, "amount": "-249.95"}
+{"entry": 291, "date": "2006-02-08", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "Endurgreiðsla 24973; reversal of prior accrual; split across three cost centres; 月末締め翌月払い; gemäß Rahmenvertrag; enligt avtal; includes late-payment interest; gemäß Rahmenvertrag", "void": false, "amount": "-915.59"}
+{"entry": 292, "date": "2006-02-11", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "Zinsen Q2/06", "void": false, "amount": "-1655"}
+{"entry": 293, "date": "2006-01-27", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "", "void": false, "amount": "4750"}
+{"entry": 294, "date": "2006-02-16", "account": "売上:海外", "currency": "JPY", "memo": "Löhne 02/06", "void": false, "amount": "-2255"}
+{"entry": 295, "date": "2006-02-21", "account": "Kostnader:Resor", "currency": "GBP", "memo": "€ float top-up", "void": false, "amount": "1294.69"}
+{"entry": 296, "date": "2006-02-24", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Œuvre sociale 11695; enligt avtal; 月末締め翌月払い; gemäß Rahmenvertrag; voir le détail en annexe; split across three cost centres; per the agreement signed on site; see attached schedule", "void": false, "amount": "1682.12"}
+{"entry": 297, "date": "2006-02-17", "account": "Revenue:Services", "currency": "GBP", "memo": "", "void": false, "amount": "328203.90"}
+{"entry": 298, "date": "2006-02-28", "account": "Försäljning:Sverige", "currency": "JPY", "memo": "請求書 75611; 月末締め翌月払い; gemäß Rahmenvertrag; per the agreement signed on site; 月末締め翌月払い; per the agreement signed on site; approved by the regional controller", "void": false, "amount": "1604"}
+{"entry": 299, "date": "2006-02-13", "account": "Expenses:Office:Rent", "currency": "JPY", "memo": "**** see file 42700 ****; split across three cost centres; reversal of prior accrual; includes late-payment interest; voir le détail en annexe; voir le détail en annexe", "void": false, "amount": "3056"}
+{"entry": 300, "date": "2006-02-28", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "Überweisung 43624", "void": true, "amount": "1368"}
+{"entry": 301, "date": "2006-03-03", "account": "Ventas:España:Málaga", "currency": "GBP", "memo": "Café Nero 53608", "void": false, "amount": "1784.57"}
+{"entry": 302, "date": "2006-03-08", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "Chq    2751; includes late-payment interest; gemäß Rahmenvertrag; per the agreement signed on site; gemäß Rahmenvertrag; enligt avtal; approved by the regional controller; see attached schedule", "void": false, "amount": "4430.43"}
+{"entry": 303, "date": "2006-03-12", "account": "Assets:Receivables", "currency": "GBP", "memo": "", "void": false, "amount": "-1492.08"}
+{"entry": 304, "date": "2006-03-15", "account": "Ventas:España:Madrid", "currency": "KWD", "memo": "Löhne 04/09", "void": false, "amount": "2751.182"}
+{"entry": 305, "date": "2006-03-18", "account": "Liabilities:Tax:VAT", "currency": "KWD", "memo": "Chq    73500", "void": false, "amount": "-4934.117"}
+{"entry": 306, "date": "2006-03-22", "account": "Tekjur:Sala:Ísland", "currency": "KWD", "memo": "150651506515065", "void": true, "amount": "851033.112"}
+{"entry": 307, "date": "2006-03-25", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "", "void": false, "amount": "3042"}
+{"entry": 308, "date": "2006-03-30", "account": "経費:交際費", "currency": "EUR", "memo": "Inv 66745", "void": false, "amount": "3220.78"}
+{"entry": 309, "date": "2006-04-01", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "Nómina 2006-04; gemäß Rahmenvertrag; reversal of prior accrual; 月末締め翌月払い; split across three cost centres; según contrato marco; split across three cost centres", "void": false, "amount": "585599.75"}
+{"entry": 310, "date": "2006-04-03", "account": "経費:交際費", "currency": "EUR", "memo": "", "void": false, "amount": "-1738.98"}
+{"entry": 311, "date": "2006-04-06", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "", "void": false, "amount": "2998.68"}
+{"entry": 312, "date": "2006-04-08", "account": "Erlöse:Ausland", "currency": "EUR", "memo": "請求書 42399", "void": false, "amount": "-3015.67"}
+{"entry": 313, "date": "2006-04-12", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "**** see file 79076 ****", "void": true, "amount": "-1850.58"}
+{"entry": 314, "date": "2006-04-17", "account": "Expenses:Travel:Air", "currency": "KWD", "memo": "Ω≈ç√ 11726 Ω≈ç√", "void": false, "amount": "4377.365"}
+{"entry": 315, "date": "2006-04-17", "account": "経費:交通費", "currency": "KWD", "memo": "日本日本日本 43972", "void": false, "amount": "-339032920.862"}
+{"entry": 316, "date": "2006-04-17", "account": "Charges:Réceptions", "currency": "KWD", "memo": "Endurgreiðsla 22857; split across three cost centres; split across three cost centres; includes late-payment interest; split across three cost centres; split across three cost centres", "void": false, "amount": "-3867.018"}
+{"entry": 317, "date": "2006-04-21", "account": "Erlöse:Inland", "currency": "KWD", "memo": "", "void": false, "amount": "3830.450"}
+{"entry": 318, "date": "2006-04-21", "account": "Aufwand:Löhne", "currency": "KWD", "memo": "Réglé, réglé, réglé 34349", "void": false, "amount": "0.000"}
+{"entry": 319, "date": "2006-04-23", "account": "Expenses:Office:Rent", "currency": "KWD", "memo": "", "void": false, "amount": "3196.341"}
+{"entry": 320, "date": "2006-04-23", "account": "Aufwand:Büro:Bedarf", "currency": "KWD", "memo": "", "void": false, "amount": "-748783.481"}
+{"entry": 321, "date": "2006-04-23", "account": "Revenue:Sales:EU", "currency": "KWD", "memo": "Adj.......93093", "void": true, "amount": "3884.131"}
+{"entry": 322, "date": "2006-04-27", "account": "Tekjur:Sala:Ísland", "currency": "KWD", "memo": "交通費 29744", "void": false, "amount": "328808.078"}
+{"entry": 323, "date": "2006-04-29", "account": "Revenue:Sales:UK", "currency": "KWD", "memo": "", "void": false, "amount": "538698.496"}
+{"entry": 324, "date": "2006-04-29", "account": "Revenue:Sales:UK", "currency": "KWD", "memo": "     ", "void": false, "amount": "2126.229"}
+{"entry": 325, "date": "2006-04-29", "account": "Revenue:Sales:UK", "currency": "KWD", "memo": "Opening      balance   b/f", "void": true, "amount": "-1925.421"}
+{"entry": 326, "date": "2006-04-29", "account": "Revenue:Sales:UK", "currency": "KWD", "memo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "void": true, "amount": "-2184.755"}
+{"entry": 327, "date": "2006-04-29", "account": "Revenue:Sales:UK", "currency": "KWD", "memo": "------------ 400", "void": false, "amount": "552801.228"}
+{"entry": 328, "date": "2006-04-30", "account": "Equity:Retained", "currency": "KWD", "memo": "", "void": true, "amount": "2612.948"}
+{"entry": 329, "date": "2006-05-02", "account": "Aufwand:Büro:Bedarf", "currency": "KWD", "memo": "Bank chgs   01/07; reversal of prior accrual; per the agreement signed on site; includes late-payment interest; enligt avtal; 月末締め翌月払い; approved by the regional controller", "void": false, "amount": "-391.676"}
+{"entry": 330, "date": "2006-05-05", "account": "Charges:Déplacements:Hôtel", "currency": "KWD", "memo": "", "void": false, "amount": "-174847.888"}
+{"entry": 331, "date": "2006-05-09", "account": "Revenue:Sales:UK", "currency": "KWD", "memo": "交通費 56710", "void": false, "amount": "652298.864"}
+{"entry": 332, "date": "2006-05-14", "account": "Aufwand:Büro:Miete", "currency": "GBP", "memo": "", "void": false, "amount": "-534484.12"}
+{"entry": 333, "date": "2006-05-15", "account": "経費:交際費", "currency": "GBP", "memo": "Rückerstattung 52610", "void": false, "amount": "-255471.67"}
+{"entry": 334, "date": "2006-05-15", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "Facture n° 81206", "void": false, "amount": "-999.22"}
+{"entry": 335, "date": "2006-05-19", "account": "Kostnader:Resor", "currency": "GBP", "memo": "Facture n° 59292", "void": false, "amount": "613760.59"}
+{"entry": 336, "date": "2006-05-20", "account": "Ventas:España:Madrid", "currency": "KWD", "memo": "Rückerstattung 47231", "void": false, "amount": "3727.348"}
+{"entry": 337, "date": "2006-05-20", "account": "経費:交際費", "currency": "KWD", "memo": "Batch 2006-05: 49696: 49696", "void": false, "amount": "2814.966"}
+{"entry": 338, "date": "2006-05-25", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "請求書 55833", "void": false, "amount": "-826113"}
+{"entry": 339, "date": "2006-05-28", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "Factura nº 9994", "void": false, "amount": "-2711"}
+{"entry": 340, "date": "2006-05-30", "account": "Charges:Réceptions", "currency": "EUR", "memo": "Transfer ------ 16835", "void": false, "amount": "-625961.35"}
+{"entry": 341, "date": "2006-05-31", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "Ref    12520    ok", "void": false, "amount": "-4505.77"}
+{"entry": 342, "date": "2006-05-31", "account": "Liabilities:Payables", "currency": "GBP", "memo": "Rückerstattung 41457; see attached schedule; gemäß Rahmenvertrag; samkvæmt samningi; samkvæmt samningi; reversal of prior accrual; per the agreement signed on site; see attached schedule", "void": false, "amount": "-95.82"}
+{"entry": 343, "date": "2006-06-05", "account": "Kostnader:Resor", "currency": "GBP", "memo": "", "void": false, "amount": "-8227976824.22"}
+{"entry": 344, "date": "2006-06-05", "account": "経費:交通費", "currency": "EUR", "memo": "Übertrag ……… 2006-06", "void": false, "amount": "-370763.42"}
+{"entry": 345, "date": "2006-06-06", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "", "void": false, "amount": "-3129.66"}
+{"entry": 346, "date": "2006-06-06", "account": "Kostnader:Resor", "currency": "GBP", "memo": "Factura nº 47480", "void": false, "amount": "0.00"}
+{"entry": 347, "date": "2006-06-10", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "Factura nº 16101", "void": false, "amount": "2891.14"}
+{"entry": 348, "date": "2006-06-15", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "==== 39723 ====; see attached schedule; approved by the regional controller; enligt avtal; includes late-payment interest; 月末締め翌月払い; approved by the regional controller", "void": false, "amount": "2205.18"}
+{"entry": 349, "date": "2006-06-15", "account": "Kostnader:Resor", "currency": "JPY", "memo": "Petty cash – 06/06", "void": false, "amount": "3650"}
+{"entry": 350, "date": "2006-06-16", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "Inv   11589   paid", "void": false, "amount": "300386"}
+{"entry": 351, "date": "2006-06-18", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "Faktura 3328 – Göteborg; split across three cost centres; 月末締め翌月払い; 月末締め翌月払い; see attached schedule; 月末締め翌月払い; includes late-payment interest", "void": true, "amount": "15"}
+{"entry": 352, "date": "2006-06-20", "account": "Assets:Bank:Operating", "currency": "KWD", "memo": "BACS 80891", "void": false, "amount": "294214.304"}
+{"entry": 353, "date": "2006-06-22", "account": "Expenses:Travel:Air", "currency": "KWD", "memo": "abababababab 54205", "void": false, "amount": "-697171414.710"}
+{"entry": 354, "date": "2006-06-22", "account": "Assets:Bank:Payroll", "currency": "KWD", "memo": "Übertrag 2008-11", "void": false, "amount": "358608.249"}
+{"entry": 355, "date": "2006-06-26", "account": "Gjöld:Laun", "currency": "KWD", "memo": "", "void": true, "amount": "-1015.067"}
+{"entry": 356, "date": "2006-06-26", "account": "Assets:Receivables", "currency": "KWD", "memo": "", "void": false, "amount": "-273555.478"}
+{"entry": 357, "date": "2006-06-15", "account": "Ventas:España:Málaga", "currency": "KWD", "memo": "“Rush” order 86782; 月末締め翌月払い; 月末締め翌月払い; reversal of prior accrual; reversal of prior accrual; según contrato marco; voir le détail en annexe", "void": false, "amount": "783725.239"}
+{"entry": 358, "date": "2006-06-26", "account": "Equity:Retained", "currency": "KWD", "memo": "abababababab 29036", "void": false, "amount": "-512.941"}
+{"entry": 359, "date": "2006-06-29", "account": "Assets:Receivables", "currency": "GBP", "memo": "Chq 94044", "void": false, "amount": "-239068.40"}
+{"entry": 360, "date": "2006-07-03", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Reikningur 94214", "void": false, "amount": "4034.27"}
+{"entry": 361, "date": "2006-07-08", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "", "void": false, "amount": "2810.42"}
+{"entry": 362, "date": "2006-07-08", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "Überweisung 29982; gemäß Rahmenvertrag; includes late-payment interest; see attached schedule; approved by the regional controller; includes late-payment interest", "void": false, "amount": "309643.948"}
+{"entry": 363, "date": "2006-07-11", "account": "Erlöse:Inland", "currency": "KWD", "memo": "Payment – ref 16457; reversal of prior accrual; según contrato marco; see attached schedule; per the agreement signed on site; según contrato marco; see attached schedule; samkvæmt samningi", "void": false, "amount": "-3211.260"}
+{"entry": 364, "date": "2006-07-15", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "Corrected", "void": false, "amount": "725420899271"}
+{"entry": 365, "date": "2006-07-16", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "26480 ........ 2006-07", "void": false, "amount": "-1805"}
+{"entry": 366, "date": "2006-07-16", "account": "Expenses:Payroll:Benefits", "currency": "KWD", "memo": "Déjeuner client 62012", "void": false, "amount": "0.000"}
+{"entry": 367, "date": "2006-06-09", "account": "Expenses:Travel:Air", "currency": "KWD", "memo": "", "void": false, "amount": "-780.599"}
+{"entry": 368, "date": "2006-07-10", "account": "経費:交際費", "currency": "KWD", "memo": "Réf : 70269", "void": false, "amount": "-71472.256"}
+{"entry": 369, "date": "2006-07-18", "account": "Liabilities:Tax:VAT", "currency": "KWD", "memo": "Frais — 61400 — réglé", "void": false, "amount": "1666.478"}
+{"entry": 370, "date": "2006-07-23", "account": "Liabilities:Tax:VAT", "currency": "KWD", "memo": "", "void": false, "amount": "4585.820"}
+{"entry": 371, "date": "2006-07-24", "account": "Liabilities:Tax:Payroll", "currency": "KWD", "memo": "Petty cash – 07/06", "void": false, "amount": "271773716.285"}
+{"entry": 372, "date": "2006-07-27", "account": "Kostnader:Resor", "currency": "KWD", "memo": "Inv   62467   paid", "void": false, "amount": "3649.555"}
+{"entry": 373, "date": "2006-08-01", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "", "void": false, "amount": "3230.18"}
+{"entry": 374, "date": "2006-08-01", "account": "Kostnader:Resor", "currency": "JPY", "memo": "", "void": false, "amount": "-687013"}
+{"entry": 375, "date": "2006-08-03", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "Batch 2006-08: 87081: 87081", "void": false, "amount": "445605870073"}
+{"entry": 376, "date": "2006-08-08", "account": "Charges:Déplacements:Train", "currency": "JPY", "memo": "Reçu n° 26591; según contrato marco; enligt avtal; reversal of prior accrual; enligt avtal; see attached schedule; 月末締め翌月払い; samkvæmt samningi; reversal of prior accrual", "void": true, "amount": "283014"}
+{"entry": 377, "date": "2006-08-10", "account": "経費:交際費", "currency": "JPY", "memo": "Porto & Gebühren", "void": false, "amount": "778079"}
+{"entry": 378, "date": "2006-07-23", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "Übertrag ——— 13281", "void": false, "amount": "-2122.90"}
+{"entry": 379, "date": "2006-08-10", "account": "Aufwand:Büro:Bedarf", "currency": "GBP", "memo": "", "void": false, "amount": "108733.10"}
+{"entry": 380, "date": "2006-08-14", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "Payment – ref 71060", "void": false, "amount": "-67.44"}
+{"entry": 381, "date": "2006-08-16", "account": "売上:海外", "currency": "EUR", "memo": "", "void": false, "amount": "-1543.79"}
+{"entry": 382, "date": "2006-07-27", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "", "void": false, "amount": "-1066.85"}
+{"entry": 383, "date": "2006-08-18", "account": "Aufwand:Löhne", "currency": "EUR", "memo": "BACS 39074", "void": false, "amount": "46.11"}
+{"entry": 384, "date": "2006-08-21", "account": "Assets:Receivables", "currency": "EUR", "memo": "Endurgreiðsla 11583", "void": false, "amount": "4033.00"}
+{"entry": 385, "date": "2006-08-21", "account": "Equity:Retained", "currency": "EUR", "memo": "Übertrag ——— 22774; según contrato marco; gemäß Rahmenvertrag; según contrato marco; split across three cost centres; gemäß Rahmenvertrag; approved by the regional controller", "void": false, "amount": "3405.46"}
+{"entry": 386, "date": "2006-08-21", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "Faktura 91184 – Göteborg", "void": false, "amount": "3354.78"}
+{"entry": 387, "date": "2006-08-24", "account": "Aufwand:Löhne", "currency": "EUR", "memo": "Reçu n° 92623", "void": false, "amount": "-233217.33"}
+{"entry": 388, "date": "2006-08-29", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "abababababab 84215", "void": false, "amount": "4852.83"}
+{"entry": 389, "date": "2006-09-01", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "交際費 85358", "void": false, "amount": "149855.74"}
+{"entry": 390, "date": "2006-09-04", "account": "Kostnader:Resor", "currency": "EUR", "memo": "Zinsen Q3/06", "void": true, "amount": "-175.06"}
+{"entry": 391, "date": "2006-08-24", "account": "Equity:Retained", "currency": "KWD", "memo": "", "void": true, "amount": "962.148"}
+{"entry": 392, "date": "2006-09-04", "account": "経費:交際費", "currency": "GBP", "memo": "", "void": false, "amount": "-4194.93"}
+{"entry": 393, "date": "2006-09-06", "account": "Expenses:Payroll:Salaries", "currency": "KWD", "memo": "", "void": false, "amount": "-2478.250"}
+{"entry": 394, "date": "2006-09-06", "account": "Liabilities:Payables", "currency": "KWD", "memo": "", "void": false, "amount": "-3125.099"}
+{"entry": 395, "date": "2006-09-06", "account": "Erlöse:Inland", "currency": "GBP", "memo": "", "void": false, "amount": "-2331.33"}
+{"entry": 396, "date": "2006-09-06", "account": "Liabilities:Payables", "currency": "GBP", "memo": "**** see file 22361 ****", "void": false, "amount": "-3443.77"}
+{"entry": 397, "date": "2006-09-10", "account": "Gjöld:Laun", "currency": "KWD", "memo": "Factura nº 55761", "void": false, "amount": "-2261.310"}
+{"entry": 398, "date": "2006-09-11", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "Réglé, réglé, réglé 58788", "void": false, "amount": "-767661.14"}
+{"entry": 399, "date": "2006-09-12", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "Löhne 09/06", "void": false, "amount": "446347.08"}
+{"entry": 400, "date": "2006-09-16", "account": "Equity:Retained", "currency": "EUR", "memo": "Standing order 45224", "void": false, "amount": "-541634.44"}
+{"entry": 401, "date": "2006-09-19", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "“Rush” order 94865", "void": false, "amount": "6281110281.99"}
+{"entry": 402, "date": "2006-09-20", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "", "void": false, "amount": "3917"}
+{"entry": 403, "date": "2006-09-22", "account": "Expenses:Travel:Rail", "currency": "KWD", "memo": "", "void": false, "amount": "-118888.706"}
+{"entry": 404, "date": "2006-09-22", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "交通費 64931", "void": false, "amount": "-529833.005"}
+{"entry": 405, "date": "2006-09-24", "account": "Assets:Receivables", "currency": "KWD", "memo": "Übertrag ——— 19259", "void": false, "amount": "4593.211"}
+{"entry": 406, "date": "2006-09-26", "account": "Erlöse:Inland", "currency": "KWD", "memo": "Frais d’agence 50464", "void": false, "amount": "218580309.034"}
+{"entry": 407, "date": "2006-09-27", "account": "Expenses:Payroll:Benefits", "currency": "KWD", "memo": "Übertrag 2006-09", "void": false, "amount": "-492495.793"}
+{"entry": 408, "date": "2006-09-09", "account": "経費:交通費", "currency": "KWD", "memo": "Facture n° 74175", "void": false, "amount": "4689.517"}
+{"entry": 409, "date": "2006-09-28", "account": "経費:交際費", "currency": "KWD", "memo": "", "void": false, "amount": "354129.197"}
+{"entry": 410, "date": "2006-09-28", "account": "経費:交際費", "currency": "JPY", "memo": "Stationery ----", "void": false, "amount": "-454953859635"}
+{"entry": 411, "date": "2006-09-28", "account": "経費:交際費", "currency": "GBP", "memo": "Stationery --------------------", "void": false, "amount": "4569.35"}
+{"entry": 412, "date": "2006-10-01", "account": "Kostnader:Resor", "currency": "JPY", "memo": "交際費 11277", "void": false, "amount": "-1581"}
+{"entry": 413, "date": "2006-10-02", "account": "Kostnader:Resor", "currency": "EUR", "memo": "Dîner client 48374", "void": false, "amount": "1883.96"}
+{"entry": 414, "date": "2006-10-02", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "", "void": false, "amount": "3015.73"}
+{"entry": 415, "date": "2006-10-05", "account": "Aufwand:Löhne", "currency": "KWD", "memo": "日本日本日本 51657", "void": false, "amount": "222369.083"}
+{"entry": 416, "date": "2006-10-08", "account": "売上:海外", "currency": "KWD", "memo": "Reçu n° 79197; approved by the regional controller; voir le détail en annexe; split across three cost centres; approved by the regional controller; includes late-payment interest", "void": false, "amount": "9778231022286.480"}
+{"entry": 417, "date": "2006-10-10", "account": "Aufwand:Büro:Bedarf", "currency": "KWD", "memo": "", "void": false, "amount": "-518925179.385"}
+{"entry": 418, "date": "2006-09-19", "account": "Assets:Bank:Payroll", "currency": "KWD", "memo": "595735957359573; reversal of prior accrual; approved by the regional controller; samkvæmt samningi; split across three cost centres; per the agreement signed on site; see attached schedule", "void": false, "amount": "-517987.102"}
+{"entry": 419, "date": "2006-10-15", "account": "Tekjur:Sala:Ísland", "currency": "KWD", "memo": "Zinsen Q4/06", "void": false, "amount": "3589.449"}
+{"entry": 420, "date": "2006-10-19", "account": "Aufwand:Büro:Bedarf", "currency": "KWD", "memo": "", "void": false, "amount": "0.000"}
+{"entry": 421, "date": "2006-10-24", "account": "Expenses:Payroll:Benefits", "currency": "KWD", "memo": "€ float top-up", "void": false, "amount": "4401.202"}
+{"entry": 422, "date": "2006-10-28", "account": "Liabilities:Payables", "currency": "KWD", "memo": "Bank chgs   10/06", "void": false, "amount": "858853.200"}
+{"entry": 423, "date": "2006-10-30", "account": "Liabilities:Payables", "currency": "EUR", "memo": "Café Nero 47137; includes late-payment interest; 月末締め翌月払い; voir le détail en annexe; see attached schedule; approved by the regional controller; 月末締め翌月払い", "void": false, "amount": "556.47"}
+{"entry": 424, "date": "2006-11-01", "account": "Assets:Receivables", "currency": "EUR", "memo": "", "void": false, "amount": "-2666.96"}
+{"entry": 425, "date": "2006-11-06", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Rechnung Nr. 76085", "void": false, "amount": "-4740"}
+{"entry": 426, "date": "2006-11-08", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "Rechnung Nr. 87626", "void": false, "amount": "468"}
+{"entry": 427, "date": "2006-11-09", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "Zinsen Q4/06", "void": false, "amount": "-546041"}
+{"entry": 428, "date": "2006-11-09", "account": "売上:海外", "currency": "JPY", "memo": "Ref    61534    ok", "void": false, "amount": "585495"}
+{"entry": 429, "date": "2006-11-14", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "“Rush” order 62163", "void": false, "amount": "214229633600"}
+{"entry": 430, "date": "2006-11-19", "account": "売上:国内", "currency": "JPY", "memo": "Übertrag ……… 2006-11; enligt avtal; gemäß Rahmenvertrag; see attached schedule; approved by the regional controller; per the agreement signed on site; reversal of prior accrual", "void": false, "amount": "-863710"}
+{"entry": 431, "date": "2006-11-19", "account": "Charges:Réceptions", "currency": "GBP", "memo": "715447154471544", "void": false, "amount": "3286.31"}
+{"entry": 432, "date": "2006-11-21", "account": "Expenses:Office:Rent", "currency": "JPY", "memo": "éééééééééééééééééééééééééééééé 67994", "void": false, "amount": "-371638"}
+{"entry": 433, "date": "2006-11-22", "account": "Assets:Receivables", "currency": "JPY", "memo": "==============================", "void": false, "amount": "3765"}
+{"entry": 434, "date": "2006-11-22", "account": "Equity:Retained", "currency": "JPY", "memo": "", "void": false, "amount": "-320984"}
+{"entry": 435, "date": "2006-11-22", "account": "Equity:Retained", "currency": "JPY", "memo": "", "void": false, "amount": "-2608"}
+{"entry": 436, "date": "2006-11-27", "account": "売上:海外", "currency": "JPY", "memo": "", "void": false, "amount": "480"}
+{"entry": 437, "date": "2006-11-29", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "", "void": true, "amount": "4362"}
+{"entry": 438, "date": "2006-12-04", "account": "Expenses:Office:Rent", "currency": "JPY", "memo": "", "void": false, "amount": "-2441"}
+{"entry": 439, "date": "2006-12-09", "account": "Charges:Réceptions", "currency": "EUR", "memo": "", "void": false, "amount": "3688698451.11"}
+{"entry": 440, "date": "2006-12-11", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "Batch 2006-12: 32596", "void": false, "amount": "339123.75"}
+{"entry": 441, "date": "2006-12-08", "account": "売上:国内", "currency": "GBP", "memo": "", "void": false, "amount": "3442.86"}
+{"entry": 442, "date": "2006-11-25", "account": "Tekjur:Sala:Ísland", "currency": "GBP", "memo": "", "void": false, "amount": "1563898428.88"}
+{"entry": 443, "date": "2006-12-14", "account": "Charges:Déplacements:Train", "currency": "GBP", "memo": "Ref    69152    ok", "void": false, "amount": "2789.84"}
+{"entry": 444, "date": "2006-12-17", "account": "Ventas:España:Málaga", "currency": "GBP", "memo": "418654186541865", "void": false, "amount": "2177.75"}
+{"entry": 445, "date": "2006-12-22", "account": "Kostnader:Resor", "currency": "GBP", "memo": "==============================", "void": false, "amount": "2617.60"}
+{"entry": 446, "date": "2006-12-27", "account": "経費:交際費", "currency": "GBP", "memo": "Zinsen Q4/06", "void": false, "amount": "301184.17"}
+{"entry": 447, "date": "2006-12-29", "account": "Charges:Déplacements:Train", "currency": "GBP", "memo": "Übertrag ……… 2009-07; reversal of prior accrual; see attached schedule; see attached schedule; reversal of prior accrual; reversal of prior accrual; gemäß Rahmenvertrag; gemäß Rahmenvertrag", "void": false, "amount": "-688511.18"}
+{"entry": 448, "date": "2006-12-29", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "Endurgreiðsla 63810", "void": false, "amount": "-63780.48"}
+{"entry": 449, "date": "2007-01-02", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "", "void": false, "amount": "2405.57"}
+{"entry": 450, "date": "2007-01-04", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "Inv   80508   paid", "void": false, "amount": "34.93"}
+{"entry": 451, "date": "2007-01-08", "account": "経費:交通費", "currency": "EUR", "memo": "“Rush” order 75099", "void": false, "amount": "-43213.64"}
+{"entry": 452, "date": "2007-01-10", "account": "経費:交際費", "currency": "EUR", "memo": "ÄÖÜ ÄÖÜ ÄÖÜ 6913", "void": false, "amount": "-4076.97"}
+{"entry": 453, "date": "2007-01-14", "account": "経費:交通費", "currency": "EUR", "memo": "Übertrag ——— 44816", "void": false, "amount": "532350.91"}
+{"entry": 454, "date": "2007-01-14", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "éééééééééééééééééééééééééééééé 38057", "void": false, "amount": "682388.62"}
+{"entry": 455, "date": "2007-01-15", "account": "Aufwand:Löhne", "currency": "EUR", "memo": "Rückerstattung 78148; see attached schedule; samkvæmt samningi; see attached schedule; per the agreement signed on site; enligt avtal; enligt avtal; per the agreement signed on site", "void": false, "amount": "652425.85"}
+{"entry": 456, "date": "2007-01-16", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "", "void": false, "amount": "4389.25"}
+{"entry": 457, "date": "2007-01-16", "account": "Försäljning:Sverige", "currency": "EUR", "memo": "Frais de réception — séminaire 54208", "void": false, "amount": "572853.66"}
+{"entry": 458, "date": "2007-01-16", "account": "Kostnader:Resor", "currency": "EUR", "memo": "", "void": false, "amount": "1871.58"}
+{"entry": 459, "date": "2007-01-17", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 460, "date": "2007-01-18", "account": "Kostnader:Resor", "currency": "EUR", "memo": "€ float top-up", "void": false, "amount": "-4158.65"}
+{"entry": 461, "date": "2007-01-06", "account": "Charges:Réceptions", "currency": "EUR", "memo": "Reçu n° 41300", "void": false, "amount": "-4272.91"}
+{"entry": 462, "date": "2007-01-19", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "Porto & Gebühren", "void": false, "amount": "3695"}
+{"entry": 463, "date": "2007-01-21", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "Reçu n° 55994", "void": false, "amount": "-4193"}
+{"entry": 464, "date": "2007-01-25", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "", "void": false, "amount": "645"}
+{"entry": 465, "date": "2007-01-25", "account": "経費:交際費", "currency": "JPY", "memo": "", "void": false, "amount": "156554"}
+{"entry": 466, "date": "2007-01-25", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "", "void": false, "amount": "8306033168.37"}
+{"entry": 467, "date": "2007-01-26", "account": "経費:交際費", "currency": "GBP", "memo": "Réf : 15992", "void": false, "amount": "1946.83"}
+{"entry": 468, "date": "2007-01-26", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "Rechnung Nr. 21100", "void": false, "amount": "4743.29"}
+{"entry": 469, "date": "2007-01-31", "account": "Expenses:Travel:Air", "currency": "GBP", "memo": "Rechnung Nr. 44744", "void": false, "amount": "5224817057.34"}
+{"entry": 470, "date": "2007-01-31", "account": "Kostnader:Resor", "currency": "GBP", "memo": "", "void": false, "amount": "-3324.95"}
+{"entry": 471, "date": "2007-01-31", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "", "void": false, "amount": "-1182.44"}
+{"entry": 472, "date": "2007-01-31", "account": "Aufwand:Büro:Bedarf", "currency": "GBP", "memo": "", "void": false, "amount": "-727887.42"}
+{"entry": 473, "date": "2007-01-21", "account": "Gjöld:Laun", "currency": "GBP", "memo": "Frais de réception — séminaire 59295; 月末締め翌月払い; voir le détail en annexe; samkvæmt samningi; voir le détail en annexe; reversal of prior accrual; gemäß Rahmenvertrag", "void": false, "amount": "4379.05"}
+{"entry": 474, "date": "2007-02-04", "account": "Liabilities:Payables", "currency": "JPY", "memo": "Réf : 99158", "void": false, "amount": "119"}
+{"entry": 475, "date": "2007-02-06", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "", "void": false, "amount": "-4834"}
+{"entry": 476, "date": "2006-12-29", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "Dîner client 66335", "void": false, "amount": "-255"}
+{"entry": 477, "date": "2007-02-07", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "", "void": true, "amount": "693"}
+{"entry": 478, "date": "2007-02-10", "account": "Assets:Receivables", "currency": "JPY", "memo": "", "void": false, "amount": "161216"}
+{"entry": 479, "date": "2007-02-11", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "Zinsen Q1/07", "void": true, "amount": "20.56"}
+{"entry": 480, "date": "2007-02-16", "account": "売上:海外", "currency": "GBP", "memo": "Batch 2007-02: 21938: 21938", "void": true, "amount": "-2745.10"}
+{"entry": 481, "date": "2007-02-17", "account": "Revenue:Services", "currency": "JPY", "memo": "Rückerstattung 33064", "void": false, "amount": "2908"}
+{"entry": 482, "date": "2007-02-22", "account": "Charges:Réceptions", "currency": "EUR", "memo": "Déjeuner client 21385", "void": false, "amount": "3484.13"}
+{"entry": 483, "date": "2007-02-22", "account": "Erlöse:Inland", "currency": "EUR", "memo": "Chq    65858", "void": false, "amount": "3256.91"}
+{"entry": 484, "date": "2007-02-22", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "", "void": false, "amount": "-90.22"}
+{"entry": 485, "date": "2007-02-24", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "", "void": false, "amount": "-2405.73"}
+{"entry": 486, "date": "2007-02-28", "account": "Aufwand:Büro:Bedarf", "currency": "GBP", "memo": "abababababab 29685", "void": false, "amount": "3448.22"}
+{"entry": 487, "date": "2007-03-01", "account": "Ventas:España:Málaga", "currency": "EUR", "memo": "Reçu n° 20531", "void": false, "amount": "4762.99"}
+{"entry": 488, "date": "2007-03-01", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "Porto & Gebühren", "void": false, "amount": "-1883.988"}
+{"entry": 489, "date": "2007-03-05", "account": "Kostnader:Resor", "currency": "KWD", "memo": "==== 9325 ====", "void": false, "amount": "556.051"}
+{"entry": 490, "date": "2007-03-10", "account": "経費:交通費", "currency": "KWD", "memo": "ÄÖÜ ÄÖÜ ÄÖÜ 42026", "void": false, "amount": "1717.263"}
+{"entry": 491, "date": "2007-03-13", "account": "Revenue:Sales:US", "currency": "KWD", "memo": "", "void": true, "amount": "411971.496"}
+{"entry": 492, "date": "2007-03-18", "account": "経費:交通費", "currency": "GBP", "memo": "Ref    7846    ok", "void": false, "amount": "-3399.20"}
+{"entry": 493, "date": "2007-03-18", "account": "経費:交際費", "currency": "GBP", "memo": "Adj.......91352", "void": false, "amount": "367904.30"}
+{"entry": 494, "date": "2007-03-23", "account": "Revenue:Services", "currency": "GBP", "memo": "Réglé, réglé, réglé 19074", "void": false, "amount": "-4110.63"}
+{"entry": 495, "date": "2007-03-26", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "abababababab 26179", "void": false, "amount": "-1494.08"}
+{"entry": 496, "date": "2007-03-29", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Inv 35241", "void": false, "amount": "532913.68"}
+{"entry": 497, "date": "2007-03-29", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "Transfer ------ 7863", "void": false, "amount": "903.43"}
+{"entry": 498, "date": "2007-03-29", "account": "Erlöse:Inland", "currency": "EUR", "memo": "Frais de réception — séminaire 34122", "void": false, "amount": "-4413.93"}
+{"entry": 499, "date": "2007-04-03", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "", "void": false, "amount": "704.42"}
+{"entry": 500, "date": "2007-04-07", "account": "Charges:Déplacements:Hôtel", "currency": "KWD", "memo": "", "void": false, "amount": "2686.467"}
+{"entry": 501, "date": "2007-04-11", "account": "Revenue:Services", "currency": "KWD", "memo": "Café Nero 30926", "void": false, "amount": "61.550"}
+{"entry": 502, "date": "2007-04-11", "account": "Kostnader:Resor", "currency": "KWD", "memo": "注文:22721:確定", "void": false, "amount": "861638.182"}
+{"entry": 503, "date": "2007-04-14", "account": "Ventas:España:Málaga", "currency": "KWD", "memo": "Porto & Gebühren", "void": false, "amount": "604026.725"}
+{"entry": 504, "date": "2007-04-15", "account": "Expenses:Office:Supplies", "currency": "KWD", "memo": "Œuvre sociale 26541", "void": false, "amount": "-672319.044"}
+{"entry": 505, "date": "2007-04-18", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "Corrected", "void": false, "amount": "-794624"}
+{"entry": 506, "date": "2007-04-20", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "BACS 26764", "void": false, "amount": "2853"}
+{"entry": 507, "date": "2007-04-24", "account": "経費:交通費", "currency": "JPY", "memo": "", "void": false, "amount": "819379"}
+{"entry": 508, "date": "2007-04-13", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "Ω≈ç√ 21829 Ω≈ç√", "void": false, "amount": "-57"}
+{"entry": 509, "date": "2007-04-24", "account": "Aufwand:Löhne", "currency": "JPY", "memo": "", "void": true, "amount": "0"}
+{"entry": 510, "date": "2007-04-25", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "請求書 15109", "void": false, "amount": "-701"}
+{"entry": 511, "date": "2007-04-30", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "Adj.......61587", "void": false, "amount": "4633"}
+{"entry": 512, "date": "2007-04-09", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "==== 65228 ====", "void": false, "amount": "471440"}
+{"entry": 513, "date": "2007-05-02", "account": "売上:国内", "currency": "GBP", "memo": "Faktura 22523 – Göteborg", "void": false, "amount": "0.00"}
+{"entry": 514, "date": "2007-05-02", "account": "Aufwand:Büro:Miete", "currency": "GBP", "memo": "", "void": true, "amount": "-303.25"}
+{"entry": 515, "date": "2007-05-03", "account": "経費:交通費", "currency": "GBP", "memo": "Ω≈ç√ 71484 Ω≈ç√", "void": false, "amount": "46737.34"}
+{"entry": 516, "date": "2007-05-04", "account": "Expenses:Travel:Air", "currency": "GBP", "memo": "Transfer ------ 95550", "void": false, "amount": "-45111.02"}
+{"entry": 517, "date": "2007-05-07", "account": "Gjöld:Laun", "currency": "GBP", "memo": "請求書 24804", "void": false, "amount": "254546.69"}
+{"entry": 518, "date": "2007-05-08", "account": "Liabilities:Payables", "currency": "KWD", "memo": "Facture n° 27403", "void": false, "amount": "-4604.319"}
+{"entry": 519, "date": "2007-04-25", "account": "Ventas:España:Málaga", "currency": "KWD", "memo": "Factura nº 63222; voir le détail en annexe; split across three cost centres; see attached schedule; includes late-payment interest; según contrato marco; includes late-payment interest", "void": false, "amount": "2275.206"}
+{"entry": 520, "date": "2007-05-12", "account": "Ventas:España:Madrid", "currency": "KWD", "memo": "", "void": false, "amount": "-472360.023"}
+{"entry": 521, "date": "2007-05-14", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "", "void": false, "amount": "-2228"}
+{"entry": 522, "date": "2007-05-16", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "Adj.......51211", "void": false, "amount": "-851524174986"}
+{"entry": 523, "date": "2007-05-21", "account": "経費:交通費", "currency": "JPY", "memo": "Reçu n° 62141", "void": false, "amount": "2261"}
+{"entry": 524, "date": "2007-05-21", "account": "経費:交通費", "currency": "GBP", "memo": "", "void": false, "amount": "4898.86"}
+{"entry": 525, "date": "2007-05-21", "account": "Gjöld:Laun", "currency": "GBP", "memo": "Überweisung 36795; según contrato marco; 月末締め翌月払い; 月末締め翌月払い; según contrato marco; approved by the regional controller; samkvæmt samningi; samkvæmt samningi", "void": true, "amount": "308179.52"}
+{"entry": 526, "date": "2007-05-23", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "", "void": false, "amount": "50239.51"}
+{"entry": 527, "date": "2007-05-16", "account": "Charges:Réceptions", "currency": "GBP", "memo": "Chq    5532", "void": false, "amount": "-976.90"}
+{"entry": 528, "date": "2007-05-27", "account": "Ventas:España:Málaga", "currency": "GBP", "memo": "Adj.......20094", "void": false, "amount": "-6148785095.48"}
+{"entry": 529, "date": "2007-06-01", "account": "Aufwand:Löhne", "currency": "EUR", "memo": "==============================", "void": false, "amount": "656681.30"}
+{"entry": 530, "date": "2007-06-06", "account": "Expenses:Payroll:Salaries", "currency": "KWD", "memo": "Frais d’agence 90609", "void": false, "amount": "340.050"}
+{"entry": 531, "date": "2007-06-11", "account": "Expenses:Payroll:Salaries", "currency": "KWD", "memo": "Überweisung 3675; según contrato marco; samkvæmt samningi; see attached schedule; gemäß Rahmenvertrag; includes late-payment interest; includes late-payment interest; 月末締め翌月払い", "void": true, "amount": "-4013.450"}
+{"entry": 532, "date": "2007-06-13", "account": "Expenses:Office:Supplies", "currency": "KWD", "memo": "", "void": false, "amount": "3314.803"}
+{"entry": 533, "date": "2007-06-18", "account": "Expenses:Office:Rent", "currency": "KWD", "memo": "", "void": false, "amount": "-10.759"}
+{"entry": 534, "date": "2007-06-23", "account": "経費:交際費", "currency": "KWD", "memo": "注文:73546:確定; reversal of prior accrual; per the agreement signed on site; 月末締め翌月払い; 月末締め翌月払い; see attached schedule; includes late-payment interest", "void": false, "amount": "-2769.811"}
+{"entry": 535, "date": "2007-06-25", "account": "Revenue:Sales:US", "currency": "KWD", "memo": "924149241492414", "void": false, "amount": "-1195.440"}
+{"entry": 536, "date": "2007-05-31", "account": "Gjöld:Laun", "currency": "KWD", "memo": "", "void": false, "amount": "466496.459"}
+{"entry": 537, "date": "2007-06-11", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "==== 13668 ====; includes late-payment interest; samkvæmt samningi; samkvæmt samningi; per the agreement signed on site; reversal of prior accrual; split across three cost centres", "void": false, "amount": "-619808.99"}
+{"entry": 538, "date": "2007-06-25", "account": "Expenses:Payroll:Benefits", "currency": "GBP", "memo": "Déjeuner client 81245", "void": false, "amount": "668196.25"}
+{"entry": 539, "date": "2007-06-01", "account": "経費:交通費", "currency": "GBP", "memo": "", "void": false, "amount": "360076.94"}
+{"entry": 540, "date": "2007-06-25", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "==============================", "void": false, "amount": "1674.05"}
+{"entry": 541, "date": "2007-06-25", "account": "Gjöld:Laun", "currency": "GBP", "memo": "Café Nero 69144", "void": false, "amount": "3837.81"}
+{"entry": 542, "date": "2007-06-25", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "Reikningur 57568", "void": false, "amount": "2235.21"}
+{"entry": 543, "date": "2007-06-28", "account": "Revenue:Services", "currency": "GBP", "memo": "Chq 22069", "void": true, "amount": "2312.62"}
+{"entry": 544, "date": "2007-07-03", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "", "void": false, "amount": "-3718094796.52"}
+{"entry": 545, "date": "2007-07-05", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Frais de réception — séminaire 42156", "void": false, "amount": "307.87"}
+{"entry": 546, "date": "2007-07-07", "account": "Försäljning:Sverige", "currency": "JPY", "memo": "Frais de réception — séminaire 47983; enligt avtal; includes late-payment interest; voir le détail en annexe; split across three cost centres; según contrato marco; según contrato marco", "void": false, "amount": "2460"}
+{"entry": 547, "date": "2007-07-08", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "Zinsen Q3/07", "void": false, "amount": "901"}
+{"entry": 548, "date": "2007-06-04", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "88857 ........ 2007-06", "void": false, "amount": "-2442"}
+{"entry": 549, "date": "2007-07-13", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "Stationery ----", "void": false, "amount": "2976.39"}
+{"entry": 550, "date": "2007-07-18", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "", "void": false, "amount": "4121957149.55"}
+{"entry": 551, "date": "2007-07-21", "account": "Ventas:España:Málaga", "currency": "GBP", "memo": "“Rush” order 33980", "void": false, "amount": "-2281.29"}
+{"entry": 552, "date": "2007-07-21", "account": "Charges:Déplacements:Hôtel", "currency": "GBP", "memo": "", "void": true, "amount": "-415529.46"}
+{"entry": 553, "date": "2007-07-22", "account": "Assets:Receivables", "currency": "GBP", "memo": "Porto & Gebühren", "void": true, "amount": "815919.65"}
+{"entry": 554, "date": "2007-07-25", "account": "Aufwand:Löhne", "currency": "GBP", "memo": "Réglé, réglé, réglé 54564", "void": false, "amount": "-8641460254.99"}
+{"entry": 555, "date": "2007-07-26", "account": "売上:国内", "currency": "GBP", "memo": "Ω≈ç√ 97750 Ω≈ç√", "void": false, "amount": "-662457.87"}
+{"entry": 556, "date": "2007-07-24", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "==============================", "void": false, "amount": "448.71"}
+{"entry": 557, "date": "2007-07-30", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 558, "date": "2007-07-30", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "Bank chgs   07/07", "void": false, "amount": "193163.22"}
+{"entry": 559, "date": "2007-07-30", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Ref    84094    ok", "void": false, "amount": "-1098.35"}
+{"entry": 560, "date": "2007-07-30", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "", "void": false, "amount": "1130.99"}
+{"entry": 561, "date": "2007-07-30", "account": "経費:交際費", "currency": "EUR", "memo": "Frais — 84826 — réglé", "void": false, "amount": "193.65"}
+{"entry": 562, "date": "2007-08-04", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "交通費 83935", "void": false, "amount": "1889.10"}
+{"entry": 563, "date": "2007-08-04", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Ref    88317    ok", "void": true, "amount": "2577409731.64"}
+{"entry": 564, "date": "2007-08-05", "account": "Gjöld:Laun", "currency": "EUR", "memo": "", "void": false, "amount": "-4704.02"}
+{"entry": 565, "date": "2007-08-06", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Faktura 42939 – Göteborg; voir le détail en annexe; gemäß Rahmenvertrag; gemäß Rahmenvertrag; 月末締め翌月払い; split across three cost centres; includes late-payment interest", "void": false, "amount": "-1221863903.86"}
+{"entry": 566, "date": "2007-08-06", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Faktura 87977 – Göteborg; per the agreement signed on site; 月末締め翌月払い; reversal of prior accrual; see attached schedule; voir le détail en annexe; 月末締め翌月払い", "void": false, "amount": "-434732.44"}
+{"entry": 567, "date": "2007-08-07", "account": "Aufwand:Löhne", "currency": "EUR", "memo": "Übertrag ……… 2007-08", "void": false, "amount": "-831.34"}
+{"entry": 568, "date": "2007-08-11", "account": "Gjöld:Laun", "currency": "EUR", "memo": "Zinsen Q3/07; see attached schedule; reversal of prior accrual; voir le détail en annexe; split across three cost centres; approved by the regional controller; voir le détail en annexe", "void": false, "amount": "139.60"}
+{"entry": 569, "date": "2007-08-15", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Frais — 9084 — réglé", "void": false, "amount": "-3475.70"}
+{"entry": 570, "date": "2007-08-15", "account": "Kostnader:Resor", "currency": "JPY", "memo": "Nómina 2007-08", "void": false, "amount": "-4978"}
+{"entry": 571, "date": "2007-08-19", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "**** see file 70178 ****", "void": false, "amount": "0"}
+{"entry": 572, "date": "2007-08-19", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "交通費 66530", "void": false, "amount": "0"}
+{"entry": 573, "date": "2007-08-24", "account": "Ventas:España:Málaga", "currency": "KWD", "memo": "Endurgreiðsla 46851", "void": false, "amount": "-2308.653"}
+{"entry": 574, "date": "2007-07-20", "account": "Expenses:Office:Rent", "currency": "KWD", "memo": "“Rush” order 51861", "void": false, "amount": "59621.470"}
+{"entry": 575, "date": "2007-08-26", "account": "Revenue:Services", "currency": "KWD", "memo": "442484424844248", "void": false, "amount": "0.000"}
+{"entry": 576, "date": "2007-08-30", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 577, "date": "2007-09-02", "account": "Liabilities:Payables", "currency": "EUR", "memo": "Übertrag ——— 61267", "void": false, "amount": "-275698.87"}
+{"entry": 578, "date": "2007-09-02", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "交際費 41421; per the agreement signed on site; samkvæmt samningi; samkvæmt samningi; 月末締め翌月払い; per the agreement signed on site; gemäß Rahmenvertrag", "void": true, "amount": "9800279530.08"}
+{"entry": 579, "date": "2007-09-02", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "**** see file 22591 ****", "void": false, "amount": "807955.22"}
+{"entry": 580, "date": "2007-09-04", "account": "Ventas:España:Málaga", "currency": "EUR", "memo": "Überweisung 73593", "void": false, "amount": "-4121.00"}
+{"entry": 581, "date": "2007-09-04", "account": "Tekjur:Sala:Ísland", "currency": "GBP", "memo": "==============================", "void": false, "amount": "403.71"}
+{"entry": 582, "date": "2007-09-09", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "Übertrag ——— 46702", "void": false, "amount": "1792.23"}
+{"entry": 583, "date": "2007-09-10", "account": "Liabilities:Payables", "currency": "GBP", "memo": "交通費 30139", "void": false, "amount": "8919558999.63"}
+{"entry": 584, "date": "2007-09-15", "account": "Liabilities:Payables", "currency": "GBP", "memo": "Rechnung Nr. 48533", "void": false, "amount": "671566.94"}
+{"entry": 585, "date": "2007-09-16", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Batch 2007-09: 7862: 7862", "void": false, "amount": "747.44"}
+{"entry": 586, "date": "2007-08-25", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "abababababab 53278", "void": false, "amount": "-600366647.81"}
+{"entry": 587, "date": "2007-09-18", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "==============================", "void": false, "amount": "-740387.41"}
+{"entry": 588, "date": "2007-09-03", "account": "経費:交際費", "currency": "EUR", "memo": "==============================", "void": false, "amount": "851.39"}
+{"entry": 589, "date": "2007-08-14", "account": "Ventas:España:Málaga", "currency": "EUR", "memo": "", "void": false, "amount": "3385.17"}
+{"entry": 590, "date": "2007-09-21", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "abababababab 68460; reversal of prior accrual; see attached schedule; see attached schedule; per the agreement signed on site; voir le détail en annexe; approved by the regional controller", "void": false, "amount": "-53.61"}
+{"entry": 591, "date": "2007-09-21", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "Standing order 68434", "void": false, "amount": "3709.77"}
+{"entry": 592, "date": "2007-09-23", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "Rechnung Nr. 54952", "void": false, "amount": "-2713.02"}
+{"entry": 593, "date": "2007-09-23", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "Frais — 36228 — réglé", "void": true, "amount": "-1584.10"}
+{"entry": 594, "date": "2007-09-23", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "Dîner client 78994", "void": false, "amount": "3898.08"}
+{"entry": 595, "date": "2007-09-24", "account": "Revenue:Services", "currency": "GBP", "memo": "Réf : 86069", "void": false, "amount": "1171.67"}
+{"entry": 596, "date": "2007-09-25", "account": "Ventas:España:Málaga", "currency": "GBP", "memo": "abababababab 67907", "void": false, "amount": "516149.27"}
+{"entry": 597, "date": "2007-09-30", "account": "経費:交通費", "currency": "GBP", "memo": "Zinsen Q3/07", "void": true, "amount": "563.61"}
+{"entry": 598, "date": "2007-10-04", "account": "経費:交通費", "currency": "GBP", "memo": "Café Nero 78242", "void": false, "amount": "-2662.49"}
+{"entry": 599, "date": "2007-09-10", "account": "Aufwand:Büro:Bedarf", "currency": "KWD", "memo": "", "void": true, "amount": "-2748.674"}
+{"entry": 600, "date": "2007-10-08", "account": "Kostnader:Resor", "currency": "EUR", "memo": "", "void": false, "amount": "906.30"}
+{"entry": 601, "date": "2007-10-09", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "602186021860218", "void": false, "amount": "-592755196310"}
+{"entry": 602, "date": "2007-10-13", "account": "Charges:Déplacements:Train", "currency": "JPY", "memo": "Frais d’agence 57450", "void": false, "amount": "-2552"}
+{"entry": 603, "date": "2007-10-13", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "Chq    37875", "void": false, "amount": "699832781881"}
+{"entry": 604, "date": "2007-10-13", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Réglé, réglé, réglé 51181", "void": false, "amount": "300177"}
+{"entry": 605, "date": "2007-10-18", "account": "Revenue:Services", "currency": "JPY", "memo": "Überweisung 56973", "void": false, "amount": "586834"}
+{"entry": 606, "date": "2007-10-18", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "Frais — 22294 — réglé; 月末締め翌月払い; samkvæmt samningi; samkvæmt samningi; per the agreement signed on site; gemäß Rahmenvertrag; split across three cost centres", "void": false, "amount": "-724559324236"}
+{"entry": 607, "date": "2007-10-22", "account": "Tekjur:Sala:Ísland", "currency": "KWD", "memo": "Bank chgs   10/07", "void": true, "amount": "4804.859"}
+{"entry": 608, "date": "2007-10-22", "account": "Försäljning:Sverige", "currency": "KWD", "memo": "Stationery --------------------; enligt avtal; samkvæmt samningi; see attached schedule; includes late-payment interest; voir le détail en annexe; gemäß Rahmenvertrag; enligt avtal", "void": false, "amount": "430708.609"}
+{"entry": 609, "date": "2007-10-22", "account": "Aufwand:Büro:Miete", "currency": "GBP", "memo": "==============================", "void": false, "amount": "3622.44"}
+{"entry": 610, "date": "2007-10-19", "account": "売上:国内", "currency": "GBP", "memo": "", "void": false, "amount": "256332.01"}
+{"entry": 611, "date": "2007-10-25", "account": "Ventas:España:Madrid", "currency": "GBP", "memo": "Café Nero 65924", "void": true, "amount": "3238.22"}
+{"entry": 612, "date": "2007-10-29", "account": "売上:国内", "currency": "GBP", "memo": "", "void": false, "amount": "115.74"}
+{"entry": 613, "date": "2007-11-01", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "Stationery ----", "void": false, "amount": "-168.81"}
+{"entry": 614, "date": "2007-11-03", "account": "経費:交通費", "currency": "EUR", "memo": "Adj.......63051", "void": false, "amount": "-94332.62"}
+{"entry": 615, "date": "2007-11-03", "account": "Ventas:España:Málaga", "currency": "EUR", "memo": "Café Nero 58710", "void": false, "amount": "-1545.48"}
+{"entry": 616, "date": "2007-11-06", "account": "Assets:Receivables", "currency": "EUR", "memo": "==============================; voir le détail en annexe; includes late-payment interest; per the agreement signed on site; includes late-payment interest; reversal of prior accrual", "void": false, "amount": "899.16"}
+{"entry": 617, "date": "2007-11-10", "account": "Assets:Receivables", "currency": "EUR", "memo": "Facture n° 13635", "void": false, "amount": "-5007310518.68"}
+{"entry": 618, "date": "2007-10-23", "account": "Charges:Réceptions", "currency": "EUR", "memo": "74437 ........ 2007-10", "void": false, "amount": "-449052.53"}
+{"entry": 619, "date": "2007-11-15", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "Dîner client 89835", "void": false, "amount": "1379.05"}
+{"entry": 620, "date": "2007-11-20", "account": "Erlöse:Ausland", "currency": "EUR", "memo": "Porto & Gebühren; see attached schedule; split across three cost centres; samkvæmt samningi; voir le détail en annexe; per the agreement signed on site; según contrato marco; gemäß Rahmenvertrag", "void": false, "amount": "-4963.84"}
+{"entry": 621, "date": "2007-11-25", "account": "Försäljning:Sverige", "currency": "JPY", "memo": "Réf : 44830", "void": false, "amount": "824803"}
+{"entry": 622, "date": "2007-11-26", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "Übertrag ……… 2007-11", "void": true, "amount": "367484"}
+{"entry": 623, "date": "2007-12-01", "account": "Gjöld:Laun", "currency": "EUR", "memo": "Ω≈ç√ 57032 Ω≈ç√; split across three cost centres; per the agreement signed on site; per the agreement signed on site; includes late-payment interest; see attached schedule", "void": false, "amount": "6216271273.95"}
+{"entry": 624, "date": "2007-12-06", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Chq 7537", "void": false, "amount": "-2184.53"}
+{"entry": 625, "date": "2007-12-06", "account": "売上:国内", "currency": "EUR", "memo": "Endurgreiðsla 26411", "void": false, "amount": "3913.32"}
+{"entry": 626, "date": "2007-11-13", "account": "Expenses:Office:Supplies", "currency": "KWD", "memo": "Zinsen Q4/07", "void": false, "amount": "122011.101"}
+{"entry": 627, "date": "2007-12-06", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "", "void": false, "amount": "402966.30"}
+{"entry": 628, "date": "2007-12-06", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "", "void": true, "amount": "3196.42"}
+{"entry": 629, "date": "2007-12-10", "account": "売上:海外", "currency": "GBP", "memo": "Nómina 2007-12", "void": false, "amount": "4592.58"}
+{"entry": 630, "date": "2007-12-10", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "", "void": false, "amount": "-4822.37"}
+{"entry": 631, "date": "2007-12-14", "account": "Erlöse:Inland", "currency": "GBP", "memo": "注文:3541:確定", "void": false, "amount": "290621.05"}
+{"entry": 632, "date": "2007-12-15", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "Payment – ref 87750", "void": false, "amount": "-556690.45"}
+{"entry": 633, "date": "2007-12-16", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "", "void": false, "amount": "2879.18"}
+{"entry": 634, "date": "2007-12-21", "account": "Liabilities:Tax:Payroll", "currency": "KWD", "memo": "", "void": false, "amount": "471679.947"}
+{"entry": 635, "date": "2007-12-26", "account": "Kostnader:Resor", "currency": "KWD", "memo": "Frais — 58194 — réglé", "void": true, "amount": "75863.560"}
+{"entry": 636, "date": "2007-11-22", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "", "void": false, "amount": "751.89"}
+{"entry": 637, "date": "2007-12-24", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "Inv 79379", "void": false, "amount": "593643.39"}
+{"entry": 638, "date": "2007-12-26", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "€ float top-up", "void": false, "amount": "-452658"}
+{"entry": 639, "date": "2007-12-28", "account": "Assets:Receivables", "currency": "JPY", "memo": "Chq 44242", "void": false, "amount": "1616"}
+{"entry": 640, "date": "2007-12-29", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "Löhne 12/07", "void": false, "amount": "0.00"}
+{"entry": 641, "date": "2007-12-29", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "Bank chgs   12/07", "void": false, "amount": "2697.61"}
+{"entry": 642, "date": "2008-01-01", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "BACS 52400; see attached schedule; per the agreement signed on site; includes late-payment interest; samkvæmt samningi; split across three cost centres; enligt avtal; see attached schedule", "void": false, "amount": "275761.90"}
+{"entry": 643, "date": "2008-01-04", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Faktura 50651 – Göteborg", "void": false, "amount": "4308.73"}
+{"entry": 644, "date": "2007-12-28", "account": "Charges:Réceptions", "currency": "EUR", "memo": "Reçu n° 31177", "void": false, "amount": "2004.96"}
+{"entry": 645, "date": "2008-01-05", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "Réglé, réglé, réglé 76904", "void": false, "amount": "4483.33"}
+{"entry": 646, "date": "2008-01-06", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "Standing order 23396", "void": false, "amount": "3065135230.98"}
+{"entry": 647, "date": "2008-01-11", "account": "Liabilities:Tax:Payroll", "currency": "KWD", "memo": "Frais de réception — séminaire 7698", "void": false, "amount": "2731.993"}
+{"entry": 648, "date": "2008-01-15", "account": "Charges:Déplacements:Train", "currency": "KWD", "memo": "", "void": true, "amount": "2416.703"}
+{"entry": 649, "date": "2008-01-15", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "Chq 13089", "void": false, "amount": "477890"}
+{"entry": 650, "date": "2008-01-15", "account": "Gjöld:Laun", "currency": "JPY", "memo": "交通費 5414", "void": false, "amount": "0"}
+{"entry": 651, "date": "2008-01-19", "account": "Expenses:Office:Supplies", "currency": "KWD", "memo": "", "void": false, "amount": "758.442"}
+{"entry": 652, "date": "2008-01-22", "account": "Försäljning:Sverige", "currency": "KWD", "memo": "Transfer ------ 71602; split across three cost centres; enligt avtal; reversal of prior accrual; voir le détail en annexe; see attached schedule; 月末締め翌月払い; see attached schedule", "void": false, "amount": "288316.005"}
+{"entry": 653, "date": "2008-01-27", "account": "Expenses:Travel:Rail", "currency": "KWD", "memo": "==== 58259 ====", "void": true, "amount": "0.000"}
+{"entry": 654, "date": "2008-01-27", "account": "Assets:Receivables", "currency": "KWD", "memo": "Batch 2009-01: 14436: 14436; split across three cost centres; split across three cost centres; samkvæmt samningi; approved by the regional controller; samkvæmt samningi", "void": false, "amount": "4648.242"}
+{"entry": 655, "date": "2008-01-31", "account": "Charges:Déplacements:Train", "currency": "KWD", "memo": "Inv 61991; see attached schedule; per the agreement signed on site; see attached schedule; see attached schedule; enligt avtal; gemäß Rahmenvertrag; reversal of prior accrual", "void": false, "amount": "-443.095"}
+{"entry": 656, "date": "2008-02-04", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "71882 ........ 2008-02", "void": false, "amount": "-331896.63"}
+{"entry": 657, "date": "2008-02-09", "account": "Charges:Réceptions", "currency": "GBP", "memo": "Chq    2255; 月末締め翌月払い; según contrato marco; enligt avtal; reversal of prior accrual; según contrato marco; reversal of prior accrual; samkvæmt samningi; samkvæmt samningi", "void": false, "amount": "229202.62"}
+{"entry": 658, "date": "2008-02-11", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "Facture n° 98891", "void": true, "amount": "86282.86"}
+{"entry": 659, "date": "2008-02-13", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "Zinsen Q1/08", "void": false, "amount": "-186"}
+{"entry": 660, "date": "2008-02-13", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "Ω≈ç√ 37049 Ω≈ç√", "void": false, "amount": "697417"}
+{"entry": 661, "date": "2008-01-14", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "", "void": false, "amount": "3615.25"}
+{"entry": 662, "date": "2008-02-15", "account": "Liabilities:Payables", "currency": "JPY", "memo": "ÄÖÜ ÄÖÜ ÄÖÜ 77912", "void": false, "amount": "-1229"}
+{"entry": 663, "date": "2008-02-08", "account": "Revenue:Services", "currency": "JPY", "memo": "Frais de réception — séminaire 38905; see attached schedule; reversal of prior accrual; gemäß Rahmenvertrag; samkvæmt samningi; enligt avtal; gemäß Rahmenvertrag; enligt avtal", "void": false, "amount": "121"}
+{"entry": 664, "date": "2008-02-17", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "Übertrag 2008-02", "void": false, "amount": "4860"}
+{"entry": 665, "date": "2008-02-22", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Faktura 25916 – Göteborg", "void": false, "amount": "-368359.56"}
+{"entry": 666, "date": "2008-02-24", "account": "Aufwand:Büro:Miete", "currency": "EUR", "memo": "Ref    3505    ok", "void": false, "amount": "0.00"}
+{"entry": 667, "date": "2008-02-24", "account": "Charges:Déplacements:Hôtel", "currency": "JPY", "memo": "交通費 56560", "void": false, "amount": "2732"}
+{"entry": 668, "date": "2008-02-25", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Adj.......89889", "void": false, "amount": "580965.96"}
+{"entry": 669, "date": "2008-02-28", "account": "Aufwand:Büro:Bedarf", "currency": "GBP", "memo": "Dîner client 34845", "void": false, "amount": "-202616.15"}
+{"entry": 670, "date": "2008-02-29", "account": "売上:海外", "currency": "GBP", "memo": "Déjeuner client 56029", "void": false, "amount": "-2666.69"}
+{"entry": 671, "date": "2008-02-29", "account": "Ventas:España:Málaga", "currency": "GBP", "memo": "", "void": false, "amount": "2841.97"}
+{"entry": 672, "date": "2008-01-28", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "Réglé, réglé, réglé 42706", "void": false, "amount": "824405"}
+{"entry": 673, "date": "2008-03-02", "account": "Försäljning:Sverige", "currency": "EUR", "memo": "==============================", "void": false, "amount": "3482.12"}
+{"entry": 674, "date": "2008-03-02", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "", "void": false, "amount": "337117.76"}
+{"entry": 675, "date": "2008-03-03", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Inv 96354", "void": false, "amount": "-2656.89"}
+{"entry": 676, "date": "2008-01-24", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "==============================", "void": false, "amount": "4209710779.74"}
+{"entry": 677, "date": "2008-03-05", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Corrected", "void": false, "amount": "1218.84"}
+{"entry": 678, "date": "2008-03-05", "account": "経費:交通費", "currency": "EUR", "memo": "Petty cash – 03/08", "void": false, "amount": "-289177.90"}
+{"entry": 679, "date": "2008-03-10", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "==== 5613 ====", "void": false, "amount": "403.82"}
+{"entry": 680, "date": "2008-03-05", "account": "売上:海外", "currency": "EUR", "memo": "Ω≈ç√ 97302 Ω≈ç√", "void": false, "amount": "2370.71"}
+{"entry": 681, "date": "2008-03-12", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "Ω≈ç√ 32842 Ω≈ç√", "void": false, "amount": "1185.74"}
+{"entry": 682, "date": "2008-03-15", "account": "Gjöld:Laun", "currency": "EUR", "memo": "Payment – ref 13710", "void": false, "amount": "4604.78"}
+{"entry": 683, "date": "2008-03-15", "account": "Liabilities:Payables", "currency": "EUR", "memo": "", "void": false, "amount": "-1756.38"}
+{"entry": 684, "date": "2008-03-20", "account": "Assets:Receivables", "currency": "EUR", "memo": "Réf : 8062", "void": false, "amount": "-558294.59"}
+{"entry": 685, "date": "2008-03-23", "account": "Assets:Receivables", "currency": "EUR", "memo": "BACS 36710", "void": false, "amount": "-7563618365.10"}
+{"entry": 686, "date": "2008-03-25", "account": "Assets:Receivables", "currency": "EUR", "memo": "", "void": false, "amount": "3723.24"}
+{"entry": 687, "date": "2008-03-25", "account": "Gjöld:Laun", "currency": "EUR", "memo": "Réglé, réglé, réglé 55563", "void": false, "amount": "1955.50"}
+{"entry": 688, "date": "2008-03-25", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "Chq    66852", "void": false, "amount": "-594.13"}
+{"entry": 689, "date": "2008-03-09", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "Ω≈ç√ 76983 Ω≈ç√", "void": false, "amount": "-413589.76"}
+{"entry": 690, "date": "2008-03-28", "account": "売上:海外", "currency": "EUR", "memo": "==============================", "void": false, "amount": "858.08"}
+{"entry": 691, "date": "2008-04-01", "account": "Expenses:Payroll:Benefits", "currency": "KWD", "memo": "", "void": false, "amount": "401.891"}
+{"entry": 692, "date": "2008-04-03", "account": "Försäljning:Sverige", "currency": "KWD", "memo": "Bank chgs   04/08", "void": false, "amount": "461069857.877"}
+{"entry": 693, "date": "2008-02-28", "account": "Charges:Réceptions", "currency": "KWD", "memo": "Café Nero 59912", "void": false, "amount": "206.382"}
+{"entry": 694, "date": "2008-04-05", "account": "Ventas:España:Málaga", "currency": "KWD", "memo": "Übertrag ……… 2008-04", "void": false, "amount": "1169.677"}
+{"entry": 695, "date": "2008-04-08", "account": "Gjöld:Laun", "currency": "EUR", "memo": "Chq    94678", "void": false, "amount": "-1364.37"}
+{"entry": 696, "date": "2008-04-08", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "", "void": false, "amount": "2972"}
+{"entry": 697, "date": "2008-04-10", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "Café Nero 79501; samkvæmt samningi; includes late-payment interest; samkvæmt samningi; per the agreement signed on site; enligt avtal; según contrato marco; gemäß Rahmenvertrag", "void": false, "amount": "-1490"}
+{"entry": 698, "date": "2008-04-10", "account": "Assets:Receivables", "currency": "JPY", "memo": "Dîner client 21813", "void": false, "amount": "567448698057"}
+{"entry": 699, "date": "2008-04-15", "account": "経費:交通費", "currency": "JPY", "memo": "Dîner client 81262", "void": false, "amount": "1950"}
+{"entry": 700, "date": "2008-04-16", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "", "void": false, "amount": "562996"}
+{"entry": 701, "date": "2008-04-20", "account": "Kostnader:Resor", "currency": "JPY", "memo": "Endurgreiðsla 6537", "void": false, "amount": "173111"}
+{"entry": 702, "date": "2008-04-24", "account": "Liabilities:Tax:VAT", "currency": "JPY", "memo": "", "void": false, "amount": "-23"}
+{"entry": 703, "date": "2008-04-29", "account": "Aufwand:Büro:Bedarf", "currency": "JPY", "memo": "Nómina 2008-04", "void": false, "amount": "-352212"}
+{"entry": 704, "date": "2008-05-03", "account": "Charges:Réceptions", "currency": "EUR", "memo": "", "void": false, "amount": "549728.42"}
+{"entry": 705, "date": "2008-05-07", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Ω≈ç√ 65397 Ω≈ç√", "void": false, "amount": "207706.48"}
+{"entry": 706, "date": "2008-05-08", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "Bank chgs   05/08", "void": false, "amount": "2392.33"}
+{"entry": 707, "date": "2008-05-08", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "Petty cash – 05/08; split across three cost centres; según contrato marco; enligt avtal; samkvæmt samningi; includes late-payment interest; reversal of prior accrual; see attached schedule", "void": false, "amount": "3405.46"}
+{"entry": 708, "date": "2008-04-15", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "Petty cash – 04/08; 月末締め翌月払い; gemäß Rahmenvertrag; voir le détail en annexe; per the agreement signed on site; see attached schedule; approved by the regional controller", "void": false, "amount": "63.61"}
+{"entry": 709, "date": "2008-04-22", "account": "売上:海外", "currency": "EUR", "memo": "Rechnung Nr. 22069; includes late-payment interest; see attached schedule; gemäß Rahmenvertrag; see attached schedule; según contrato marco; samkvæmt samningi; enligt avtal; enligt avtal", "void": false, "amount": "1852.41"}
+{"entry": 710, "date": "2008-04-12", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "", "void": false, "amount": "2390.59"}
+{"entry": 711, "date": "2008-05-11", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Inv 1021", "void": false, "amount": "1728.66"}
+{"entry": 712, "date": "2008-05-14", "account": "Försäljning:Sverige", "currency": "EUR", "memo": "Déjeuner client 71522", "void": false, "amount": "-583169.08"}
+{"entry": 713, "date": "2008-05-14", "account": "Expenses:Travel:Air", "currency": "GBP", "memo": "", "void": false, "amount": "886851.41"}
+{"entry": 714, "date": "2008-05-15", "account": "Assets:Receivables", "currency": "GBP", "memo": "“Rush” order 70351", "void": false, "amount": "208811.49"}
+{"entry": 715, "date": "2008-05-15", "account": "Charges:Déplacements:Train", "currency": "GBP", "memo": "請求書 60606", "void": false, "amount": "162675.32"}
+{"entry": 716, "date": "2008-05-16", "account": "Tekjur:Sala:Ísland", "currency": "GBP", "memo": "Chq    34401", "void": false, "amount": "-558540.91"}
+{"entry": 717, "date": "2008-05-21", "account": "Kostnader:Resor", "currency": "GBP", "memo": "Petty cash – 05/08", "void": false, "amount": "3304.66"}
+{"entry": 718, "date": "2008-04-13", "account": "Erlöse:Ausland", "currency": "GBP", "memo": "", "void": false, "amount": "882263.92"}
+{"entry": 719, "date": "2008-05-22", "account": "Charges:Réceptions", "currency": "GBP", "memo": "", "void": false, "amount": "4016.80"}
+{"entry": 720, "date": "2008-05-22", "account": "Charges:Déplacements:Hôtel", "currency": "GBP", "memo": "", "void": false, "amount": "-4095.27"}
+{"entry": 721, "date": "2008-05-27", "account": "Tekjur:Sala:Ísland", "currency": "GBP", "memo": "Übertrag ——— 73403", "void": false, "amount": "1572347951.53"}
+{"entry": 722, "date": "2008-05-27", "account": "Ventas:España:Madrid", "currency": "GBP", "memo": "注文:91641:確定", "void": false, "amount": "-2190449461.57"}
+{"entry": 723, "date": "2008-05-29", "account": "Aufwand:Büro:Bedarf", "currency": "GBP", "memo": "", "void": false, "amount": "413.03"}
+{"entry": 724, "date": "2008-06-01", "account": "Erlöse:Ausland", "currency": "GBP", "memo": "Payment – ref 16948", "void": false, "amount": "-5609298695878.96"}
+{"entry": 725, "date": "2008-06-01", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "", "void": false, "amount": "3660.93"}
+{"entry": 726, "date": "2008-06-03", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "Nómina 2008-06", "void": false, "amount": "-3667"}
+{"entry": 727, "date": "2008-06-05", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Standing order 22389; enligt avtal; voir le détail en annexe; see attached schedule; includes late-payment interest; voir le détail en annexe; split across three cost centres; samkvæmt samningi", "void": false, "amount": "581500.31"}
+{"entry": 728, "date": "2008-06-07", "account": "Liabilities:Payables", "currency": "JPY", "memo": "Frais de réception — séminaire 65174; 月末締め翌月払い; reversal of prior accrual; enligt avtal; includes late-payment interest; includes late-payment interest; según contrato marco", "void": false, "amount": "569"}
+{"entry": 729, "date": "2008-06-08", "account": "Charges:Réceptions", "currency": "KWD", "memo": "", "void": false, "amount": "0.000"}
+{"entry": 730, "date": "2008-05-14", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "", "void": false, "amount": "296012580.615"}
+{"entry": 731, "date": "2008-06-11", "account": "Charges:Déplacements:Hôtel", "currency": "KWD", "memo": "交通費 81713", "void": false, "amount": "74693.590"}
+{"entry": 732, "date": "2008-06-16", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "abababababab 50140", "void": false, "amount": "1453.48"}
+{"entry": 733, "date": "2008-06-18", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "交通費 53858", "void": false, "amount": "744398.294"}
+{"entry": 734, "date": "2008-06-21", "account": "経費:交際費", "currency": "KWD", "memo": "Ω≈ç√ 40164 Ω≈ç√; 月末締め翌月払い; voir le détail en annexe; gemäß Rahmenvertrag; split across three cost centres; reversal of prior accrual; includes late-payment interest", "void": false, "amount": "1597.261"}
+{"entry": 735, "date": "2008-06-26", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "", "void": false, "amount": "3147.69"}
+{"entry": 736, "date": "2008-06-26", "account": "Expenses:Travel:Air", "currency": "EUR", "memo": "", "void": false, "amount": "296770.61"}
+{"entry": 737, "date": "2008-06-30", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "Café Nero 60807", "void": false, "amount": "726.74"}
+{"entry": 738, "date": "2008-07-01", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "**** see file 85898 ****; según contrato marco; según contrato marco; per the agreement signed on site; approved by the regional controller; samkvæmt samningi; según contrato marco", "void": false, "amount": "765740.81"}
+{"entry": 739, "date": "2008-06-27", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "", "void": false, "amount": "626826.36"}
+{"entry": 740, "date": "2008-06-13", "account": "Kostnader:Resor", "currency": "EUR", "memo": "Nómina 2008-06", "void": false, "amount": "-843.38"}
+{"entry": 741, "date": "2008-07-02", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "", "void": false, "amount": "4228.75"}
+{"entry": 742, "date": "2008-07-06", "account": "売上:国内", "currency": "EUR", "memo": "", "void": false, "amount": "172481.81"}
+{"entry": 743, "date": "2008-06-12", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "", "void": false, "amount": "-1417.15"}
+{"entry": 744, "date": "2008-07-08", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "", "void": false, "amount": "4597.78"}
+{"entry": 745, "date": "2008-07-08", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "Transfer ------ 71620; 月末締め翌月払い; samkvæmt samningi; split across three cost centres; enligt avtal; enligt avtal; enligt avtal; split across three cost centres", "void": false, "amount": "-757995.93"}
+{"entry": 746, "date": "2008-07-12", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Ω≈ç√ 50514 Ω≈ç√", "void": false, "amount": "-1778.28"}
+{"entry": 747, "date": "2008-07-12", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "Œuvre sociale 43056", "void": false, "amount": "-530528.20"}
+{"entry": 748, "date": "2008-07-17", "account": "Erlöse:Inland", "currency": "EUR", "memo": "Faktura 55760 – Göteborg", "void": false, "amount": "4266.53"}
+{"entry": 749, "date": "2008-07-17", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "Payment – ref 70419; gemäß Rahmenvertrag; see attached schedule; enligt avtal; per the agreement signed on site; approved by the regional controller; samkvæmt samningi; reversal of prior accrual", "void": false, "amount": "3257.53"}
+{"entry": 750, "date": "2008-07-17", "account": "売上:国内", "currency": "EUR", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 751, "date": "2008-07-17", "account": "Assets:Receivables", "currency": "GBP", "memo": "Übertrag ……… 2008-07", "void": false, "amount": "3534.77"}
+{"entry": 752, "date": "2008-07-03", "account": "売上:海外", "currency": "GBP", "memo": "Faktura 43331 – Göteborg", "void": false, "amount": "303149.76"}
+{"entry": 753, "date": "2008-07-20", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "Chq 91555", "void": false, "amount": "4304"}
+{"entry": 754, "date": "2008-07-20", "account": "Expenses:Office:Rent", "currency": "JPY", "memo": "Batch 2008-07: 10611: 10611", "void": false, "amount": "-1211"}
+{"entry": 755, "date": "2008-07-20", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "Frais — 6047 — réglé", "void": false, "amount": "-1551"}
+{"entry": 756, "date": "2008-07-24", "account": "Gjöld:Laun", "currency": "GBP", "memo": "", "void": false, "amount": "-773079.14"}
+{"entry": 757, "date": "2008-07-24", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "Batch 2008-07: 99001: 99001; gemäß Rahmenvertrag; approved by the regional controller; split across three cost centres; approved by the regional controller; per the agreement signed on site", "void": false, "amount": "1931.86"}
+{"entry": 758, "date": "2008-07-26", "account": "売上:海外", "currency": "EUR", "memo": "", "void": false, "amount": "-4235.27"}
+{"entry": 759, "date": "2008-07-31", "account": "Charges:Réceptions", "currency": "EUR", "memo": "", "void": false, "amount": "962.44"}
+{"entry": 760, "date": "2008-07-31", "account": "売上:国内", "currency": "EUR", "memo": "交際費 74657", "void": false, "amount": "528305.43"}
+{"entry": 761, "date": "2008-08-01", "account": "経費:交通費", "currency": "EUR", "memo": "==== 46680 ====", "void": false, "amount": "-3685.48"}
+{"entry": 762, "date": "2008-08-06", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "", "void": false, "amount": "484060.60"}
+{"entry": 763, "date": "2008-08-06", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "", "void": false, "amount": "599277.03"}
+{"entry": 764, "date": "2008-08-08", "account": "Kostnader:Resor", "currency": "EUR", "memo": "Endurgreiðsla 82633", "void": false, "amount": "-1994850198.90"}
+{"entry": 765, "date": "2008-08-12", "account": "Aufwand:Büro:Bedarf", "currency": "GBP", "memo": "Stationery ----", "void": false, "amount": "-655.29"}
+{"entry": 766, "date": "2008-08-16", "account": "経費:交通費", "currency": "GBP", "memo": "交通費 66288", "void": false, "amount": "-3800.04"}
+{"entry": 767, "date": "2008-08-16", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "éééééééééééééééééééééééééééééé 42717", "void": false, "amount": "-2626.93"}
+{"entry": 768, "date": "2008-08-16", "account": "Erlöse:Inland", "currency": "JPY", "memo": "Chq    38878", "void": false, "amount": "713498776251"}
+{"entry": 769, "date": "2008-08-19", "account": "Liabilities:Payables", "currency": "JPY", "memo": "Rechnung Nr. 40321", "void": false, "amount": "2899"}
+{"entry": 770, "date": "2008-08-19", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "Chq    25778; samkvæmt samningi; gemäß Rahmenvertrag; includes late-payment interest; samkvæmt samningi; samkvæmt samningi; voir le détail en annexe; per the agreement signed on site", "void": false, "amount": "2389"}
+{"entry": 771, "date": "2008-08-19", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "", "void": false, "amount": "24476.90"}
+{"entry": 772, "date": "2008-08-19", "account": "Gjöld:Laun", "currency": "GBP", "memo": "Réglé, réglé, réglé 46509; según contrato marco; gemäß Rahmenvertrag; 月末締め翌月払い; approved by the regional controller; enligt avtal; gemäß Rahmenvertrag; según contrato marco", "void": false, "amount": "666972.47"}
+{"entry": 773, "date": "2008-08-19", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "“Rush” order 42240", "void": false, "amount": "101177.65"}
+{"entry": 774, "date": "2008-08-22", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "“Rush” order 20809", "void": false, "amount": "237695.60"}
+{"entry": 775, "date": "2008-08-22", "account": "Aufwand:Löhne", "currency": "EUR", "memo": "Payment – ref 95483", "void": false, "amount": "4233.01"}
+{"entry": 776, "date": "2008-08-27", "account": "経費:交通費", "currency": "EUR", "memo": "BACS 13873; según contrato marco; split across three cost centres; gemäß Rahmenvertrag; per the agreement signed on site; includes late-payment interest; includes late-payment interest", "void": false, "amount": "-784912.06"}
+{"entry": 777, "date": "2008-07-26", "account": "Assets:Bank:Payroll", "currency": "KWD", "memo": "abababababab 65255", "void": false, "amount": "838613.740"}
+{"entry": 778, "date": "2008-08-28", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "交際費 2904", "void": false, "amount": "131105"}
+{"entry": 779, "date": "2008-08-31", "account": "Erlöse:Inland", "currency": "JPY", "memo": "Déjeuner client 46607", "void": false, "amount": "-888782"}
+{"entry": 780, "date": "2008-08-31", "account": "Kostnader:Resor", "currency": "JPY", "memo": "交通費 83543", "void": false, "amount": "0"}
+{"entry": 781, "date": "2008-09-04", "account": "Aufwand:Büro:Miete", "currency": "JPY", "memo": "Ω≈ç√ 82243 Ω≈ç√", "void": false, "amount": "711620"}
+{"entry": 782, "date": "2008-09-07", "account": "Gjöld:Laun", "currency": "JPY", "memo": "ÄÖÜ ÄÖÜ ÄÖÜ 6705", "void": false, "amount": "2491"}
+{"entry": 783, "date": "2008-09-07", "account": "経費:交通費", "currency": "EUR", "memo": "Stationery --------------------; según contrato marco; see attached schedule; split across three cost centres; includes late-payment interest; per the agreement signed on site", "void": false, "amount": "695.02"}
+{"entry": 784, "date": "2008-09-07", "account": "Aufwand:Löhne", "currency": "EUR", "memo": "", "void": true, "amount": "1129.62"}
+{"entry": 785, "date": "2008-09-07", "account": "Expenses:Travel:Air", "currency": "KWD", "memo": "注文:36336:確定", "void": false, "amount": "709.895"}
+{"entry": 786, "date": "2008-09-07", "account": "売上:海外", "currency": "KWD", "memo": "", "void": false, "amount": "0.000"}
+{"entry": 787, "date": "2008-09-07", "account": "Charges:Déplacements:Hôtel", "currency": "KWD", "memo": "Ref    14902    ok", "void": false, "amount": "464314.465"}
+{"entry": 788, "date": "2008-08-22", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "", "void": false, "amount": "4015.46"}
+{"entry": 789, "date": "2008-09-12", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "Inv   52941   paid", "void": false, "amount": "1660.03"}
+{"entry": 790, "date": "2008-09-15", "account": "Equity:Retained", "currency": "EUR", "memo": "Rechnung Nr. 53413; see attached schedule; samkvæmt samningi; voir le détail en annexe; includes late-payment interest; includes late-payment interest; per the agreement signed on site", "void": false, "amount": "377731.60"}
+{"entry": 791, "date": "2008-09-17", "account": "Assets:Receivables", "currency": "EUR", "memo": "", "void": false, "amount": "4305.71"}
+{"entry": 792, "date": "2008-09-19", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "日本日本日本 99297", "void": false, "amount": "276485.79"}
+{"entry": 793, "date": "2008-09-22", "account": "Aufwand:Büro:Bedarf", "currency": "KWD", "memo": "“Rush” order 58040", "void": false, "amount": "4418.643"}
+{"entry": 794, "date": "2008-09-22", "account": "Ventas:España:Málaga", "currency": "KWD", "memo": "", "void": false, "amount": "821867.096"}
+{"entry": 795, "date": "2008-09-23", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "BACS 40461", "void": false, "amount": "-4633.91"}
+{"entry": 796, "date": "2008-09-09", "account": "経費:交通費", "currency": "GBP", "memo": "Zinsen Q3/08", "void": false, "amount": "505840.74"}
+{"entry": 797, "date": "2008-09-27", "account": "Charges:Réceptions", "currency": "JPY", "memo": "Corrected", "void": false, "amount": "-151636"}
+{"entry": 798, "date": "2008-09-28", "account": "Ventas:España:Madrid", "currency": "JPY", "memo": "交際費 77566", "void": false, "amount": "-1067"}
+{"entry": 799, "date": "2008-09-28", "account": "Assets:Bank:Operating", "currency": "JPY", "memo": "Ref    56611    ok", "void": false, "amount": "-270736"}
+{"entry": 800, "date": "2008-08-26", "account": "Aufwand:Löhne", "currency": "JPY", "memo": "", "void": false, "amount": "2878"}
+{"entry": 801, "date": "2008-09-28", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "Batch 2008-09: 92574", "void": false, "amount": "-9690738512.48"}
+{"entry": 802, "date": "2008-09-28", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "Frais — 43342 — réglé", "void": false, "amount": "518537.23"}
+{"entry": 803, "date": "2008-09-30", "account": "Charges:Déplacements:Train", "currency": "GBP", "memo": "", "void": false, "amount": "8792154413.05"}
+{"entry": 804, "date": "2008-10-02", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "", "void": false, "amount": "48804.93"}
+{"entry": 805, "date": "2008-10-02", "account": "経費:交際費", "currency": "JPY", "memo": "“Rush” order 67887", "void": false, "amount": "426290929141"}
+{"entry": 806, "date": "2008-09-02", "account": "Aufwand:Büro:Bedarf", "currency": "GBP", "memo": "==============================; reversal of prior accrual; según contrato marco; reversal of prior accrual; per the agreement signed on site; includes late-payment interest; 月末締め翌月払い", "void": false, "amount": "3387.19"}
+{"entry": 807, "date": "2008-09-04", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "Chq 78996", "void": false, "amount": "2870338254.64"}
+{"entry": 808, "date": "2008-10-02", "account": "Försäljning:Sverige", "currency": "GBP", "memo": "ÄÖÜ ÄÖÜ ÄÖÜ 12202", "void": false, "amount": "-91.72"}
+{"entry": 809, "date": "2008-10-02", "account": "売上:海外", "currency": "GBP", "memo": "Ω≈ç√ 18513 Ω≈ç√", "void": false, "amount": "915.85"}
+{"entry": 810, "date": "2008-10-03", "account": "Ventas:España:Madrid", "currency": "GBP", "memo": "Adj.......94418", "void": false, "amount": "766565.19"}
+{"entry": 811, "date": "2008-10-07", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Standing order 7701", "void": false, "amount": "2801.50"}
+{"entry": 812, "date": "2008-10-08", "account": "Assets:Receivables", "currency": "GBP", "memo": "", "void": false, "amount": "1384.59"}
+{"entry": 813, "date": "2008-10-08", "account": "Liabilities:Payables", "currency": "GBP", "memo": "Übertrag 2008-10", "void": false, "amount": "228674.62"}
+{"entry": 814, "date": "2008-10-12", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "abababababab 44823", "void": false, "amount": "7099281482.96"}
+{"entry": 815, "date": "2008-10-15", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "Porto & Gebühren", "void": false, "amount": "3511.66"}
+{"entry": 816, "date": "2008-10-17", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "Zinsen Q4/08", "void": false, "amount": "2848.46"}
+{"entry": 817, "date": "2008-10-22", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "", "void": false, "amount": "1142.80"}
+{"entry": 818, "date": "2008-10-23", "account": "Expenses:Travel:Air", "currency": "EUR", "memo": "交際費 80044", "void": false, "amount": "-100725.83"}
+{"entry": 819, "date": "2008-10-26", "account": "Erlöse:Inland", "currency": "EUR", "memo": "**** see file 96508 ****", "void": false, "amount": "1303299637.06"}
+{"entry": 820, "date": "2008-10-27", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "==============================", "void": false, "amount": "3612.90"}
+{"entry": 821, "date": "2008-11-01", "account": "Charges:Déplacements:Hôtel", "currency": "KWD", "memo": "Reikningur 88584", "void": false, "amount": "653702.861"}
+{"entry": 822, "date": "2008-11-02", "account": "Tekjur:Sala:Ísland", "currency": "KWD", "memo": "Déjeuner client 52110", "void": false, "amount": "2008.111"}
+{"entry": 823, "date": "2008-11-02", "account": "Charges:Réceptions", "currency": "KWD", "memo": "", "void": false, "amount": "2547.768"}
+{"entry": 824, "date": "2008-11-07", "account": "Expenses:Office:Supplies", "currency": "KWD", "memo": "Frais — 39992 — réglé", "void": false, "amount": "4128.718"}
+{"entry": 825, "date": "2008-11-10", "account": "Expenses:Payroll:Benefits", "currency": "KWD", "memo": "==============================", "void": false, "amount": "0.000"}
+{"entry": 826, "date": "2008-11-11", "account": "Revenue:Sales:EU", "currency": "KWD", "memo": "Bank chgs   11/08", "void": false, "amount": "616.514"}
+{"entry": 827, "date": "2008-11-11", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "€ float top-up", "void": false, "amount": "279075"}
+{"entry": 828, "date": "2008-11-11", "account": "経費:交通費", "currency": "KWD", "memo": "Réglé, réglé, réglé 71993", "void": false, "amount": "213014.565"}
+{"entry": 829, "date": "2008-11-15", "account": "Charges:Déplacements:Train", "currency": "KWD", "memo": "Chq 64571", "void": false, "amount": "1532.932"}
+{"entry": 830, "date": "2008-11-16", "account": "Charges:Déplacements:Hôtel", "currency": "KWD", "memo": "交通費 97297; samkvæmt samningi; según contrato marco; voir le détail en annexe; enligt avtal; 月末締め翌月払い; según contrato marco; samkvæmt samningi; samkvæmt samningi", "void": false, "amount": "-1760.162"}
+{"entry": 831, "date": "2008-11-20", "account": "経費:交際費", "currency": "KWD", "memo": "Ref    27578    ok", "void": false, "amount": "-33365.167"}
+{"entry": 832, "date": "2008-11-20", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Faktura 49812 – Göteborg; reversal of prior accrual; samkvæmt samningi; voir le détail en annexe; includes late-payment interest; voir le détail en annexe; 月末締め翌月払い", "void": false, "amount": "-79575.11"}
+{"entry": 833, "date": "2008-11-23", "account": "経費:交際費", "currency": "GBP", "memo": "Réf : 31711", "void": false, "amount": "0.00"}
+{"entry": 834, "date": "2008-11-23", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "Batch 2008-11: 64239", "void": false, "amount": "471886.54"}
+{"entry": 835, "date": "2008-11-25", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "Löhne 11/08; enligt avtal; enligt avtal; enligt avtal; per the agreement signed on site; approved by the regional controller; voir le détail en annexe; samkvæmt samningi", "void": false, "amount": "-4406.12"}
+{"entry": 836, "date": "2008-11-29", "account": "Gjöld:Laun", "currency": "GBP", "memo": "", "void": false, "amount": "468708.18"}
+{"entry": 837, "date": "2008-12-04", "account": "Equity:Retained", "currency": "EUR", "memo": "交際費 61785", "void": false, "amount": "-370.93"}
+{"entry": 838, "date": "2008-12-05", "account": "経費:交際費", "currency": "EUR", "memo": "", "void": false, "amount": "-672.81"}
+{"entry": 839, "date": "2008-12-08", "account": "Charges:Déplacements:Train", "currency": "JPY", "memo": "Endurgreiðsla 69684; approved by the regional controller; approved by the regional controller; approved by the regional controller; voir le détail en annexe; 月末締め翌月払い", "void": false, "amount": "298"}
+{"entry": 840, "date": "2008-10-29", "account": "Erlöse:Ausland", "currency": "EUR", "memo": "", "void": false, "amount": "4048.66"}
+{"entry": 841, "date": "2008-12-08", "account": "Erlöse:Inland", "currency": "EUR", "memo": "", "void": false, "amount": "-854346764.69"}
+{"entry": 842, "date": "2008-12-13", "account": "Charges:Réceptions", "currency": "EUR", "memo": "", "void": false, "amount": "711010.25"}
+{"entry": 843, "date": "2008-12-10", "account": "売上:海外", "currency": "EUR", "memo": "", "void": false, "amount": "2548431066.01"}
+{"entry": 844, "date": "2008-12-14", "account": "Kostnader:Resor", "currency": "KWD", "memo": "日本日本日本 17308", "void": false, "amount": "83216.048"}
+{"entry": 845, "date": "2008-12-15", "account": "Aufwand:Büro:Bedarf", "currency": "KWD", "memo": "Payment – ref 41382", "void": false, "amount": "569526.691"}
+{"entry": 846, "date": "2008-12-19", "account": "Revenue:Sales:EU", "currency": "KWD", "memo": "Reçu n° 64132", "void": false, "amount": "4925.010"}
+{"entry": 847, "date": "2008-12-19", "account": "Expenses:Travel:Rail", "currency": "KWD", "memo": "Bank chgs   12/08", "void": false, "amount": "4194.773"}
+{"entry": 848, "date": "2008-12-23", "account": "Charges:Réceptions", "currency": "KWD", "memo": "", "void": false, "amount": "868.518"}
+{"entry": 849, "date": "2008-12-23", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "Rückerstattung 92466", "void": false, "amount": "4867.511"}
+{"entry": 850, "date": "2008-12-27", "account": "Revenue:Services", "currency": "KWD", "memo": "Ω≈ç√ 82790 Ω≈ç√", "void": false, "amount": "0.000"}
+{"entry": 851, "date": "2008-12-29", "account": "Aufwand:Büro:Bedarf", "currency": "KWD", "memo": "", "void": false, "amount": "-1304.026"}
+{"entry": 852, "date": "2009-01-01", "account": "Liabilities:Tax:Payroll", "currency": "KWD", "memo": "Frais — 94803 — réglé", "void": false, "amount": "-159820.677"}
+{"entry": 853, "date": "2009-01-01", "account": "Ventas:España:Madrid", "currency": "GBP", "memo": "Adj.......30935", "void": false, "amount": "141157.69"}
+{"entry": 854, "date": "2009-01-06", "account": "Expenses:Payroll:Benefits", "currency": "GBP", "memo": "Chq 28535", "void": false, "amount": "2337.12"}
+{"entry": 855, "date": "2009-01-08", "account": "Equity:Retained", "currency": "GBP", "memo": "Transfer ------ 18977", "void": false, "amount": "2938.41"}
+{"entry": 856, "date": "2009-01-11", "account": "Försäljning:Sverige", "currency": "JPY", "memo": "注文:47496:確定", "void": false, "amount": "1827"}
+{"entry": 857, "date": "2009-01-14", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "Überweisung 2170", "void": true, "amount": "167.569"}
+{"entry": 858, "date": "2009-01-14", "account": "Charges:Déplacements:Hôtel", "currency": "KWD", "memo": "Batch 2009-01: 53310", "void": false, "amount": "74032820.986"}
+{"entry": 859, "date": "2009-01-15", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "Frais de réception — séminaire 64126", "void": false, "amount": "-3018.13"}
+{"entry": 860, "date": "2009-01-15", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "Chq    79342", "void": false, "amount": "-696242.84"}
+{"entry": 861, "date": "2009-01-15", "account": "Gjöld:Laun", "currency": "EUR", "memo": "交際費 66596", "void": false, "amount": "441627.90"}
+{"entry": 862, "date": "2009-01-19", "account": "Ventas:España:Málaga", "currency": "GBP", "memo": "Stationery --------------------", "void": false, "amount": "-3994.78"}
+{"entry": 863, "date": "2009-01-20", "account": "Gjöld:Laun", "currency": "GBP", "memo": "注文:25398:確定", "void": false, "amount": "277079.92"}
+{"entry": 864, "date": "2009-01-20", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "", "void": false, "amount": "0"}
+{"entry": 865, "date": "2009-01-24", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "注文:65693:確定", "void": false, "amount": "103.37"}
+{"entry": 866, "date": "2009-01-25", "account": "売上:国内", "currency": "GBP", "memo": "Faktura 39764 – Göteborg", "void": false, "amount": "435858.28"}
+{"entry": 867, "date": "2009-01-25", "account": "Försäljning:Sverige", "currency": "EUR", "memo": "Löhne 01/09", "void": false, "amount": "95.75"}
+{"entry": 868, "date": "2009-01-25", "account": "Charges:Déplacements:Hôtel", "currency": "EUR", "memo": "**** see file 50331 ****; split across three cost centres; per the agreement signed on site; split across three cost centres; approved by the regional controller; split across three cost centres", "void": false, "amount": "3114.09"}
+{"entry": 869, "date": "2009-01-28", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "Chq 26319; samkvæmt samningi; gemäß Rahmenvertrag; enligt avtal; see attached schedule; samkvæmt samningi; reversal of prior accrual; samkvæmt samningi; see attached schedule", "void": false, "amount": "1730.21"}
+{"entry": 870, "date": "2009-01-28", "account": "Erlöse:Ausland", "currency": "EUR", "memo": "Déjeuner client 58753", "void": false, "amount": "-2151.06"}
+{"entry": 871, "date": "2009-01-29", "account": "Kostnader:Resor", "currency": "EUR", "memo": "Batch 2009-01: 27176", "void": false, "amount": "2532.12"}
+{"entry": 872, "date": "2009-02-03", "account": "Expenses:Travel:Air", "currency": "EUR", "memo": "", "void": false, "amount": "-1032.41"}
+{"entry": 873, "date": "2009-01-26", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "Inv   74048   paid", "void": false, "amount": "752187.60"}
+{"entry": 874, "date": "2009-02-06", "account": "Assets:Receivables", "currency": "EUR", "memo": "", "void": false, "amount": "394137.71"}
+{"entry": 875, "date": "2009-02-11", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Reikningur 80269; split across three cost centres; reversal of prior accrual; voir le détail en annexe; per the agreement signed on site; split across three cost centres", "void": false, "amount": "587.84"}
+{"entry": 876, "date": "2009-02-16", "account": "Ventas:España:Málaga", "currency": "EUR", "memo": "請求書 35854", "void": true, "amount": "-8531430907.14"}
+{"entry": 877, "date": "2009-02-18", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "“Rush” order 14792", "void": false, "amount": "1563.06"}
+{"entry": 878, "date": "2009-02-23", "account": "経費:会議費", "currency": "JPY", "memo": "**** see file 11408 ****", "void": false, "amount": "219708"}
+{"entry": 879, "date": "2009-02-16", "account": "Aufwand:Büro:Porto", "currency": "JPY", "memo": "", "void": false, "amount": "0"}
+{"entry": 880, "date": "2009-02-24", "account": "経費:交際費", "currency": "JPY", "memo": "", "void": false, "amount": "-712565"}
+{"entry": 881, "date": "2009-02-25", "account": "経費:会議費", "currency": "JPY", "memo": "Frais — 40965 — réglé", "void": false, "amount": "463"}
+{"entry": 882, "date": "2009-03-01", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "Übertrag ……… 2009-03", "void": true, "amount": "1993"}
+{"entry": 883, "date": "2009-03-06", "account": "売上:海外", "currency": "JPY", "memo": "", "void": false, "amount": "248719"}
+{"entry": 884, "date": "2009-03-09", "account": "Revenue:Services", "currency": "JPY", "memo": "Petty cash – 03/09", "void": false, "amount": "621207"}
+{"entry": 885, "date": "2009-02-12", "account": "Erlöse:Inland", "currency": "JPY", "memo": "599985999859998", "void": false, "amount": "-192"}
+{"entry": 886, "date": "2009-03-12", "account": "Ventas:España:Málaga", "currency": "GBP", "memo": "", "void": false, "amount": "3515.61"}
+{"entry": 887, "date": "2009-03-17", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "", "void": false, "amount": "602772.47"}
+{"entry": 888, "date": "2009-03-20", "account": "Erlöse:Ausland", "currency": "GBP", "memo": "注文:27160:確定", "void": false, "amount": "-656970.93"}
+{"entry": 889, "date": "2009-03-25", "account": "Erlöse:Inland", "currency": "EUR", "memo": "Batch 2009-03: 18448: 18448", "void": false, "amount": "3500.75"}
+{"entry": 890, "date": "2009-03-28", "account": "Erlöse:Inland", "currency": "EUR", "memo": "", "void": false, "amount": "79994.98"}
+{"entry": 891, "date": "2009-04-01", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "", "void": false, "amount": "332653.83"}
+{"entry": 892, "date": "2009-04-01", "account": "Assets:Receivables", "currency": "JPY", "memo": "Löhne 04/09", "void": false, "amount": "54"}
+{"entry": 893, "date": "2009-04-06", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "Rechnung Nr. 81290", "void": false, "amount": "-605703"}
+{"entry": 894, "date": "2009-04-06", "account": "Aufwand:Büro:Porto", "currency": "JPY", "memo": "", "void": false, "amount": "-1446"}
+{"entry": 895, "date": "2009-04-07", "account": "経費:会議費", "currency": "JPY", "memo": "Reçu n° 99489", "void": false, "amount": "346577"}
+{"entry": 896, "date": "2009-04-11", "account": "Liabilities:Payables", "currency": "GBP", "memo": "", "void": false, "amount": "490209.20"}
+{"entry": 897, "date": "2009-04-15", "account": "経費:会議費", "currency": "GBP", "memo": "日本日本日本 26768", "void": false, "amount": "893.60"}
+{"entry": 898, "date": "2009-04-19", "account": "Kostnader:Resor", "currency": "GBP", "memo": "Reçu n° 12802", "void": false, "amount": "893542.18"}
+{"entry": 899, "date": "2009-04-22", "account": "経費:会議費", "currency": "GBP", "memo": "Déjeuner client 97115; voir le détail en annexe; 月末締め翌月払い; see attached schedule; see attached schedule; approved by the regional controller; approved by the regional controller", "void": true, "amount": "1270.06"}
+{"entry": 900, "date": "2009-04-25", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "Löhne 04/09", "void": false, "amount": "3236.91"}
+{"entry": 901, "date": "2009-04-26", "account": "Liabilities:Payables", "currency": "GBP", "memo": "注文:84807:確定; see attached schedule; 月末締め翌月払い; approved by the regional controller; approved by the regional controller; según contrato marco; per the agreement signed on site", "void": false, "amount": "3877.90"}
+{"entry": 902, "date": "2009-04-27", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "Ω≈ç√ 47630 Ω≈ç√", "void": false, "amount": "3029.00"}
+{"entry": 903, "date": "2009-05-02", "account": "Erlöse:Ausland", "currency": "GBP", "memo": "", "void": false, "amount": "3592.38"}
+{"entry": 904, "date": "2009-05-05", "account": "経費:会議費", "currency": "GBP", "memo": "日本日本日本 28813", "void": false, "amount": "-872068.61"}
+{"entry": 905, "date": "2009-05-06", "account": "Aufwand:Büro:Porto", "currency": "JPY", "memo": "", "void": false, "amount": "778426"}
+{"entry": 906, "date": "2009-05-09", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "BACS 44346", "void": false, "amount": "-4515"}
+{"entry": 907, "date": "2009-05-13", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "交通費 85105; split across three cost centres; enligt avtal; voir le détail en annexe; includes late-payment interest; split across three cost centres; según contrato marco; gemäß Rahmenvertrag", "void": false, "amount": "-1256"}
+{"entry": 908, "date": "2009-05-13", "account": "Aufwand:Büro:Porto", "currency": "JPY", "memo": "", "void": false, "amount": "-1513"}
+{"entry": 909, "date": "2009-05-13", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "Chq 31798", "void": false, "amount": "4926"}
+{"entry": 910, "date": "2009-05-14", "account": "経費:会議費", "currency": "KWD", "memo": "Stationery --------------------", "void": false, "amount": "458936876.850"}
+{"entry": 911, "date": "2009-05-14", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "72723 ........ 2009-05", "void": false, "amount": "-427590439.564"}
+{"entry": 912, "date": "2009-05-19", "account": "Aufwand:Büro:Porto", "currency": "KWD", "memo": "447024470244702", "void": false, "amount": "4442.265"}
+{"entry": 913, "date": "2009-05-21", "account": "Erlöse:Inland", "currency": "KWD", "memo": "Frais — 39937 — réglé", "void": false, "amount": "-4143.521"}
+{"entry": 914, "date": "2009-05-23", "account": "Expenses:Office:Supplies", "currency": "KWD", "memo": "Frais — 10657 — réglé", "void": false, "amount": "-4461.827"}
+{"entry": 915, "date": "2009-05-13", "account": "Gjöld:Laun", "currency": "KWD", "memo": "Adj.......92739", "void": false, "amount": "-447827.884"}
+{"entry": 916, "date": "2009-04-23", "account": "Aufwand:Büro:Porto", "currency": "KWD", "memo": "請求書 3849; reversal of prior accrual; voir le détail en annexe; approved by the regional controller; voir le détail en annexe; según contrato marco; según contrato marco", "void": false, "amount": "-4969.313"}
+{"entry": 917, "date": "2009-05-28", "account": "Erlöse:Ausland", "currency": "KWD", "memo": "Zinsen Q2/09; per the agreement signed on site; split across three cost centres; per the agreement signed on site; gemäß Rahmenvertrag; see attached schedule; includes late-payment interest", "void": false, "amount": "-2088.933"}
+{"entry": 918, "date": "2009-05-30", "account": "Aufwand:Büro:Bedarf", "currency": "KWD", "memo": "Übertrag ……… 2009-05", "void": false, "amount": "3354.224"}
+{"entry": 919, "date": "2009-05-09", "account": "経費:会議費", "currency": "KWD", "memo": "Petty cash – 05/09", "void": false, "amount": "3371.642"}
+{"entry": 920, "date": "2009-04-20", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "Faktura 58077 – Göteborg", "void": false, "amount": "217.473"}
+{"entry": 921, "date": "2009-06-02", "account": "Charges:Déplacements:Train", "currency": "KWD", "memo": "", "void": false, "amount": "0.000"}
+{"entry": 922, "date": "2009-06-02", "account": "経費:会議費", "currency": "KWD", "memo": "207692076920769", "void": false, "amount": "85167.425"}
+{"entry": 923, "date": "2009-06-07", "account": "Försäljning:Sverige", "currency": "KWD", "memo": "Frais de réception — séminaire 74389", "void": false, "amount": "351290.997"}
+{"entry": 924, "date": "2009-06-08", "account": "Aufwand:Büro:Porto", "currency": "KWD", "memo": "Bank chgs   06/09", "void": false, "amount": "435814.862"}
+{"entry": 925, "date": "2009-06-13", "account": "Revenue:Sales:UK", "currency": "KWD", "memo": "", "void": false, "amount": "-35616.798"}
+{"entry": 926, "date": "2009-06-17", "account": "Erlöse:Inland", "currency": "KWD", "memo": "Standing order 65330", "void": false, "amount": "4487.761"}
+{"entry": 927, "date": "2009-06-19", "account": "Aufwand:Löhne", "currency": "KWD", "memo": "Chq    11422", "void": false, "amount": "-1066.839"}
+{"entry": 928, "date": "2009-06-21", "account": "Charges:Réceptions", "currency": "KWD", "memo": "Payment – ref 83152", "void": false, "amount": "122662.243"}
+{"entry": 929, "date": "2009-06-21", "account": "Expenses:Office:Supplies", "currency": "KWD", "memo": "Inv   79503   paid", "void": false, "amount": "-4938.654"}
+{"entry": 930, "date": "2009-06-26", "account": "Gjöld:Laun", "currency": "KWD", "memo": "Übertrag ……… 2009-06", "void": false, "amount": "194068.456"}
+{"entry": 931, "date": "2009-06-08", "account": "Expenses:Payroll:Salaries", "currency": "KWD", "memo": "", "void": false, "amount": "-4592.389"}
+{"entry": 932, "date": "2009-06-28", "account": "経費:会議費", "currency": "KWD", "memo": "Frais — 68599 — réglé", "void": false, "amount": "1294.487"}
+{"entry": 933, "date": "2009-07-03", "account": "売上:海外", "currency": "KWD", "memo": "Café Nero 53378", "void": false, "amount": "-743846439.526"}
+{"entry": 934, "date": "2009-07-08", "account": "Charges:Réceptions", "currency": "KWD", "memo": "", "void": false, "amount": "864438.019"}
+{"entry": 935, "date": "2009-07-08", "account": "Charges:Réceptions", "currency": "KWD", "memo": "", "void": false, "amount": "137557.523"}
+{"entry": 936, "date": "2009-07-13", "account": "Assets:Receivables", "currency": "KWD", "memo": "", "void": false, "amount": "141948457.803"}
+{"entry": 937, "date": "2009-07-13", "account": "Expenses:Travel:Rail", "currency": "KWD", "memo": "éééééééééééééééééééééééééééééé 31102", "void": false, "amount": "818468.505"}
+{"entry": 938, "date": "2009-07-14", "account": "Aufwand:Löhne", "currency": "JPY", "memo": "Übertrag 2009-07; samkvæmt samningi; see attached schedule; reversal of prior accrual; approved by the regional controller; samkvæmt samningi; includes late-payment interest; gemäß Rahmenvertrag", "void": false, "amount": "-780"}
+{"entry": 939, "date": "2009-07-14", "account": "経費:会議費", "currency": "JPY", "memo": "交通費 7334", "void": false, "amount": "-930"}
+{"entry": 940, "date": "2009-07-16", "account": "Aufwand:Büro:Porto", "currency": "JPY", "memo": "Dîner client 85570", "void": false, "amount": "4509"}
+{"entry": 941, "date": "2009-06-19", "account": "売上:国内", "currency": "JPY", "memo": "Chq    59314", "void": false, "amount": "3342618734548"}
+{"entry": 942, "date": "2009-07-16", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "éééééééééééééééééééééééééééééé 4643", "void": false, "amount": "4273"}
+{"entry": 943, "date": "2009-07-17", "account": "売上:海外", "currency": "GBP", "memo": "", "void": false, "amount": "541.10"}
+{"entry": 944, "date": "2009-07-19", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "Übertrag ——— 6887", "void": false, "amount": "3850.77"}
+{"entry": 945, "date": "2009-07-19", "account": "経費:会議費", "currency": "GBP", "memo": "Adj.......68478", "void": false, "amount": "-251859.04"}
+{"entry": 946, "date": "2009-07-23", "account": "Ventas:España:Málaga", "currency": "GBP", "memo": "Stationery ----", "void": false, "amount": "544362.77"}
+{"entry": 947, "date": "2009-07-23", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "", "void": false, "amount": "4202930821895.07"}
+{"entry": 948, "date": "2009-07-17", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "Frais — 4897 — réglé", "void": false, "amount": "3654.24"}
+{"entry": 949, "date": "2009-07-24", "account": "経費:会議費", "currency": "GBP", "memo": "Nómina 2009-07", "void": false, "amount": "-352.37"}
+{"entry": 950, "date": "2009-07-24", "account": "Aufwand:Büro:Porto", "currency": "EUR", "memo": "Zinsen Q3/09", "void": false, "amount": "3659.07"}
+{"entry": 951, "date": "2009-06-24", "account": "経費:会議費", "currency": "EUR", "memo": "Transfer ------ 72714", "void": false, "amount": "221768.13"}
+{"entry": 952, "date": "2009-07-27", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "Inv   28326   paid", "void": false, "amount": "-2469.99"}
+{"entry": 953, "date": "2009-07-28", "account": "Aufwand:Büro:Bedarf", "currency": "EUR", "memo": "Überweisung 76897", "void": false, "amount": "405461.54"}
+{"entry": 954, "date": "2009-07-31", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "", "void": false, "amount": "-4133"}
+{"entry": 955, "date": "2009-07-31", "account": "Equity:Retained", "currency": "JPY", "memo": "39118 ........ 2009-07", "void": false, "amount": "394628"}
+{"entry": 956, "date": "2009-08-04", "account": "Revenue:Sales:EU", "currency": "KWD", "memo": "abababababab 20495", "void": true, "amount": "-703500.464"}
+{"entry": 957, "date": "2009-08-04", "account": "Erlöse:Inland", "currency": "JPY", "memo": "Transfer ------ 49064", "void": false, "amount": "958"}
+{"entry": 958, "date": "2009-08-05", "account": "Erlöse:Ausland", "currency": "JPY", "memo": "日本日本日本 90124; see attached schedule; see attached schedule; voir le détail en annexe; gemäß Rahmenvertrag; reversal of prior accrual; includes late-payment interest", "void": false, "amount": "698209"}
+{"entry": 959, "date": "2009-07-10", "account": "Charges:Déplacements:Train", "currency": "JPY", "memo": "Ref    67631    ok", "void": false, "amount": "-1532"}
+{"entry": 960, "date": "2009-08-09", "account": "Tekjur:Sala:Ísland", "currency": "EUR", "memo": "Inv   7666   paid", "void": false, "amount": "0.00"}
+{"entry": 961, "date": "2009-08-09", "account": "経費:交通費", "currency": "EUR", "memo": "", "void": false, "amount": "-217139.36"}
+{"entry": 962, "date": "2009-08-14", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "ÄÖÜ ÄÖÜ ÄÖÜ 8732; enligt avtal; según contrato marco; gemäß Rahmenvertrag; voir le détail en annexe; 月末締め翌月払い; voir le détail en annexe; per the agreement signed on site", "void": false, "amount": "-649640.23"}
+{"entry": 963, "date": "2009-08-15", "account": "Erlöse:Inland", "currency": "EUR", "memo": "", "void": false, "amount": "469529.51"}
+{"entry": 964, "date": "2009-08-19", "account": "経費:会議費", "currency": "GBP", "memo": "BACS 83735", "void": false, "amount": "3376.50"}
+{"entry": 965, "date": "2009-07-21", "account": "Charges:Réceptions", "currency": "GBP", "memo": "€ float top-up", "void": false, "amount": "176825.60"}
+{"entry": 966, "date": "2009-08-23", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "Facture n° 46556", "void": false, "amount": "0.00"}
+{"entry": 967, "date": "2009-08-23", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "“Rush” order 90259; includes late-payment interest; approved by the regional controller; reversal of prior accrual; see attached schedule; samkvæmt samningi; enligt avtal; enligt avtal", "void": false, "amount": "520.79"}
+{"entry": 968, "date": "2009-08-24", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "", "void": false, "amount": "746792.77"}
+{"entry": 969, "date": "2009-08-24", "account": "Ventas:España:Madrid", "currency": "GBP", "memo": "ÄÖÜ ÄÖÜ ÄÖÜ 31015", "void": false, "amount": "118070.99"}
+{"entry": 970, "date": "2009-07-24", "account": "Erlöse:Ausland", "currency": "EUR", "memo": "Facture n° 92893", "void": false, "amount": "321615.89"}
+{"entry": 971, "date": "2009-08-27", "account": "Erlöse:Inland", "currency": "GBP", "memo": "Bank chgs   08/09", "void": false, "amount": "237240.94"}
+{"entry": 972, "date": "2009-08-31", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "Œuvre sociale 97177", "void": false, "amount": "1941.11"}
+{"entry": 973, "date": "2009-09-01", "account": "Charges:Réceptions", "currency": "KWD", "memo": "", "void": false, "amount": "-1386.593"}
+{"entry": 974, "date": "2009-09-03", "account": "経費:会議費", "currency": "KWD", "memo": "Réglé, réglé, réglé 87781", "void": false, "amount": "1888.046"}
+{"entry": 975, "date": "2009-09-03", "account": "Gjöld:Laun", "currency": "KWD", "memo": "Stationery --------------------", "void": false, "amount": "-4569.479"}
+{"entry": 976, "date": "2009-09-03", "account": "Aufwand:Büro:Porto", "currency": "KWD", "memo": "", "void": false, "amount": "1563.754"}
+{"entry": 977, "date": "2009-08-26", "account": "Assets:Bank:Payroll", "currency": "KWD", "memo": "交際費 70070", "void": false, "amount": "709167.127"}
+{"entry": 978, "date": "2009-09-08", "account": "経費:会議費", "currency": "EUR", "memo": "", "void": false, "amount": "1239.46"}
+{"entry": 979, "date": "2009-09-08", "account": "Aufwand:Büro:Porto", "currency": "EUR", "memo": "Standing order 74292", "void": false, "amount": "-429.98"}
+{"entry": 980, "date": "2009-09-12", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 981, "date": "2009-09-12", "account": "Aufwand:Büro:Porto", "currency": "EUR", "memo": "", "void": false, "amount": "16345.87"}
+{"entry": 982, "date": "2009-09-13", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "", "void": false, "amount": "3809.86"}
+{"entry": 983, "date": "2009-09-13", "account": "Aufwand:Büro:Porto", "currency": "JPY", "memo": "Réglé, réglé, réglé 97592; reversal of prior accrual; voir le détail en annexe; includes late-payment interest; approved by the regional controller; según contrato marco", "void": false, "amount": "4085"}
+{"entry": 984, "date": "2009-09-11", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "410274102741027", "void": false, "amount": "-636829115969"}
+{"entry": 985, "date": "2009-09-13", "account": "経費:交通費", "currency": "JPY", "memo": "日本日本日本 61270", "void": false, "amount": "4715"}
+{"entry": 986, "date": "2009-09-17", "account": "Kostnader:Resor", "currency": "EUR", "memo": "交通費 46828", "void": false, "amount": "-3231885505.65"}
+{"entry": 987, "date": "2009-09-15", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "Réglé, réglé, réglé 94560", "void": false, "amount": "-515803.46"}
+{"entry": 988, "date": "2009-09-18", "account": "Aufwand:Büro:Bedarf", "currency": "GBP", "memo": "", "void": false, "amount": "4203.08"}
+{"entry": 989, "date": "2009-08-18", "account": "Equity:Retained", "currency": "GBP", "memo": "Löhne 08/09", "void": false, "amount": "-3728.46"}
+{"entry": 990, "date": "2009-09-18", "account": "Charges:Déplacements:Hôtel", "currency": "GBP", "memo": "Ref    28106    ok; 月末締め翌月払い; samkvæmt samningi; según contrato marco; samkvæmt samningi; split across three cost centres; 月末締め翌月払い; 月末締め翌月払い", "void": false, "amount": "866.97"}
+{"entry": 991, "date": "2009-09-18", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "Zinsen Q3/09; 月末締め翌月払い; voir le détail en annexe; según contrato marco; see attached schedule; split across three cost centres; 月末締め翌月払い", "void": false, "amount": "-4697.38"}
+{"entry": 992, "date": "2009-09-18", "account": "経費:会議費", "currency": "GBP", "memo": "**** see file 47577 ****", "void": false, "amount": "-476.06"}
+{"entry": 993, "date": "2009-09-23", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "", "void": false, "amount": "0"}
+{"entry": 994, "date": "2009-09-26", "account": "Liabilities:Tax:Payroll", "currency": "KWD", "memo": "日本日本日本 30959", "void": false, "amount": "-3863.784"}
+{"entry": 995, "date": "2009-09-27", "account": "経費:会議費", "currency": "KWD", "memo": "Rechnung Nr. 7551", "void": false, "amount": "999.267"}
+{"entry": 996, "date": "2009-09-27", "account": "経費:会議費", "currency": "KWD", "memo": "éééééééééééééééééééééééééééééé 52994; see attached schedule; gemäß Rahmenvertrag; per the agreement signed on site; approved by the regional controller", "void": false, "amount": "99824.524"}
+{"entry": 997, "date": "2009-09-10", "account": "Aufwand:Büro:Porto", "currency": "KWD", "memo": "請求書 85334", "void": false, "amount": "1140.477"}
+{"entry": 998, "date": "2009-09-29", "account": "Assets:Receivables", "currency": "KWD", "memo": "Löhne 09/09; per the agreement signed on site; voir le détail en annexe; reversal of prior accrual; per the agreement signed on site; approved by the regional controller", "void": false, "amount": "614256.414"}
+{"entry": 999, "date": "2009-09-29", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "Übertrag ……… 2009-09", "void": false, "amount": "162574.17"}
+{"entry": 1000, "date": "2009-09-29", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "Rechnung Nr. 87854", "void": false, "amount": "2198.88"}
+{"entry": 1001, "date": "2009-09-29", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "", "void": false, "amount": "34386.72"}
+{"entry": 1002, "date": "2009-09-06", "account": "Försäljning:Sverige", "currency": "JPY", "memo": "Dîner client 89548", "void": false, "amount": "644"}
+{"entry": 1003, "date": "2009-09-29", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "Reçu n° 64488; approved by the regional controller; 月末締め翌月払い; includes late-payment interest; gemäß Rahmenvertrag; enligt avtal; per the agreement signed on site", "void": false, "amount": "4375.68"}
+{"entry": 1004, "date": "2009-10-03", "account": "経費:会議費", "currency": "GBP", "memo": "", "void": false, "amount": "1323.20"}
+{"entry": 1005, "date": "2009-10-05", "account": "Kostnader:Resor", "currency": "JPY", "memo": "Petty cash – 10/09", "void": false, "amount": "4481"}
+{"entry": 1006, "date": "2009-10-05", "account": "Aufwand:Büro:Porto", "currency": "KWD", "memo": "Stationery ----", "void": false, "amount": "234439.851"}
+{"entry": 1007, "date": "2009-10-07", "account": "経費:会議費", "currency": "KWD", "memo": "", "void": false, "amount": "-437476.631"}
+{"entry": 1008, "date": "2009-10-07", "account": "経費:会議費", "currency": "KWD", "memo": "Chq 19978; gemäß Rahmenvertrag; includes late-payment interest; samkvæmt samningi; 月末締め翌月払い; includes late-payment interest; voir le détail en annexe", "void": false, "amount": "596404.690"}
+{"entry": 1009, "date": "2009-09-12", "account": "Assets:Bank:Operating", "currency": "KWD", "memo": "", "void": false, "amount": "2568.399"}
+{"entry": 1010, "date": "2009-10-12", "account": "Ventas:España:Málaga", "currency": "JPY", "memo": "Transfer ------ 36271", "void": false, "amount": "-964759023446"}
+{"entry": 1011, "date": "2009-09-24", "account": "Försäljning:Sverige", "currency": "KWD", "memo": "", "void": false, "amount": "4900.761"}
+{"entry": 1012, "date": "2009-10-13", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "", "void": false, "amount": "1403"}
+{"entry": 1013, "date": "2009-10-13", "account": "Aufwand:Büro:Bedarf", "currency": "JPY", "memo": "Porto & Gebühren", "void": false, "amount": "3459"}
+{"entry": 1014, "date": "2009-10-15", "account": "Tekjur:Sala:Ísland", "currency": "JPY", "memo": "", "void": false, "amount": "890"}
+{"entry": 1015, "date": "2009-10-16", "account": "Aufwand:Büro:Porto", "currency": "JPY", "memo": "“Rush” order 77813; 月末締め翌月払い; gemäß Rahmenvertrag; samkvæmt samningi; gemäß Rahmenvertrag; enligt avtal; gemäß Rahmenvertrag; per the agreement signed on site", "void": false, "amount": "150"}
+{"entry": 1016, "date": "2009-10-17", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "", "void": false, "amount": "561925.06"}
+{"entry": 1017, "date": "2009-10-17", "account": "Charges:Déplacements:Train", "currency": "GBP", "memo": "Café Nero 37628", "void": false, "amount": "931.07"}
+{"entry": 1018, "date": "2009-10-17", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "Rechnung Nr. 20829", "void": false, "amount": "3301.69"}
+{"entry": 1019, "date": "2009-10-20", "account": "経費:会議費", "currency": "JPY", "memo": "Chq    58647", "void": false, "amount": "250"}
+{"entry": 1020, "date": "2009-10-20", "account": "経費:会議費", "currency": "JPY", "memo": "Chq 99106; reversal of prior accrual; reversal of prior accrual; voir le détail en annexe; approved by the regional controller; voir le détail en annexe; voir le détail en annexe", "void": false, "amount": "720144"}
+{"entry": 1021, "date": "2009-09-19", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "", "void": false, "amount": "-4695"}
+{"entry": 1022, "date": "2009-10-22", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "Ref    69772    ok", "void": false, "amount": "-4520.066"}
+{"entry": 1023, "date": "2009-10-22", "account": "経費:会議費", "currency": "EUR", "memo": "Reikningur 95896", "void": false, "amount": "3337.64"}
+{"entry": 1024, "date": "2009-10-23", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "ÄÖÜ ÄÖÜ ÄÖÜ 70844", "void": false, "amount": "3159.81"}
+{"entry": 1025, "date": "2009-10-27", "account": "Ventas:España:Madrid", "currency": "EUR", "memo": "", "void": false, "amount": "-2552485496.28"}
+{"entry": 1026, "date": "2009-10-15", "account": "経費:会議費", "currency": "EUR", "memo": "", "void": false, "amount": "7721496867.92"}
+{"entry": 1027, "date": "2009-11-01", "account": "Aufwand:Büro:Porto", "currency": "EUR", "memo": "Zinsen Q4/09", "void": false, "amount": "1551.26"}
+{"entry": 1028, "date": "2009-11-02", "account": "Tekjur:Sala:Ísland", "currency": "GBP", "memo": "Frais de réception — séminaire 66970", "void": false, "amount": "-497852.82"}
+{"entry": 1029, "date": "2009-11-02", "account": "経費:会議費", "currency": "GBP", "memo": "", "void": false, "amount": "-4588.06"}
+{"entry": 1030, "date": "2009-11-06", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "Bank chgs   11/09", "void": false, "amount": "249828.20"}
+{"entry": 1031, "date": "2009-11-10", "account": "Expenses:Travel:Hotel", "currency": "KWD", "memo": "Factura nº 11422", "void": false, "amount": "1778.312"}
+{"entry": 1032, "date": "2009-11-10", "account": "Liabilities:Tax:Payroll", "currency": "KWD", "memo": "30558 ........ 2009-11", "void": false, "amount": "398691.190"}
+{"entry": 1033, "date": "2009-11-10", "account": "Expenses:Office:Rent", "currency": "KWD", "memo": "Übertrag 2009-11", "void": false, "amount": "3516.715"}
+{"entry": 1034, "date": "2009-11-11", "account": "Expenses:Travel:Rail", "currency": "KWD", "memo": "Factura nº 97617", "void": false, "amount": "1595.391"}
+{"entry": 1035, "date": "2009-11-16", "account": "Aufwand:Büro:Miete", "currency": "KWD", "memo": "", "void": false, "amount": "-1104.931"}
+{"entry": 1036, "date": "2009-11-16", "account": "Expenses:Travel:Air", "currency": "KWD", "memo": "308003080030800", "void": false, "amount": "402237.592"}
+{"entry": 1037, "date": "2009-11-20", "account": "Expenses:Payroll:Benefits", "currency": "KWD", "memo": "注文:39090:確定", "void": false, "amount": "-520418.518"}
+{"entry": 1038, "date": "2009-11-20", "account": "Expenses:Travel:Air", "currency": "KWD", "memo": "", "void": false, "amount": "-4188.497"}
+{"entry": 1039, "date": "2009-11-25", "account": "Aufwand:Büro:Porto", "currency": "EUR", "memo": "Stationery --------------------", "void": false, "amount": "4889.87"}
+{"entry": 1040, "date": "2009-11-26", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "Factura nº 57244", "void": false, "amount": "1303.49"}
+{"entry": 1041, "date": "2009-11-27", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "", "void": false, "amount": "-873958.94"}
+{"entry": 1042, "date": "2009-11-28", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "交通費 48609", "void": false, "amount": "-886129.42"}
+{"entry": 1043, "date": "2009-12-02", "account": "Erlöse:Inland", "currency": "GBP", "memo": "Ω≈ç√ 99330 Ω≈ç√", "void": false, "amount": "-775.01"}
+{"entry": 1044, "date": "2009-12-07", "account": "Erlöse:Ausland", "currency": "GBP", "memo": "Frais d’agence 38790", "void": false, "amount": "274919.71"}
+{"entry": 1045, "date": "2009-12-08", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "Nómina 2009-12", "void": false, "amount": "3528.84"}
+{"entry": 1046, "date": "2009-11-25", "account": "経費:交際費", "currency": "GBP", "memo": "Stationery ----", "void": false, "amount": "795.56"}
+{"entry": 1047, "date": "2009-12-08", "account": "Aufwand:Büro:Porto", "currency": "EUR", "memo": "Petty cash – 12/09", "void": false, "amount": "3060.19"}
+{"entry": 1048, "date": "2009-12-09", "account": "経費:会議費", "currency": "GBP", "memo": "Reçu n° 56040", "void": false, "amount": "-3274.45"}
+{"entry": 1049, "date": "2009-12-09", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "Payment – ref 52263", "void": false, "amount": "391399.39"}
+{"entry": 1050, "date": "2009-12-12", "account": "経費:会議費", "currency": "EUR", "memo": "Chq 45378", "void": false, "amount": "-943.82"}
+{"entry": 1051, "date": "2009-12-17", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "éééééééééééééééééééééééééééééé 14653; 月末締め翌月払い; approved by the regional controller; see attached schedule; split across three cost centres", "void": false, "amount": "1586.26"}
+{"entry": 1052, "date": "2009-12-18", "account": "Erlöse:Inland", "currency": "EUR", "memo": "", "void": false, "amount": "1709.85"}
+{"entry": 1053, "date": "2009-12-18", "account": "Charges:Déplacements:Train", "currency": "EUR", "memo": "Nómina 2009-12", "void": false, "amount": "4507.89"}
+{"entry": 1054, "date": "2009-12-22", "account": "売上:海外", "currency": "EUR", "memo": "Rückerstattung 34888", "void": false, "amount": "278159.05"}
+{"entry": 1055, "date": "2009-12-26", "account": "Aufwand:Büro:Porto", "currency": "EUR", "memo": "Löhne 12/09; reversal of prior accrual; gemäß Rahmenvertrag; see attached schedule; según contrato marco; see attached schedule; voir le détail en annexe; 月末締め翌月払い", "void": false, "amount": "1346.10"}
+{"entry": 1056, "date": "2009-12-31", "account": "Aufwand:Büro:Porto", "currency": "JPY", "memo": "Factura nº 38343", "void": false, "amount": "77051"}
+{"entry": 1057, "date": "2009-12-31", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "Réf : 47407", "void": false, "amount": "-102920.15"}
+{"entry": 1058, "date": "2009-12-31", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "**** see file 58081 ****; see attached schedule; includes late-payment interest; per the agreement signed on site; per the agreement signed on site; gemäß Rahmenvertrag; 月末締め翌月払い", "void": false, "amount": "7435312925.33"}
+{"entry": 1059, "date": "2010-01-02", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "€ float top-up", "void": false, "amount": "923.86"}
+{"entry": 1060, "date": "2010-01-02", "account": "経費:会議費", "currency": "JPY", "memo": "**** see file 81016 ****", "void": false, "amount": "-849059"}
+{"entry": 1061, "date": "2010-01-02", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Inv   70232   paid", "void": false, "amount": "504979.15"}
+{"entry": 1062, "date": "2010-01-07", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "Transfer ------ 28743", "void": false, "amount": "-880.81"}
+{"entry": 1063, "date": "2010-01-07", "account": "経費:会議費", "currency": "GBP", "memo": "", "void": false, "amount": "-3877.88"}
+{"entry": 1064, "date": "2010-01-08", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Standing order 46911", "void": false, "amount": "15725.07"}
+{"entry": 1065, "date": "2009-12-16", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "Übertrag ……… 2009-12", "void": false, "amount": "-528.70"}
+{"entry": 1066, "date": "2010-01-08", "account": "Ventas:España:Málaga", "currency": "KWD", "memo": "Réf : 20785; 月末締め翌月払い; per the agreement signed on site; per the agreement signed on site; 月末締め翌月払い; enligt avtal; reversal of prior accrual; voir le détail en annexe", "void": false, "amount": "-3893.390"}
+{"entry": 1067, "date": "2010-01-02", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "日本日本日本 8584", "void": false, "amount": "6686552790546.04"}
+{"entry": 1068, "date": "2010-01-10", "account": "Ventas:España:Madrid", "currency": "GBP", "memo": "", "void": false, "amount": "533718.04"}
+{"entry": 1069, "date": "2009-12-17", "account": "Aufwand:Löhne", "currency": "GBP", "memo": "", "void": false, "amount": "-442733.21"}
+{"entry": 1070, "date": "2010-01-13", "account": "経費:会議費", "currency": "EUR", "memo": "éééééééééééééééééééééééééééééé 64281", "void": false, "amount": "-1595393818.27"}
+{"entry": 1071, "date": "2010-01-15", "account": "Revenue:Services", "currency": "EUR", "memo": "Œuvre sociale 81833", "void": false, "amount": "-4942.76"}
+{"entry": 1072, "date": "2010-01-17", "account": "Försäljning:Sverige", "currency": "JPY", "memo": "日本日本日本 72732", "void": false, "amount": "2036"}
+{"entry": 1073, "date": "2010-01-22", "account": "経費:会議費", "currency": "JPY", "memo": "Batch 2010-01: 99482: 99482", "void": false, "amount": "402445"}
+{"entry": 1074, "date": "2010-01-26", "account": "Gjöld:Laun", "currency": "EUR", "memo": "日本日本日本 82660", "void": false, "amount": "749990.64"}
+{"entry": 1075, "date": "2010-01-26", "account": "売上:国内", "currency": "EUR", "memo": "", "void": false, "amount": "-440.97"}
+{"entry": 1076, "date": "2010-01-31", "account": "Equity:Retained", "currency": "KWD", "memo": "€ float top-up", "void": false, "amount": "-271565493.468"}
+{"entry": 1077, "date": "2010-01-31", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "**** see file 30424 ****", "void": false, "amount": "4635.36"}
+{"entry": 1078, "date": "2010-01-31", "account": "Revenue:Services", "currency": "GBP", "memo": "Übertrag ——— 21011", "void": false, "amount": "3433.65"}
+{"entry": 1079, "date": "2010-01-31", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "", "void": false, "amount": "-8410941381.02"}
+{"entry": 1080, "date": "2010-01-31", "account": "経費:会議費", "currency": "GBP", "memo": "Inv   49981   paid", "void": false, "amount": "3665.65"}
+{"entry": 1081, "date": "2010-02-01", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 1082, "date": "2010-02-05", "account": "Assets:Receivables", "currency": "GBP", "memo": "Frais — 4030 — réglé", "void": false, "amount": "-2509.51"}
+{"entry": 1083, "date": "2010-02-08", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "", "void": false, "amount": "407780.11"}
+{"entry": 1084, "date": "2010-02-12", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "Facture n° 28626", "void": false, "amount": "868863.62"}
+{"entry": 1085, "date": "2010-02-17", "account": "Aufwand:Büro:Porto", "currency": "GBP", "memo": "", "void": false, "amount": "2853.35"}
+{"entry": 1086, "date": "2010-02-17", "account": "経費:会議費", "currency": "JPY", "memo": "Nómina 2010-02", "void": false, "amount": "3198"}
+{"entry": 1087, "date": "2010-02-17", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "Batch 2010-02: 53060: 53060", "void": false, "amount": "85.43"}
+{"entry": 1088, "date": "2010-02-18", "account": "経費:会議費", "currency": "GBP", "memo": "Frais de réception — séminaire 91843; 月末締め翌月払い; gemäß Rahmenvertrag; samkvæmt samningi; samkvæmt samningi; see attached schedule; split across three cost centres", "void": false, "amount": "869306.30"}
+{"entry": 1089, "date": "2010-02-22", "account": "Liabilities:Payables", "currency": "JPY", "memo": "86554 ........ 2010-02; see attached schedule; gemäß Rahmenvertrag; enligt avtal; reversal of prior accrual; reversal of prior accrual; see attached schedule; enligt avtal", "void": false, "amount": "2237"}
+{"entry": 1090, "date": "2010-02-22", "account": "経費:会議費", "currency": "KWD", "memo": "Café Nero 84853", "void": false, "amount": "3501.061"}
+{"entry": 1091, "date": "2010-02-26", "account": "Gjöld:Laun", "currency": "KWD", "memo": "", "void": false, "amount": "1561.903"}
+{"entry": 1092, "date": "2010-03-03", "account": "経費:会議費", "currency": "KWD", "memo": "", "void": false, "amount": "115.323"}
+{"entry": 1093, "date": "2010-03-06", "account": "経費:会議費", "currency": "KWD", "memo": "Réglé, réglé, réglé 38529", "void": false, "amount": "370500.008"}
+{"entry": 1094, "date": "2010-02-16", "account": "Equity:Retained", "currency": "KWD", "memo": "331423314233142", "void": false, "amount": "135.631"}
+{"entry": 1095, "date": "2010-03-07", "account": "Expenses:Travel:Air", "currency": "KWD", "memo": "", "void": false, "amount": "4111.355"}
+{"entry": 1096, "date": "2010-03-07", "account": "経費:会議費", "currency": "KWD", "memo": "Frais de réception — séminaire 17414", "void": false, "amount": "64948843.931"}
+{"entry": 1097, "date": "2010-03-09", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "", "void": false, "amount": "8636177663095"}
+{"entry": 1098, "date": "2010-03-11", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "Rechnung Nr. 55805", "void": false, "amount": "-3814"}

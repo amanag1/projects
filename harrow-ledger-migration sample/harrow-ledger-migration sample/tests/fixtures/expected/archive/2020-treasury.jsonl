@@ -1,0 +1,305 @@
+{"entry": 1, "date": "2020-01-10", "account": "Treasury:FX:Gains", "currency": "BHD", "memo": "", "void": true, "amount": "4544.705"}
+{"entry": 2, "date": "2020-01-14", "account": "Treasury:Deposits:Muscat", "currency": "BHD", "memo": "Deposit rollover 59034; reversal of prior accrual; approved by the regional controller; see attached schedule; 月末締め翌月払い; enligt avtal; see attached schedule; samkvæmt samningi", "void": false, "amount": "527354.344"}
+{"entry": 3, "date": "2020-01-14", "account": "Treasury:Bonds:Santiago", "currency": "BHD", "memo": "", "void": true, "amount": "2576.622"}
+{"entry": 4, "date": "2020-01-14", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "Revaluation 2020-01", "void": true, "amount": "611158.2094"}
+{"entry": 5, "date": "2020-01-15", "account": "Treasury:Deposits:Muscat", "currency": "CLF", "memo": "Deposit rollover 69123", "void": false, "amount": "2278.8186"}
+{"entry": 6, "date": "2020-01-20", "account": "Treasury:Deposits:Tokyo", "currency": "CLF", "memo": "Coupon 2020-01", "void": false, "amount": "-419.4273"}
+{"entry": 7, "date": "2020-01-24", "account": "Treasury:Cash:Reykjavik", "currency": "CLF", "memo": "Loan drawdown 81381", "void": false, "amount": "180.8854"}
+{"entry": 8, "date": "2020-01-14", "account": "Treasury:FX:Gains", "currency": "CLF", "memo": "Deal: 60463", "void": false, "amount": "-50.3657"}
+{"entry": 9, "date": "2020-01-24", "account": "Treasury:Cash:Reykjavik", "currency": "CLF", "memo": "Margin call 26385", "void": false, "amount": "4506.4148"}
+{"entry": 10, "date": "2020-01-26", "account": "Treasury:Cash:Zurich", "currency": "CLF", "memo": "Margin call 40585", "void": false, "amount": "1081.9636"}
+{"entry": 11, "date": "2020-01-30", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "Margin call 42716", "void": false, "amount": "45151055.5503"}
+{"entry": 12, "date": "2020-02-02", "account": "Treasury:Cash:Reykjavik", "currency": "CLF", "memo": "Margin call 55194", "void": true, "amount": "669703.6337"}
+{"entry": 13, "date": "2020-02-06", "account": "Treasury:Deposits:Tokyo", "currency": "CLF", "memo": "Deposit rollover 50880", "void": true, "amount": "4645.6016"}
+{"entry": 14, "date": "2020-02-09", "account": "Treasury:Loans:Seoul", "currency": "CLF", "memo": "", "void": false, "amount": "742165.7306"}
+{"entry": 15, "date": "2020-02-13", "account": "Treasury:Deposits:Tokyo", "currency": "BHD", "memo": "", "void": false, "amount": "142892.126"}
+{"entry": 16, "date": "2020-02-13", "account": "Treasury:Deposits:Muscat", "currency": "BHD", "memo": "Loan drawdown 90080", "void": true, "amount": "732102168.692"}
+{"entry": 17, "date": "2020-02-18", "account": "Treasury:Bonds:Santiago", "currency": "BHD", "memo": "Deposit rollover 79297", "void": false, "amount": "-318764.042"}
+{"entry": 18, "date": "2020-02-18", "account": "Treasury:Deposits:Kuwait", "currency": "BHD", "memo": "Deal: 40846; see attached schedule; includes late-payment interest; voir le détail en annexe; reversal of prior accrual; see attached schedule; reversal of prior accrual", "void": false, "amount": "-3569.591"}
+{"entry": 19, "date": "2020-02-18", "account": "Treasury:Loans:Seoul", "currency": "BHD", "memo": "", "void": false, "amount": "-69.679"}
+{"entry": 20, "date": "2020-02-22", "account": "Treasury:Cash:Zurich", "currency": "OMR", "memo": "FX spot deal 37351", "void": false, "amount": "309084205.313"}
+{"entry": 21, "date": "2020-02-26", "account": "Treasury:Loans:Seoul", "currency": "OMR", "memo": "Coupon 2020-02", "void": false, "amount": "381478.715"}
+{"entry": 22, "date": "2020-02-28", "account": "Treasury:Deposits:Muscat", "currency": "CHF", "memo": "", "void": false, "amount": "1885.01"}
+{"entry": 23, "date": "2020-03-01", "account": "Treasury:FX:Gains", "currency": "KRW", "memo": "Corrected", "void": false, "amount": "546625"}
+{"entry": 24, "date": "2020-03-03", "account": "Treasury:Interest:Received", "currency": "CHF", "memo": "", "void": false, "amount": "130264.68"}
+{"entry": 25, "date": "2020-03-07", "account": "Treasury:Interest:Received", "currency": "KRW", "memo": "Swap leg: 51430: fixed; 月末締め翌月払い; 月末締め翌月払い; see attached schedule; samkvæmt samningi; approved by the regional controller; 月末締め翌月払い", "void": false, "amount": "4848"}
+{"entry": 26, "date": "2020-03-09", "account": "Treasury:Loans:Seoul", "currency": "KRW", "memo": "", "void": false, "amount": "516"}
+{"entry": 27, "date": "2020-03-12", "account": "Treasury:Deposits:Muscat", "currency": "KRW", "memo": "Revaluation 2020-03", "void": false, "amount": "4588"}
+{"entry": 28, "date": "2020-03-13", "account": "Treasury:Bonds:Santiago", "currency": "KRW", "memo": "Margin call 68233", "void": false, "amount": "-2441"}
+{"entry": 29, "date": "2020-03-14", "account": "Treasury:FX:Gains", "currency": "USD", "memo": "Loan drawdown 93064", "void": false, "amount": "-876013.57"}
+{"entry": 30, "date": "2020-03-19", "account": "Treasury:FX:Losses", "currency": "USD", "memo": "Deal: 5778", "void": false, "amount": "427.73"}
+{"entry": 31, "date": "2020-03-22", "account": "Treasury:FX:Gains", "currency": "USD", "memo": "Margin call 70313", "void": false, "amount": "-567506.85"}
+{"entry": 32, "date": "2020-03-19", "account": "Treasury:Bonds:Santiago", "currency": "USD", "memo": "Deal: 18013", "void": false, "amount": "383.22"}
+{"entry": 33, "date": "2020-03-27", "account": "Treasury:Deposits:Muscat", "currency": "USD", "memo": "", "void": false, "amount": "580140608.66"}
+{"entry": 34, "date": "2020-03-31", "account": "Treasury:FX:Gains", "currency": "USD", "memo": "Swap leg: 32492: fixed", "void": false, "amount": "2238.24"}
+{"entry": 35, "date": "2020-02-20", "account": "Treasury:Interest:Received", "currency": "USD", "memo": "", "void": false, "amount": "693491.79"}
+{"entry": 36, "date": "2020-04-05", "account": "Treasury:Cash:Zurich", "currency": "USD", "memo": "", "void": false, "amount": "550621.54"}
+{"entry": 37, "date": "2020-04-08", "account": "Treasury:Interest:Received", "currency": "USD", "memo": "", "void": false, "amount": "-7851624053.63"}
+{"entry": 38, "date": "2020-04-10", "account": "Treasury:Loans:Seoul", "currency": "USD", "memo": "Coupon 2020-04", "void": true, "amount": "-588439.16"}
+{"entry": 39, "date": "2020-04-10", "account": "Treasury:Deposits:Tokyo", "currency": "USD", "memo": "Deposit rollover 22217", "void": false, "amount": "-1139.62"}
+{"entry": 40, "date": "2020-03-07", "account": "Treasury:Interest:Paid", "currency": "CHF", "memo": "Loan drawdown 38034; samkvæmt samningi; includes late-payment interest; per the agreement signed on site; split across three cost centres; split across three cost centres; gemäß Rahmenvertrag", "void": false, "amount": "-4113.77"}
+{"entry": 41, "date": "2020-04-10", "account": "Treasury:Deposits:Manama", "currency": "CHF", "memo": "", "void": false, "amount": "4029.28"}
+{"entry": 42, "date": "2020-04-12", "account": "Treasury:Bonds:Santiago", "currency": "CHF", "memo": "Deal: 76572", "void": false, "amount": "4112.78"}
+{"entry": 43, "date": "2020-04-16", "account": "Treasury:Interest:Paid", "currency": "CHF", "memo": "FX spot deal 48676", "void": false, "amount": "1821.09"}
+{"entry": 44, "date": "2020-04-16", "account": "Treasury:Deposits:Muscat", "currency": "CHF", "memo": "", "void": false, "amount": "3721.60"}
+{"entry": 45, "date": "2020-04-19", "account": "Treasury:Deposits:Manama", "currency": "CLF", "memo": "Deal: 63141", "void": false, "amount": "721518.8052"}
+{"entry": 46, "date": "2020-04-21", "account": "Treasury:FX:Losses", "currency": "OMR", "memo": "FX forward 43159", "void": true, "amount": "-3272.995"}
+{"entry": 47, "date": "2020-04-21", "account": "Treasury:Loans:Seoul", "currency": "OMR", "memo": "", "void": false, "amount": "0.000"}
+{"entry": 48, "date": "2020-04-16", "account": "Treasury:Interest:Received", "currency": "OMR", "memo": "", "void": false, "amount": "606978.210"}
+{"entry": 49, "date": "2020-04-21", "account": "Treasury:FX:Losses", "currency": "USD", "memo": "Deal: 18263", "void": true, "amount": "0.00"}
+{"entry": 50, "date": "2020-04-13", "account": "Treasury:FX:Losses", "currency": "JPY", "memo": "Margin call 32666", "void": false, "amount": "809850519107"}
+{"entry": 51, "date": "2020-04-24", "account": "Treasury:Interest:Received", "currency": "JPY", "memo": "Revaluation 2020-04", "void": false, "amount": "836377"}
+{"entry": 52, "date": "2020-04-24", "account": "Treasury:Interest:Received", "currency": "JPY", "memo": "Loan drawdown 31664", "void": false, "amount": "-31"}
+{"entry": 53, "date": "2020-04-25", "account": "Treasury:Interest:Received", "currency": "JPY", "memo": "Swap leg: 64940: fixed", "void": false, "amount": "844"}
+{"entry": 54, "date": "2020-04-30", "account": "Treasury:FX:Losses", "currency": "CLF", "memo": "", "void": false, "amount": "-2151.2712"}
+{"entry": 55, "date": "2020-04-30", "account": "Treasury:Bonds:Santiago", "currency": "CLF", "memo": "", "void": false, "amount": "4523.3561"}
+{"entry": 56, "date": "2020-05-05", "account": "Treasury:FX:Losses", "currency": "BHD", "memo": "Margin call 24380", "void": true, "amount": "870656.448"}
+{"entry": 57, "date": "2020-05-10", "account": "Treasury:Deposits:Muscat", "currency": "ISK", "memo": "FX forward 3666", "void": false, "amount": "-879129316111"}
+{"entry": 58, "date": "2020-05-14", "account": "Treasury:Deposits:Manama", "currency": "ISK", "memo": "Margin call 65449", "void": false, "amount": "889"}
+{"entry": 59, "date": "2020-05-14", "account": "Treasury:FX:Losses", "currency": "OMR", "memo": "Revaluation 2020-05", "void": false, "amount": "247675.315"}
+{"entry": 60, "date": "2020-05-13", "account": "Treasury:Loans:Seoul", "currency": "OMR", "memo": "Margin call 96791", "void": false, "amount": "273303.052"}
+{"entry": 61, "date": "2020-05-15", "account": "Treasury:Loans:Seoul", "currency": "OMR", "memo": "Interest 2020-05", "void": false, "amount": "3215.010"}
+{"entry": 62, "date": "2020-05-16", "account": "Treasury:Cash:Reykjavik", "currency": "OMR", "memo": "Interest 2020-05; includes late-payment interest; reversal of prior accrual; gemäß Rahmenvertrag; reversal of prior accrual; includes late-payment interest; split across three cost centres", "void": false, "amount": "-1180.600"}
+{"entry": 63, "date": "2020-05-17", "account": "Treasury:Deposits:Kuwait", "currency": "OMR", "memo": "", "void": false, "amount": "4474.525"}
+{"entry": 64, "date": "2020-05-18", "account": "Treasury:Interest:Received", "currency": "CHF", "memo": "Coupon 2020-05", "void": false, "amount": "499720.70"}
+{"entry": 65, "date": "2020-05-22", "account": "Treasury:Deposits:Kuwait", "currency": "KRW", "memo": "FX forward 27226", "void": false, "amount": "-2149"}
+{"entry": 66, "date": "2020-05-22", "account": "Treasury:FX:Gains", "currency": "KRW", "memo": "Loan drawdown 65910", "void": true, "amount": "1011"}
+{"entry": 67, "date": "2020-05-26", "account": "Treasury:Interest:Received", "currency": "KRW", "memo": "", "void": false, "amount": "173745"}
+{"entry": 68, "date": "2020-05-31", "account": "Treasury:Interest:Paid", "currency": "BHD", "memo": "Interest 2020-05", "void": false, "amount": "-1552.193"}
+{"entry": 69, "date": "2020-06-04", "account": "Treasury:Interest:Received", "currency": "CHF", "memo": "Revaluation 2020-06", "void": false, "amount": "4789.62"}
+{"entry": 70, "date": "2020-06-05", "account": "Treasury:Interest:Received", "currency": "CHF", "memo": "Revaluation 2020-06", "void": false, "amount": "-4980.78"}
+{"entry": 71, "date": "2020-06-05", "account": "Treasury:Interest:Paid", "currency": "CHF", "memo": "Revaluation 2020-06", "void": false, "amount": "-1464.38"}
+{"entry": 72, "date": "2020-06-10", "account": "Treasury:Deposits:Manama", "currency": "CHF", "memo": "Interest 2020-06", "void": false, "amount": "3588.66"}
+{"entry": 73, "date": "2020-06-10", "account": "Treasury:Interest:Received", "currency": "KRW", "memo": "Coupon 2020-06", "void": false, "amount": "1646"}
+{"entry": 74, "date": "2020-06-10", "account": "Treasury:FX:Losses", "currency": "KRW", "memo": "", "void": false, "amount": "-2573"}
+{"entry": 75, "date": "2020-06-10", "account": "Treasury:Deposits:Kuwait", "currency": "KRW", "memo": "Loan drawdown 36020", "void": false, "amount": "-4630"}
+{"entry": 76, "date": "2020-06-15", "account": "Treasury:Deposits:Kuwait", "currency": "KRW", "memo": "Margin call 77014", "void": false, "amount": "1705"}
+{"entry": 77, "date": "2020-06-15", "account": "Treasury:FX:Losses", "currency": "CHF", "memo": "FX forward 47064", "void": false, "amount": "-667370.36"}
+{"entry": 78, "date": "2020-06-16", "account": "Treasury:Loans:Seoul", "currency": "CHF", "memo": "", "void": false, "amount": "-5380410403.18"}
+{"entry": 79, "date": "2020-06-18", "account": "Treasury:FX:Gains", "currency": "KRW", "memo": "Deal: 88119", "void": false, "amount": "-532"}
+{"entry": 80, "date": "2020-06-19", "account": "Treasury:Deposits:Kuwait", "currency": "OMR", "memo": "", "void": false, "amount": "-1079.932"}
+{"entry": 81, "date": "2020-06-23", "account": "Treasury:Deposits:Tokyo", "currency": "ISK", "memo": "Coupon 2020-06", "void": false, "amount": "-165508"}
+{"entry": 82, "date": "2020-06-23", "account": "Treasury:Cash:Zurich", "currency": "KRW", "memo": "", "void": false, "amount": "444982"}
+{"entry": 83, "date": "2020-06-25", "account": "Treasury:Cash:Reykjavik", "currency": "KRW", "memo": "", "void": false, "amount": "55"}
+{"entry": 84, "date": "2020-06-26", "account": "Treasury:Deposits:Manama", "currency": "JPY", "memo": "Margin call 76414", "void": false, "amount": "2549"}
+{"entry": 85, "date": "2020-06-26", "account": "Treasury:FX:Losses", "currency": "JPY", "memo": "Loan drawdown 51568", "void": false, "amount": "1097"}
+{"entry": 86, "date": "2020-06-26", "account": "Treasury:Deposits:Manama", "currency": "JPY", "memo": "Loan drawdown 27079", "void": false, "amount": "826609"}
+{"entry": 87, "date": "2020-06-29", "account": "Treasury:Deposits:Kuwait", "currency": "BHD", "memo": "Loan drawdown 71307", "void": false, "amount": "286.509"}
+{"entry": 88, "date": "2020-07-02", "account": "Treasury:Deposits:Manama", "currency": "JPY", "memo": "Margin call 25134", "void": false, "amount": "823935553191"}
+{"entry": 89, "date": "2020-07-06", "account": "Treasury:Deposits:Kuwait", "currency": "JPY", "memo": "Interest 2020-07", "void": false, "amount": "-264754"}
+{"entry": 90, "date": "2020-07-07", "account": "Treasury:Bonds:Santiago", "currency": "JPY", "memo": "Coupon 2020-07", "void": false, "amount": "340856150407"}
+{"entry": 91, "date": "2020-07-01", "account": "Treasury:Interest:Received", "currency": "KRW", "memo": "Swap leg: 71729: fixed", "void": false, "amount": "657005"}
+{"entry": 92, "date": "2020-07-11", "account": "Treasury:Interest:Received", "currency": "KRW", "memo": "", "void": false, "amount": "3197"}
+{"entry": 93, "date": "2020-07-15", "account": "Treasury:Deposits:Muscat", "currency": "KRW", "memo": "FX spot deal 40482", "void": false, "amount": "882203"}
+{"entry": 94, "date": "2020-06-28", "account": "Treasury:Interest:Received", "currency": "JPY", "memo": "Coupon 2020-06", "void": false, "amount": "2136"}
+{"entry": 95, "date": "2020-07-16", "account": "Treasury:Cash:Reykjavik", "currency": "JPY", "memo": "", "void": false, "amount": "-4360"}
+{"entry": 96, "date": "2020-07-21", "account": "Treasury:Deposits:Manama", "currency": "JPY", "memo": "FX forward 28710", "void": false, "amount": "4510"}
+{"entry": 97, "date": "2020-07-21", "account": "Treasury:Deposits:Kuwait", "currency": "JPY", "memo": "Revaluation 2020-07", "void": false, "amount": "-2104"}
+{"entry": 98, "date": "2020-07-21", "account": "Treasury:Bonds:Oslo", "currency": "JPY", "memo": "Interest 2020-07", "void": false, "amount": "3625"}
+{"entry": 99, "date": "2020-07-26", "account": "Treasury:FX:Losses", "currency": "JPY", "memo": "Deal: 40719", "void": false, "amount": "-718881"}
+{"entry": 100, "date": "2020-06-29", "account": "Treasury:Bonds:Santiago", "currency": "JPY", "memo": "", "void": false, "amount": "-626631976404"}
+{"entry": 101, "date": "2020-07-04", "account": "Treasury:FX:Gains", "currency": "JPY", "memo": "Deal: 49539", "void": true, "amount": "657094"}
+{"entry": 102, "date": "2020-07-31", "account": "Treasury:Deposits:Tokyo", "currency": "JPY", "memo": "", "void": false, "amount": "410405729395"}
+{"entry": 103, "date": "2020-08-05", "account": "Treasury:Cash:Reykjavik", "currency": "BHD", "memo": "Loan drawdown 88753", "void": true, "amount": "-4357.493"}
+{"entry": 104, "date": "2020-08-08", "account": "Treasury:Cash:Zurich", "currency": "BHD", "memo": "Loan drawdown 2495", "void": false, "amount": "2645.438"}
+{"entry": 105, "date": "2020-08-10", "account": "Treasury:Bonds:Santiago", "currency": "USD", "memo": "FX forward 3292", "void": false, "amount": "3648.24"}
+{"entry": 106, "date": "2020-08-10", "account": "Treasury:FX:Losses", "currency": "BHD", "memo": "", "void": false, "amount": "2330.086"}
+{"entry": 107, "date": "2020-08-11", "account": "Treasury:Cash:Reykjavik", "currency": "ISK", "memo": "", "void": false, "amount": "166435"}
+{"entry": 108, "date": "2020-08-11", "account": "Treasury:Deposits:Kuwait", "currency": "ISK", "memo": "Deposit rollover 66096", "void": false, "amount": "3259"}
+{"entry": 109, "date": "2020-08-16", "account": "Treasury:Cash:Reykjavik", "currency": "ISK", "memo": "Coupon 2020-08", "void": false, "amount": "1509"}
+{"entry": 110, "date": "2020-08-16", "account": "Treasury:Loans:Seoul", "currency": "ISK", "memo": "Interest 2020-08", "void": false, "amount": "152409"}
+{"entry": 111, "date": "2020-08-16", "account": "Treasury:FX:Gains", "currency": "ISK", "memo": "Revaluation 2020-08", "void": true, "amount": "1659"}
+{"entry": 112, "date": "2020-08-16", "account": "Treasury:Interest:Received", "currency": "ISK", "memo": "Swap leg: 82921: fixed", "void": false, "amount": "261410"}
+{"entry": 113, "date": "2020-08-18", "account": "Treasury:Interest:Received", "currency": "ISK", "memo": "Deal: 9763", "void": false, "amount": "553658"}
+{"entry": 114, "date": "2020-08-03", "account": "Treasury:Bonds:Santiago", "currency": "ISK", "memo": "", "void": false, "amount": "-746094708315"}
+{"entry": 115, "date": "2020-08-19", "account": "Treasury:Loans:Seoul", "currency": "USD", "memo": "", "void": false, "amount": "5830222498.02"}
+{"entry": 116, "date": "2020-08-23", "account": "Treasury:Cash:Zurich", "currency": "ISK", "memo": "Deposit rollover 44430", "void": false, "amount": "778103"}
+{"entry": 117, "date": "2020-08-03", "account": "Treasury:Loans:Seoul", "currency": "BHD", "memo": "", "void": false, "amount": "-3336.150"}
+{"entry": 118, "date": "2020-08-24", "account": "Treasury:Deposits:Kuwait", "currency": "OMR", "memo": "FX spot deal 71072", "void": false, "amount": "809.266"}
+{"entry": 119, "date": "2020-08-26", "account": "Treasury:Deposits:Manama", "currency": "OMR", "memo": "FX spot deal 94024", "void": false, "amount": "-2986.442"}
+{"entry": 120, "date": "2020-08-27", "account": "Treasury:Deposits:Muscat", "currency": "OMR", "memo": "Coupon 2020-08", "void": false, "amount": "-836799620.771"}
+{"entry": 121, "date": "2020-08-29", "account": "Treasury:Deposits:Tokyo", "currency": "OMR", "memo": "Swap leg: 73308: fixed", "void": false, "amount": "3019.011"}
+{"entry": 122, "date": "2020-08-31", "account": "Treasury:Interest:Received", "currency": "OMR", "memo": "FX spot deal 10662", "void": false, "amount": "1841.081"}
+{"entry": 123, "date": "2020-08-31", "account": "Treasury:Deposits:Manama", "currency": "CLF", "memo": "FX forward 10460", "void": false, "amount": "1045.4128"}
+{"entry": 124, "date": "2020-08-31", "account": "Treasury:FX:Gains", "currency": "CLF", "memo": "Deposit rollover 58839", "void": false, "amount": "-240249.0689"}
+{"entry": 125, "date": "2020-08-31", "account": "Treasury:Bonds:Santiago", "currency": "CLF", "memo": "", "void": false, "amount": "140549.5588"}
+{"entry": 126, "date": "2020-09-05", "account": "Treasury:FX:Losses", "currency": "CLF", "memo": "FX forward 13520", "void": false, "amount": "-97647.2810"}
+{"entry": 127, "date": "2020-09-09", "account": "Treasury:Loans:Seoul", "currency": "USD", "memo": "Swap leg: 4748: fixed", "void": false, "amount": "-786617.38"}
+{"entry": 128, "date": "2020-09-11", "account": "Treasury:Interest:Paid", "currency": "USD", "memo": "Swap leg: 67265: fixed", "void": true, "amount": "244263.85"}
+{"entry": 129, "date": "2020-09-11", "account": "Treasury:Cash:Zurich", "currency": "USD", "memo": "Swap leg: 33870: fixed", "void": false, "amount": "584230.96"}
+{"entry": 130, "date": "2020-09-13", "account": "Treasury:Bonds:Santiago", "currency": "USD", "memo": "", "void": false, "amount": "3151557934.15"}
+{"entry": 131, "date": "2020-09-13", "account": "Treasury:Loans:Seoul", "currency": "USD", "memo": "Deposit rollover 84986", "void": false, "amount": "-2036.89"}
+{"entry": 132, "date": "2020-09-16", "account": "Treasury:Deposits:Tokyo", "currency": "JPY", "memo": "", "void": false, "amount": "197147"}
+{"entry": 133, "date": "2020-09-21", "account": "Treasury:Deposits:Muscat", "currency": "JPY", "memo": "Loan drawdown 38388", "void": false, "amount": "84793"}
+{"entry": 134, "date": "2020-09-21", "account": "Treasury:Deposits:Muscat", "currency": "JPY", "memo": "Coupon 2020-09", "void": false, "amount": "443"}
+{"entry": 135, "date": "2020-09-23", "account": "Treasury:Bonds:Santiago", "currency": "JPY", "memo": "Interest 2020-09", "void": false, "amount": "-4658"}
+{"entry": 136, "date": "2020-09-23", "account": "Treasury:FX:Losses", "currency": "JPY", "memo": "Revaluation 2020-09", "void": false, "amount": "-438602"}
+{"entry": 137, "date": "2020-09-28", "account": "Treasury:Interest:Paid", "currency": "JPY", "memo": "Margin call 1338", "void": false, "amount": "1040"}
+{"entry": 138, "date": "2020-10-01", "account": "Treasury:Cash:Reykjavik", "currency": "JPY", "memo": "FX forward 48913", "void": false, "amount": "-635"}
+{"entry": 139, "date": "2020-10-01", "account": "Treasury:Cash:Reykjavik", "currency": "JPY", "memo": "", "void": false, "amount": "2567"}
+{"entry": 140, "date": "2020-10-01", "account": "Treasury:FX:Losses", "currency": "JPY", "memo": "", "void": false, "amount": "-4006"}
+{"entry": 141, "date": "2020-10-01", "account": "Treasury:Interest:Received", "currency": "JPY", "memo": "", "void": false, "amount": "-162277"}
+{"entry": 142, "date": "2020-10-03", "account": "Treasury:Cash:Zurich", "currency": "JPY", "memo": "Margin call 2193", "void": false, "amount": "-705938"}
+{"entry": 143, "date": "2020-09-21", "account": "Treasury:Bonds:Santiago", "currency": "JPY", "memo": "", "void": false, "amount": "417936"}
+{"entry": 144, "date": "2020-10-05", "account": "Treasury:Bonds:Santiago", "currency": "JPY", "memo": "", "void": false, "amount": "4353"}
+{"entry": 145, "date": "2020-10-08", "account": "Treasury:Deposits:Kuwait", "currency": "JPY", "memo": "Deposit rollover 7031", "void": false, "amount": "-480888"}
+{"entry": 146, "date": "2020-10-09", "account": "Treasury:Deposits:Muscat", "currency": "KRW", "memo": "", "void": true, "amount": "-1028"}
+{"entry": 147, "date": "2020-10-13", "account": "Treasury:Deposits:Kuwait", "currency": "JPY", "memo": "", "void": false, "amount": "0"}
+{"entry": 148, "date": "2020-10-13", "account": "Treasury:Cash:Reykjavik", "currency": "OMR", "memo": "", "void": false, "amount": "3643.278"}
+{"entry": 149, "date": "2020-10-14", "account": "Treasury:Bonds:Santiago", "currency": "OMR", "memo": "Deal: 1987", "void": false, "amount": "796853.693"}
+{"entry": 150, "date": "2020-10-19", "account": "Treasury:Loans:Seoul", "currency": "KRW", "memo": "Deal: 71551", "void": true, "amount": "3381"}
+{"entry": 151, "date": "2020-10-21", "account": "Treasury:Cash:Reykjavik", "currency": "OMR", "memo": "", "void": false, "amount": "562608418.395"}
+{"entry": 152, "date": "2020-10-26", "account": "Treasury:Deposits:Tokyo", "currency": "OMR", "memo": "Coupon 2020-10", "void": false, "amount": "-4174.107"}
+{"entry": 153, "date": "2020-10-27", "account": "Treasury:Bonds:Oslo", "currency": "OMR", "memo": "Loan drawdown 2419", "void": false, "amount": "5.884"}
+{"entry": 154, "date": "2020-10-31", "account": "Treasury:Interest:Received", "currency": "OMR", "memo": "FX spot deal 28332; includes late-payment interest; enligt avtal; samkvæmt samningi; see attached schedule; 月末締め翌月払い; includes late-payment interest; voir le détail en annexe", "void": false, "amount": "-578784.688"}
+{"entry": 155, "date": "2020-10-31", "account": "Treasury:Deposits:Manama", "currency": "CLF", "memo": "", "void": false, "amount": "-1656.4505"}
+{"entry": 156, "date": "2020-11-05", "account": "Treasury:Interest:Paid", "currency": "CLF", "memo": "FX forward 36661", "void": false, "amount": "4141.6658"}
+{"entry": 157, "date": "2020-11-06", "account": "Treasury:Deposits:Manama", "currency": "CLF", "memo": "Revaluation 2020-11", "void": false, "amount": "2344.9849"}
+{"entry": 158, "date": "2020-11-06", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "Deal: 39455", "void": false, "amount": "-8131484543783.6787"}
+{"entry": 159, "date": "2020-11-09", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "Interest 2020-11", "void": false, "amount": "563396.3090"}
+{"entry": 160, "date": "2020-11-14", "account": "Treasury:Deposits:Tokyo", "currency": "CLF", "memo": "Margin call 88828", "void": false, "amount": "3479.2560"}
+{"entry": 161, "date": "2020-11-18", "account": "Treasury:FX:Gains", "currency": "CLF", "memo": "", "void": false, "amount": "-1468.8227"}
+{"entry": 162, "date": "2020-10-16", "account": "Treasury:FX:Gains", "currency": "CLF", "memo": "FX spot deal 25532", "void": false, "amount": "650952.0544"}
+{"entry": 163, "date": "2020-11-23", "account": "Treasury:Loans:Seoul", "currency": "KWD", "memo": "", "void": false, "amount": "2234.229"}
+{"entry": 164, "date": "2020-11-12", "account": "Treasury:Cash:Reykjavik", "currency": "JPY", "memo": "Deal: 27212", "void": true, "amount": "-4348"}
+{"entry": 165, "date": "2020-11-23", "account": "Treasury:Cash:Zurich", "currency": "KWD", "memo": "Interest 2020-11", "void": false, "amount": "-829504.828"}
+{"entry": 166, "date": "2020-11-24", "account": "Treasury:Interest:Paid", "currency": "KWD", "memo": "FX spot deal 93044", "void": false, "amount": "-1916.842"}
+{"entry": 167, "date": "2020-11-24", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "FX spot deal 41075", "void": false, "amount": "99537709.9764"}
+{"entry": 168, "date": "2020-11-25", "account": "Treasury:Deposits:Muscat", "currency": "CLF", "memo": "Swap leg: 49815: fixed; samkvæmt samningi; split across three cost centres; según contrato marco; samkvæmt samningi; split across three cost centres; reversal of prior accrual", "void": false, "amount": "786085.6073"}
+{"entry": 169, "date": "2020-11-25", "account": "Treasury:Interest:Paid", "currency": "USD", "memo": "", "void": false, "amount": "515270.68"}
+{"entry": 170, "date": "2020-11-25", "account": "Treasury:Interest:Received", "currency": "KRW", "memo": "Coupon 2020-11", "void": false, "amount": "-786035"}
+{"entry": 171, "date": "2020-11-30", "account": "Treasury:Interest:Received", "currency": "ISK", "memo": "", "void": true, "amount": "1124"}
+{"entry": 172, "date": "2020-12-02", "account": "Treasury:FX:Losses", "currency": "ISK", "memo": "", "void": false, "amount": "4313"}
+{"entry": 173, "date": "2020-12-02", "account": "Treasury:Cash:Zurich", "currency": "ISK", "memo": "Revaluation 2020-12", "void": false, "amount": "515302209481"}
+{"entry": 174, "date": "2020-12-02", "account": "Treasury:Deposits:Muscat", "currency": "ISK", "memo": "", "void": false, "amount": "-1527"}
+{"entry": 175, "date": "2020-12-05", "account": "Treasury:Deposits:Tokyo", "currency": "ISK", "memo": "Revaluation 2020-12", "void": false, "amount": "4873"}
+{"entry": 176, "date": "2020-12-05", "account": "Treasury:Deposits:Manama", "currency": "BHD", "memo": "Deal: 62888", "void": false, "amount": "386.020"}
+{"entry": 177, "date": "2020-12-05", "account": "Treasury:Deposits:Kuwait", "currency": "BHD", "memo": "Revaluation 2020-12", "void": false, "amount": "-256166.986"}
+{"entry": 178, "date": "2020-12-06", "account": "Treasury:Deposits:Tokyo", "currency": "BHD", "memo": "Deposit rollover 95034", "void": false, "amount": "708683.228"}
+{"entry": 179, "date": "2020-11-08", "account": "Treasury:FX:Losses", "currency": "CLF", "memo": "Revaluation 2020-11", "void": false, "amount": "4205.0766"}
+{"entry": 180, "date": "2020-12-06", "account": "Treasury:Interest:Paid", "currency": "BHD", "memo": "Swap leg: 64904: fixed", "void": false, "amount": "-1626.270"}
+{"entry": 181, "date": "2020-12-06", "account": "Treasury:Deposits:Muscat", "currency": "ISK", "memo": "", "void": false, "amount": "1640"}
+{"entry": 182, "date": "2020-12-09", "account": "Treasury:FX:Losses", "currency": "ISK", "memo": "", "void": true, "amount": "-3344"}
+{"entry": 183, "date": "2020-12-12", "account": "Treasury:Deposits:Manama", "currency": "CLF", "memo": "Margin call 80734", "void": false, "amount": "-433435.2102"}
+{"entry": 184, "date": "2020-12-16", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "FX spot deal 22883", "void": false, "amount": "2240.2464"}
+{"entry": 185, "date": "2020-12-17", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "FX spot deal 89199", "void": false, "amount": "-3475.4242"}
+{"entry": 186, "date": "2020-12-21", "account": "Treasury:Deposits:Manama", "currency": "CLF", "memo": "Deal: 9330", "void": false, "amount": "34078705.1725"}
+{"entry": 187, "date": "2020-12-02", "account": "Treasury:Deposits:Muscat", "currency": "CLF", "memo": "Loan drawdown 35267", "void": false, "amount": "-4500.4198"}
+{"entry": 188, "date": "2020-12-02", "account": "Treasury:Loans:Seoul", "currency": "OMR", "memo": "FX spot deal 67035", "void": false, "amount": "1112.620"}
+{"entry": 189, "date": "2020-12-22", "account": "Treasury:Deposits:Muscat", "currency": "OMR", "memo": "FX forward 21710", "void": false, "amount": "-794.968"}
+{"entry": 190, "date": "2020-12-22", "account": "Treasury:Loans:Seoul", "currency": "OMR", "memo": "Deposit rollover 29658", "void": false, "amount": "896585.057"}
+{"entry": 191, "date": "2020-12-22", "account": "Treasury:FX:Losses", "currency": "USD", "memo": "", "void": false, "amount": "-1839.59"}
+{"entry": 192, "date": "2020-12-20", "account": "Treasury:Deposits:Tokyo", "currency": "JPY", "memo": "Revaluation 2020-12", "void": false, "amount": "3939"}
+{"entry": 193, "date": "2020-11-14", "account": "Treasury:Deposits:Tokyo", "currency": "JPY", "memo": "", "void": false, "amount": "-3235"}
+{"entry": 194, "date": "2020-11-25", "account": "Treasury:Cash:Zurich", "currency": "JPY", "memo": "Swap leg: 40602: fixed", "void": false, "amount": "1256"}
+{"entry": 195, "date": "2020-12-22", "account": "Treasury:Bonds:Santiago", "currency": "KRW", "memo": "FX spot deal 37204", "void": false, "amount": "-781718"}
+{"entry": 196, "date": "2020-12-22", "account": "Treasury:Deposits:Tokyo", "currency": "KRW", "memo": "", "void": false, "amount": "4786"}
+{"entry": 197, "date": "2020-12-26", "account": "Treasury:Interest:Paid", "currency": "KRW", "memo": "Revaluation 2020-12", "void": false, "amount": "-24689"}
+{"entry": 198, "date": "2020-12-30", "account": "Treasury:FX:Losses", "currency": "KRW", "memo": "Deposit rollover 68061", "void": false, "amount": "-72105"}
+{"entry": 199, "date": "2021-01-01", "account": "Treasury:Deposits:Muscat", "currency": "KRW", "memo": "FX spot deal 22840", "void": false, "amount": "-2135"}
+{"entry": 200, "date": "2021-01-05", "account": "Treasury:Deposits:Manama", "currency": "KRW", "memo": "FX spot deal 21211", "void": false, "amount": "777844"}
+{"entry": 201, "date": "2021-01-10", "account": "Treasury:Cash:Reykjavik", "currency": "KRW", "memo": "Deal: 64003", "void": false, "amount": "4429"}
+{"entry": 202, "date": "2021-01-15", "account": "Treasury:Loans:Seoul", "currency": "KRW", "memo": "Loan drawdown 43363", "void": false, "amount": "713337"}
+{"entry": 203, "date": "2020-12-07", "account": "Treasury:FX:Losses", "currency": "KRW", "memo": "", "void": false, "amount": "-1550"}
+{"entry": 204, "date": "2021-01-16", "account": "Treasury:Interest:Received", "currency": "KRW", "memo": "Interest 2021-01", "void": false, "amount": "749823"}
+{"entry": 205, "date": "2021-01-16", "account": "Treasury:Interest:Received", "currency": "KRW", "memo": "Deal: 68567", "void": false, "amount": "4605"}
+{"entry": 206, "date": "2021-01-19", "account": "Treasury:Loans:Seoul", "currency": "USD", "memo": "Revaluation 2021-01", "void": true, "amount": "-3938.58"}
+{"entry": 207, "date": "2021-01-19", "account": "Treasury:FX:Gains", "currency": "USD", "memo": "", "void": false, "amount": "-224765.99"}
+{"entry": 208, "date": "2021-01-08", "account": "Treasury:Loans:Seoul", "currency": "USD", "memo": "", "void": false, "amount": "235.19"}
+{"entry": 209, "date": "2021-01-19", "account": "Treasury:Deposits:Tokyo", "currency": "USD", "memo": "Revaluation 2021-01", "void": false, "amount": "-2366.67"}
+{"entry": 210, "date": "2021-01-24", "account": "Treasury:FX:Gains", "currency": "OMR", "memo": "Margin call 92149", "void": false, "amount": "-2942.005"}
+{"entry": 211, "date": "2021-01-28", "account": "Treasury:Cash:Reykjavik", "currency": "OMR", "memo": "Margin call 27017", "void": false, "amount": "4955.506"}
+{"entry": 212, "date": "2021-01-28", "account": "Treasury:Deposits:Manama", "currency": "OMR", "memo": "Deal: 60922", "void": false, "amount": "4092.631"}
+{"entry": 213, "date": "2021-01-28", "account": "Treasury:Deposits:Muscat", "currency": "OMR", "memo": "FX spot deal 88484", "void": false, "amount": "272.623"}
+{"entry": 214, "date": "2021-01-29", "account": "Treasury:Interest:Paid", "currency": "OMR", "memo": "FX forward 84117; según contrato marco; per the agreement signed on site; samkvæmt samningi; enligt avtal; reversal of prior accrual; reversal of prior accrual; samkvæmt samningi", "void": false, "amount": "-3687.913"}
+{"entry": 215, "date": "2021-01-29", "account": "Treasury:Deposits:Muscat", "currency": "OMR", "memo": "Revaluation 2021-01", "void": false, "amount": "1859.419"}
+{"entry": 216, "date": "2021-01-29", "account": "Treasury:Deposits:Kuwait", "currency": "OMR", "memo": "", "void": false, "amount": "-2502.188"}
+{"entry": 217, "date": "2021-01-30", "account": "Treasury:Deposits:Kuwait", "currency": "KWD", "memo": "Margin call 27448", "void": false, "amount": "1172.590"}
+{"entry": 218, "date": "2021-02-02", "account": "Treasury:Deposits:Muscat", "currency": "KWD", "memo": "Deal: 94383", "void": false, "amount": "2641.338"}
+{"entry": 219, "date": "2021-02-04", "account": "Treasury:Deposits:Tokyo", "currency": "KWD", "memo": "Deal: 63926", "void": false, "amount": "3748.622"}
+{"entry": 220, "date": "2021-02-04", "account": "Treasury:Deposits:Kuwait", "currency": "KWD", "memo": "", "void": false, "amount": "4200.621"}
+{"entry": 221, "date": "2021-02-09", "account": "Treasury:Cash:Reykjavik", "currency": "KWD", "memo": "Loan drawdown 31837", "void": false, "amount": "798885.152"}
+{"entry": 222, "date": "2021-02-09", "account": "Treasury:Cash:Zurich", "currency": "ISK", "memo": "Swap leg: 87430: fixed", "void": false, "amount": "3260"}
+{"entry": 223, "date": "2021-02-13", "account": "Treasury:FX:Gains", "currency": "ISK", "memo": "FX spot deal 35111", "void": false, "amount": "-668"}
+{"entry": 224, "date": "2021-02-13", "account": "Treasury:FX:Gains", "currency": "OMR", "memo": "", "void": false, "amount": "0.000"}
+{"entry": 225, "date": "2021-02-14", "account": "Treasury:Deposits:Manama", "currency": "OMR", "memo": "", "void": false, "amount": "864912.029"}
+{"entry": 226, "date": "2021-02-17", "account": "Treasury:FX:Gains", "currency": "OMR", "memo": "", "void": false, "amount": "-3897.696"}
+{"entry": 227, "date": "2021-01-18", "account": "Treasury:Interest:Paid", "currency": "CHF", "memo": "Coupon 2021-01", "void": false, "amount": "-1148.96"}
+{"entry": 228, "date": "2021-02-17", "account": "Treasury:Bonds:Santiago", "currency": "CHF", "memo": "Interest 2021-02", "void": false, "amount": "-447.66"}
+{"entry": 229, "date": "2021-02-17", "account": "Treasury:Deposits:Tokyo", "currency": "ISK", "memo": "FX forward 65504", "void": false, "amount": "4070"}
+{"entry": 230, "date": "2021-02-21", "account": "Treasury:Loans:Seoul", "currency": "BHD", "memo": "", "void": false, "amount": "651867.413"}
+{"entry": 231, "date": "2021-02-26", "account": "Treasury:Loans:Seoul", "currency": "CLF", "memo": "Deposit rollover 64342", "void": false, "amount": "2095.6284"}
+{"entry": 232, "date": "2021-02-07", "account": "Treasury:FX:Losses", "currency": "JPY", "memo": "", "void": false, "amount": "1037"}
+{"entry": 233, "date": "2021-03-02", "account": "Treasury:Deposits:Tokyo", "currency": "CHF", "memo": "", "void": false, "amount": "-2026.68"}
+{"entry": 234, "date": "2021-03-02", "account": "Treasury:Cash:Zurich", "currency": "CHF", "memo": "Revaluation 2021-03", "void": false, "amount": "797172.42"}
+{"entry": 235, "date": "2021-03-05", "account": "Treasury:Loans:Seoul", "currency": "CHF", "memo": "FX spot deal 87659", "void": false, "amount": "781334496.27"}
+{"entry": 236, "date": "2021-03-07", "account": "Treasury:Cash:Zurich", "currency": "KWD", "memo": "", "void": false, "amount": "3173.506"}
+{"entry": 237, "date": "2021-03-10", "account": "Treasury:FX:Gains", "currency": "KWD", "memo": "FX forward 54443", "void": false, "amount": "-4094.366"}
+{"entry": 238, "date": "2021-03-15", "account": "Treasury:Deposits:Tokyo", "currency": "KWD", "memo": "Interest 2021-03", "void": false, "amount": "-3723.255"}
+{"entry": 239, "date": "2021-03-13", "account": "Treasury:FX:Gains", "currency": "KWD", "memo": "Revaluation 2021-03", "void": false, "amount": "-837120843.673"}
+{"entry": 240, "date": "2021-03-18", "account": "Treasury:FX:Losses", "currency": "USD", "memo": "", "void": false, "amount": "-3086.48"}
+{"entry": 241, "date": "2021-03-21", "account": "Treasury:FX:Losses", "currency": "USD", "memo": "Interest 2021-03", "void": false, "amount": "4706.64"}
+{"entry": 242, "date": "2021-03-24", "account": "Treasury:Loans:Seoul", "currency": "USD", "memo": "Coupon 2021-03", "void": false, "amount": "2669.65"}
+{"entry": 243, "date": "2021-03-27", "account": "Treasury:Deposits:Kuwait", "currency": "USD", "memo": "Interest 2021-03", "void": false, "amount": "1595.08"}
+{"entry": 244, "date": "2021-03-28", "account": "Treasury:Deposits:Tokyo", "currency": "USD", "memo": "FX forward 78658; enligt avtal; samkvæmt samningi; gemäß Rahmenvertrag; see attached schedule; split across three cost centres; reversal of prior accrual; reversal of prior accrual", "void": false, "amount": "-4676.94"}
+{"entry": 245, "date": "2021-04-02", "account": "Treasury:Deposits:Muscat", "currency": "USD", "memo": "", "void": false, "amount": "2308.46"}
+{"entry": 246, "date": "2021-03-21", "account": "Treasury:Deposits:Kuwait", "currency": "USD", "memo": "Coupon 2021-03", "void": false, "amount": "807211.74"}
+{"entry": 247, "date": "2021-04-04", "account": "Treasury:FX:Losses", "currency": "USD", "memo": "FX spot deal 52316", "void": false, "amount": "3225.43"}
+{"entry": 248, "date": "2021-03-24", "account": "Treasury:Deposits:Kuwait", "currency": "USD", "memo": "Interest 2021-03", "void": false, "amount": "935.55"}
+{"entry": 249, "date": "2021-04-09", "account": "Treasury:Deposits:Singapore", "currency": "USD", "memo": "FX forward 65252", "void": false, "amount": "-322651.49"}
+{"entry": 250, "date": "2021-04-13", "account": "Treasury:FX:Losses", "currency": "USD", "memo": "Loan drawdown 11238", "void": false, "amount": "-578769.60"}
+{"entry": 251, "date": "2021-04-15", "account": "Treasury:Cash:Reykjavik", "currency": "ISK", "memo": "Deposit rollover 99553", "void": false, "amount": "1704"}
+{"entry": 252, "date": "2021-04-11", "account": "Treasury:Deposits:Singapore", "currency": "ISK", "memo": "FX spot deal 85498", "void": false, "amount": "-437604296993"}
+{"entry": 253, "date": "2021-04-15", "account": "Treasury:Bonds:Santiago", "currency": "ISK", "memo": "Margin call 74989", "void": false, "amount": "-744"}
+{"entry": 254, "date": "2021-03-23", "account": "Treasury:Deposits:Singapore", "currency": "JPY", "memo": "Deal: 21627", "void": false, "amount": "624966"}
+{"entry": 255, "date": "2021-04-20", "account": "Treasury:Cash:Reykjavik", "currency": "JPY", "memo": "FX forward 81724", "void": false, "amount": "-7106145836402"}
+{"entry": 256, "date": "2021-04-20", "account": "Treasury:Bonds:Oslo", "currency": "CHF", "memo": "Loan drawdown 9480", "void": false, "amount": "174.13"}
+{"entry": 257, "date": "2021-03-17", "account": "Treasury:Interest:Received", "currency": "CHF", "memo": "", "void": false, "amount": "2831.90"}
+{"entry": 258, "date": "2021-03-15", "account": "Treasury:Deposits:Singapore", "currency": "CHF", "memo": "", "void": false, "amount": "5712673452933.96"}
+{"entry": 259, "date": "2021-04-22", "account": "Treasury:Cash:Zurich", "currency": "CHF", "memo": "", "void": false, "amount": "3431016593.23"}
+{"entry": 260, "date": "2021-04-26", "account": "Treasury:Deposits:Singapore", "currency": "CHF", "memo": "", "void": false, "amount": "4662.75"}
+{"entry": 261, "date": "2021-04-26", "account": "Treasury:Deposits:Singapore", "currency": "CHF", "memo": "Deal: 95693", "void": false, "amount": "506993.10"}
+{"entry": 262, "date": "2021-04-30", "account": "Treasury:Cash:Reykjavik", "currency": "KWD", "memo": "", "void": false, "amount": "144877.096"}
+{"entry": 263, "date": "2021-05-02", "account": "Treasury:Interest:Received", "currency": "CHF", "memo": "", "void": false, "amount": "-532028.90"}
+{"entry": 264, "date": "2021-05-02", "account": "Treasury:Interest:Received", "currency": "CHF", "memo": "Loan drawdown 45776", "void": false, "amount": "1697.82"}
+{"entry": 265, "date": "2021-05-07", "account": "Treasury:Interest:Received", "currency": "CHF", "memo": "FX forward 76124", "void": false, "amount": "615360.00"}
+{"entry": 266, "date": "2021-05-07", "account": "Treasury:Bonds:Santiago", "currency": "CHF", "memo": "FX spot deal 21487", "void": false, "amount": "720292.13"}
+{"entry": 267, "date": "2021-05-07", "account": "Treasury:Bonds:Santiago", "currency": "CHF", "memo": "Interest 2021-05", "void": false, "amount": "599.67"}
+{"entry": 268, "date": "2021-04-03", "account": "Treasury:Deposits:Manama", "currency": "KRW", "memo": "Deal: 61794", "void": false, "amount": "-259312"}
+{"entry": 269, "date": "2021-05-12", "account": "Treasury:Cash:Reykjavik", "currency": "KWD", "memo": "Deposit rollover 69364", "void": false, "amount": "-430264.276"}
+{"entry": 270, "date": "2021-04-17", "account": "Treasury:Bonds:Oslo", "currency": "KWD", "memo": "FX spot deal 80630", "void": false, "amount": "-3606.743"}
+{"entry": 271, "date": "2021-05-14", "account": "Treasury:Interest:Paid", "currency": "CLF", "memo": "Loan drawdown 56806", "void": false, "amount": "-2127.8326"}
+{"entry": 272, "date": "2021-05-17", "account": "Treasury:Interest:Received", "currency": "BHD", "memo": "Loan drawdown 67887", "void": false, "amount": "3335.057"}
+{"entry": 273, "date": "2021-05-19", "account": "Treasury:Bonds:Oslo", "currency": "BHD", "memo": "Loan drawdown 60277", "void": false, "amount": "4359.325"}
+{"entry": 274, "date": "2021-05-21", "account": "Treasury:Deposits:Singapore", "currency": "USD", "memo": "", "void": false, "amount": "-373.75"}
+{"entry": 275, "date": "2021-05-22", "account": "Treasury:Interest:Received", "currency": "USD", "memo": "Swap leg: 69783: fixed", "void": false, "amount": "4955.28"}
+{"entry": 276, "date": "2021-05-27", "account": "Treasury:FX:Gains", "currency": "USD", "memo": "", "void": false, "amount": "3216.87"}
+{"entry": 277, "date": "2021-05-27", "account": "Treasury:Deposits:Singapore", "currency": "USD", "memo": "Revaluation 2021-05", "void": false, "amount": "1088.38"}
+{"entry": 278, "date": "2021-05-29", "account": "Treasury:Interest:Paid", "currency": "USD", "memo": "FX forward 57399", "void": false, "amount": "563337.95"}
+{"entry": 279, "date": "2021-05-30", "account": "Treasury:Bonds:Oslo", "currency": "USD", "memo": "Interest 2021-05", "void": false, "amount": "4571.56"}
+{"entry": 280, "date": "2021-05-31", "account": "Treasury:Bonds:Oslo", "currency": "USD", "memo": "Deposit rollover 36238", "void": false, "amount": "4729.49"}
+{"entry": 281, "date": "2021-05-31", "account": "Treasury:Deposits:Tokyo", "currency": "USD", "memo": "Coupon 2021-05", "void": false, "amount": "692110.20"}
+{"entry": 282, "date": "2021-06-05", "account": "Treasury:Deposits:Tokyo", "currency": "USD", "memo": "Revaluation 2021-06", "void": false, "amount": "-914.48"}
+{"entry": 283, "date": "2021-06-06", "account": "Treasury:Loans:Seoul", "currency": "CLF", "memo": "", "void": false, "amount": "4943.9234"}
+{"entry": 284, "date": "2021-06-08", "account": "Treasury:FX:Gains", "currency": "CLF", "memo": "Revaluation 2021-06", "void": false, "amount": "-2880.2830"}
+{"entry": 285, "date": "2021-05-06", "account": "Treasury:Deposits:Manama", "currency": "BHD", "memo": "Loan drawdown 79414", "void": false, "amount": "233382.893"}
+{"entry": 286, "date": "2021-06-08", "account": "Treasury:FX:Gains", "currency": "BHD", "memo": "Loan drawdown 22687", "void": true, "amount": "2614.421"}
+{"entry": 287, "date": "2021-06-13", "account": "Treasury:Deposits:Manama", "currency": "BHD", "memo": "Interest 2021-06", "void": false, "amount": "738827807.632"}
+{"entry": 288, "date": "2021-06-14", "account": "Treasury:Bonds:Oslo", "currency": "ISK", "memo": "", "void": false, "amount": "0"}
+{"entry": 289, "date": "2021-05-23", "account": "Treasury:Bonds:Santiago", "currency": "ISK", "memo": "Coupon 2021-05", "void": false, "amount": "601462"}
+{"entry": 290, "date": "2021-06-16", "account": "Treasury:FX:Losses", "currency": "ISK", "memo": "", "void": false, "amount": "1131"}
+{"entry": 291, "date": "2021-06-21", "account": "Treasury:Bonds:Oslo", "currency": "ISK", "memo": "", "void": false, "amount": "4103"}
+{"entry": 292, "date": "2021-06-22", "account": "Treasury:FX:Gains", "currency": "CLF", "memo": "Revaluation 2021-06", "void": false, "amount": "-617810.3208"}
+{"entry": 293, "date": "2021-06-24", "account": "Treasury:Interest:Paid", "currency": "KRW", "memo": "", "void": false, "amount": "-4792"}
+{"entry": 294, "date": "2021-06-29", "account": "Treasury:Bonds:Oslo", "currency": "USD", "memo": "Loan drawdown 89989", "void": false, "amount": "4654.81"}
+{"entry": 295, "date": "2021-07-04", "account": "Treasury:Bonds:Oslo", "currency": "USD", "memo": "", "void": false, "amount": "2210057227.97"}
+{"entry": 296, "date": "2021-07-06", "account": "Treasury:Bonds:Oslo", "currency": "USD", "memo": "FX forward 58332", "void": false, "amount": "3600.31"}
+{"entry": 297, "date": "2021-07-11", "account": "Treasury:Deposits:Manama", "currency": "USD", "memo": "FX forward 75013", "void": false, "amount": "1014.29"}
+{"entry": 298, "date": "2021-06-21", "account": "Treasury:Deposits:Manama", "currency": "USD", "memo": "Coupon 2021-06", "void": false, "amount": "633910.48"}
+{"entry": 299, "date": "2021-07-11", "account": "Treasury:Bonds:Oslo", "currency": "USD", "memo": "Interest 2021-07", "void": false, "amount": "-3826.37"}
+{"entry": 300, "date": "2021-07-10", "account": "Treasury:Bonds:Oslo", "currency": "USD", "memo": "Deal: 45967", "void": false, "amount": "-525010.71"}
+{"entry": 301, "date": "2021-06-02", "account": "Treasury:Loans:Seoul", "currency": "USD", "memo": "Coupon 2021-06", "void": false, "amount": "658.57"}
+{"entry": 302, "date": "2021-07-10", "account": "Treasury:Deposits:Kuwait", "currency": "KWD", "memo": "Loan drawdown 46382", "void": false, "amount": "-1554.296"}
+{"entry": 303, "date": "2021-07-08", "account": "Treasury:Bonds:Oslo", "currency": "KWD", "memo": "Deposit rollover 49413", "void": false, "amount": "427.802"}
+{"entry": 304, "date": "2021-07-05", "account": "Treasury:Bonds:Oslo", "currency": "CLF", "memo": "Deposit rollover 37832", "void": false, "amount": "338626.4888"}
+{"entry": 305, "date": "2021-07-15", "account": "Treasury:Deposits:Kuwait", "currency": "CLF", "memo": "Margin call 15174", "void": false, "amount": "-3460.6664"}

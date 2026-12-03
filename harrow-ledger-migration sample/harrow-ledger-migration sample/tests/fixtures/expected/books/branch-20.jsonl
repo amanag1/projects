@@ -1,0 +1,164 @@
+{"entry": 1, "date": "2003-02-11", "account": "Expenses:Office:Rent", "currency": "JPY", "memo": "", "void": false, "amount": "-1273"}
+{"entry": 2, "date": "2003-02-12", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "PO: 83872", "void": false, "amount": "2209"}
+{"entry": 3, "date": "2003-03-01", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "Transfer ref 43546", "void": false, "amount": "-622"}
+{"entry": 4, "date": "2003-03-14", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "Expense claim 59827", "void": false, "amount": "819321"}
+{"entry": 5, "date": "2003-03-28", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "", "void": false, "amount": "-533230"}
+{"entry": 6, "date": "2003-04-06", "account": "Liabilities:Tax:VAT", "currency": "JPY", "memo": "Expense claim 24330", "void": false, "amount": "4805"}
+{"entry": 7, "date": "2003-04-20", "account": "Assets:Receivables", "currency": "JPY", "memo": "Quarterly rent 2003-04", "void": false, "amount": "725"}
+{"entry": 8, "date": "2003-04-24", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "Supplier credit note 22118", "void": false, "amount": "1546"}
+{"entry": 9, "date": "2003-05-14", "account": "Equity:Retained", "currency": "JPY", "memo": "PO: 78291", "void": false, "amount": "-536931"}
+{"entry": 10, "date": "2003-06-01", "account": "Equity:Retained", "currency": "JPY", "memo": "", "void": false, "amount": "15"}
+{"entry": 11, "date": "2003-06-20", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "Batch 2003-06: payroll", "void": false, "amount": "152504"}
+{"entry": 12, "date": "2003-07-09", "account": "Liabilities:Payables", "currency": "JPY", "memo": "Card settlement 38386", "void": false, "amount": "500491363358"}
+{"entry": 13, "date": "2003-07-17", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "Invoice 31276 part payment", "void": false, "amount": "-4158"}
+{"entry": 14, "date": "2003-07-17", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Transfer ref 49346", "void": false, "amount": "4123"}
+{"entry": 15, "date": "2003-07-18", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "", "void": false, "amount": "1429"}
+{"entry": 16, "date": "2003-07-18", "account": "Liabilities:Payables", "currency": "JPY", "memo": "Card settlement 89835", "void": false, "amount": "-178231"}
+{"entry": 17, "date": "2003-07-22", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "Transfer ref 93448", "void": false, "amount": "66406379424"}
+{"entry": 18, "date": "2003-08-10", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "", "void": false, "amount": "-2327"}
+{"entry": 19, "date": "2003-08-18", "account": "Liabilities:Tax:VAT", "currency": "JPY", "memo": "", "void": false, "amount": "3730"}
+{"entry": 20, "date": "2003-09-04", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "", "void": false, "amount": "865760"}
+{"entry": 21, "date": "2003-09-19", "account": "Assets:Receivables", "currency": "JPY", "memo": "", "void": false, "amount": "475"}
+{"entry": 22, "date": "2003-10-04", "account": "Revenue:Services", "currency": "JPY", "memo": "Expense claim 89400", "void": false, "amount": "1207"}
+{"entry": 23, "date": "2003-10-24", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "Refund RMA-47809", "void": false, "amount": "-353557"}
+{"entry": 24, "date": "2003-11-03", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "Expense claim 84726", "void": false, "amount": "686310"}
+{"entry": 25, "date": "2003-11-13", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Invoice 97759", "void": false, "amount": "1150"}
+{"entry": 26, "date": "2003-11-14", "account": "Assets:Receivables", "currency": "JPY", "memo": "Supplier credit note 86493", "void": false, "amount": "-585452728392"}
+{"entry": 27, "date": "2003-11-17", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "Refund RMA-74474", "void": false, "amount": "4909"}
+{"entry": 28, "date": "2003-11-28", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "", "void": false, "amount": "3807"}
+{"entry": 29, "date": "2003-12-15", "account": "Assets:Receivables", "currency": "JPY", "memo": "Supplier credit note 34201", "void": false, "amount": "219791"}
+{"entry": 30, "date": "2003-12-29", "account": "Assets:Receivables", "currency": "JPY", "memo": "Supplier credit note 98340", "void": false, "amount": "-2092"}
+{"entry": 31, "date": "2003-12-31", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "VAT return 2003-12", "void": false, "amount": "2048"}
+{"entry": 32, "date": "2004-01-01", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "", "void": false, "amount": "26948"}
+{"entry": 33, "date": "2004-01-11", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "VAT return 2004-01", "void": false, "amount": "382711095610"}
+{"entry": 34, "date": "2004-01-16", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "Expense claim 43068", "void": false, "amount": "4781"}
+{"entry": 35, "date": "2004-01-16", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "Invoice 99119", "void": false, "amount": "819803"}
+{"entry": 36, "date": "2004-02-04", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Transfer ref 85304", "void": false, "amount": "7898"}
+{"entry": 37, "date": "2004-02-04", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "VAT return 2004-02", "void": false, "amount": "0"}
+{"entry": 38, "date": "2004-02-19", "account": "Revenue:Services", "currency": "JPY", "memo": "Transfer ref 75764", "void": false, "amount": "505"}
+{"entry": 39, "date": "2004-02-22", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "", "void": false, "amount": "2473"}
+{"entry": 40, "date": "2004-03-11", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "PO: 82012", "void": false, "amount": "-2780"}
+{"entry": 41, "date": "2004-03-14", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "PO: 58497", "void": false, "amount": "-27787"}
+{"entry": 42, "date": "2004-03-18", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "Expense claim 64421", "void": false, "amount": "-2254"}
+{"entry": 43, "date": "2004-03-29", "account": "Assets:Receivables", "currency": "JPY", "memo": "VAT return 2004-03", "void": false, "amount": "-697557"}
+{"entry": 44, "date": "2004-04-07", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Card settlement 98567", "void": false, "amount": "-113395231169"}
+{"entry": 45, "date": "2004-04-07", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "", "void": false, "amount": "-1452"}
+{"entry": 46, "date": "2004-04-08", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "Transfer ref 5443", "void": false, "amount": "-312863"}
+{"entry": 47, "date": "2004-04-09", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "VAT return 2004-04", "void": false, "amount": "-772713"}
+{"entry": 48, "date": "2004-04-25", "account": "Liabilities:Payables", "currency": "JPY", "memo": "VAT return 2004-04", "void": false, "amount": "-910"}
+{"entry": 49, "date": "2004-05-01", "account": "Liabilities:Payables", "currency": "JPY", "memo": "VAT return 2004-05", "void": false, "amount": "0"}
+{"entry": 50, "date": "2004-05-04", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "Batch 2004-05: payroll", "void": false, "amount": "2614"}
+{"entry": 51, "date": "2004-05-16", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "Transfer ref 58647", "void": false, "amount": "828543"}
+{"entry": 52, "date": "2004-06-03", "account": "Equity:Retained", "currency": "JPY", "memo": "Ref: 89446: approved", "void": false, "amount": "4761"}
+{"entry": 53, "date": "2004-06-15", "account": "Equity:Retained", "currency": "JPY", "memo": "PO: 20484", "void": false, "amount": "723693"}
+{"entry": 54, "date": "2004-07-04", "account": "Assets:Receivables", "currency": "JPY", "memo": "Supplier credit note 14494", "void": false, "amount": "3102"}
+{"entry": 55, "date": "2004-07-23", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "PO: 51679", "void": false, "amount": "4747"}
+{"entry": 56, "date": "2004-07-29", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "Quarterly rent 2004-07", "void": false, "amount": "957365993776"}
+{"entry": 57, "date": "2004-07-29", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "", "void": false, "amount": "288549"}
+{"entry": 58, "date": "2004-07-30", "account": "Revenue:Services", "currency": "JPY", "memo": "Card settlement 63404", "void": false, "amount": "-234630"}
+{"entry": 59, "date": "2004-08-10", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Supplier credit note 85462", "void": false, "amount": "3522"}
+{"entry": 60, "date": "2004-08-30", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "Payroll 2004-08", "void": false, "amount": "-2535"}
+{"entry": 61, "date": "2004-09-05", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "PO: 54095", "void": false, "amount": "-2390"}
+{"entry": 62, "date": "2004-09-08", "account": "Assets:Receivables", "currency": "JPY", "memo": "Supplier credit note 48601", "void": false, "amount": "-3300"}
+{"entry": 63, "date": "2004-09-28", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "Supplier credit note 94525", "void": false, "amount": "609044"}
+{"entry": 64, "date": "2004-10-18", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "", "void": false, "amount": "-5392579935418"}
+{"entry": 65, "date": "2004-10-20", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "", "void": false, "amount": "2800"}
+{"entry": 66, "date": "2004-10-24", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "Quarterly rent 2004-10", "void": false, "amount": "4584"}
+{"entry": 67, "date": "2004-10-25", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "", "void": false, "amount": "-155537"}
+{"entry": 68, "date": "2004-11-09", "account": "Equity:Retained", "currency": "JPY", "memo": "Ref: 42457: approved", "void": false, "amount": "1380"}
+{"entry": 69, "date": "2004-11-13", "account": "Liabilities:Tax:VAT", "currency": "JPY", "memo": "Refund RMA-71970", "void": false, "amount": "3033"}
+{"entry": 70, "date": "2004-11-17", "account": "Assets:Receivables", "currency": "JPY", "memo": "PO: 69162", "void": false, "amount": "272521"}
+{"entry": 71, "date": "2004-11-29", "account": "Assets:Receivables", "currency": "JPY", "memo": "Expense claim 39053", "void": false, "amount": "-1669"}
+{"entry": 72, "date": "2004-12-17", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "Payroll 2004-12", "void": false, "amount": "4696"}
+{"entry": 73, "date": "2004-12-24", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "Invoice 85110", "void": false, "amount": "490846"}
+{"entry": 74, "date": "2005-01-06", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "", "void": false, "amount": "2948"}
+{"entry": 75, "date": "2005-01-24", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "", "void": false, "amount": "267"}
+{"entry": 76, "date": "2005-01-24", "account": "Expenses:Office:Rent", "currency": "JPY", "memo": "Payroll 2005-01", "void": false, "amount": "3260"}
+{"entry": 77, "date": "2005-01-31", "account": "Liabilities:Payables", "currency": "JPY", "memo": "", "void": false, "amount": "389636276360"}
+{"entry": 78, "date": "2005-02-11", "account": "Revenue:Services", "currency": "JPY", "memo": "Invoice 80516", "void": false, "amount": "-3330"}
+{"entry": 79, "date": "2005-03-02", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Quarterly rent 2005-03", "void": false, "amount": "-2012"}
+{"entry": 80, "date": "2005-03-11", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "VAT return 2005-03", "void": false, "amount": "4966"}
+{"entry": 81, "date": "2005-03-22", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "Invoice 16909 part payment", "void": false, "amount": "4190"}
+{"entry": 82, "date": "2005-03-23", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "Accrual 2005-03", "void": false, "amount": "882450"}
+{"entry": 83, "date": "2005-03-30", "account": "Revenue:Services", "currency": "JPY", "memo": "Supplier credit note 24025", "void": false, "amount": "-3108"}
+{"entry": 84, "date": "2005-04-09", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "Invoice 46535", "void": false, "amount": "3947"}
+{"entry": 85, "date": "2005-04-29", "account": "Assets:Receivables", "currency": "JPY", "memo": "", "void": false, "amount": "1375"}
+{"entry": 86, "date": "2005-04-30", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "", "void": false, "amount": "3426"}
+{"entry": 87, "date": "2005-05-08", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "Invoice 94223 part payment", "void": false, "amount": "832038974084"}
+{"entry": 88, "date": "2005-05-19", "account": "Assets:Receivables", "currency": "JPY", "memo": "", "void": false, "amount": "166149584145"}
+{"entry": 89, "date": "2005-06-06", "account": "Liabilities:Payables", "currency": "JPY", "memo": "", "void": false, "amount": "-4514"}
+{"entry": 90, "date": "2005-06-26", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "Refund RMA-31986", "void": false, "amount": "-3082"}
+{"entry": 91, "date": "2005-07-04", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "", "void": false, "amount": "1165"}
+{"entry": 92, "date": "2005-07-05", "account": "Expenses:Office:Rent", "currency": "JPY", "memo": "Card settlement 45814", "void": false, "amount": "150850149680"}
+{"entry": 93, "date": "2005-07-23", "account": "Equity:Retained", "currency": "JPY", "memo": "PO: 89806", "void": false, "amount": "836704375038"}
+{"entry": 94, "date": "2005-08-11", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "Payroll 2005-08", "void": false, "amount": "561962"}
+{"entry": 95, "date": "2005-08-27", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "PO: 46352", "void": false, "amount": "153"}
+{"entry": 96, "date": "2005-08-30", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "PO: 58388", "void": false, "amount": "1155"}
+{"entry": 97, "date": "2005-09-02", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "Payroll 2005-09", "void": false, "amount": "456332"}
+{"entry": 98, "date": "2005-09-08", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "Refund RMA-61806", "void": false, "amount": "195"}
+{"entry": 99, "date": "2005-09-20", "account": "Equity:Retained", "currency": "JPY", "memo": "Invoice 59068 part payment", "void": false, "amount": "855389"}
+{"entry": 100, "date": "2005-10-02", "account": "Liabilities:Payables", "currency": "JPY", "memo": "Payroll 2005-10", "void": false, "amount": "2301"}
+{"entry": 101, "date": "2005-10-14", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "Transfer ref 38627", "void": false, "amount": "1468"}
+{"entry": 102, "date": "2005-10-18", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "Quarterly rent 2005-10", "void": false, "amount": "699"}
+{"entry": 103, "date": "2005-10-19", "account": "Assets:Bank:Operating", "currency": "JPY", "memo": "Invoice 92797", "void": false, "amount": "-124"}
+{"entry": 104, "date": "2005-10-30", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "", "void": false, "amount": "770"}
+{"entry": 105, "date": "2005-11-11", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "Transfer ref 42586", "void": false, "amount": "-2535"}
+{"entry": 106, "date": "2005-11-15", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "Expense claim 19407", "void": false, "amount": "0"}
+{"entry": 107, "date": "2005-12-01", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "Expense claim 76461", "void": false, "amount": "0"}
+{"entry": 108, "date": "2005-12-09", "account": "Revenue:Services", "currency": "JPY", "memo": "", "void": false, "amount": "177496"}
+{"entry": 109, "date": "2005-12-16", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "", "void": false, "amount": "-2671"}
+{"entry": 110, "date": "2006-01-05", "account": "Assets:Bank:Operating", "currency": "JPY", "memo": "Supplier credit note 85493", "void": false, "amount": "1664"}
+{"entry": 111, "date": "2006-01-08", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "Quarterly rent 2006-01", "void": false, "amount": "2055"}
+{"entry": 112, "date": "2006-01-09", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "Transfer ref 6021", "void": false, "amount": "-810"}
+{"entry": 113, "date": "2006-01-23", "account": "Expenses:Office:Rent", "currency": "JPY", "memo": "", "void": false, "amount": "703540"}
+{"entry": 114, "date": "2006-01-23", "account": "Assets:Receivables", "currency": "JPY", "memo": "Ref: 17322: approved", "void": false, "amount": "-474459"}
+{"entry": 115, "date": "2006-01-27", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "", "void": false, "amount": "2400"}
+{"entry": 116, "date": "2006-01-31", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "PO: 20008", "void": false, "amount": "3405"}
+{"entry": 117, "date": "2006-02-01", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "Expense claim 21730", "void": false, "amount": "-161797"}
+{"entry": 118, "date": "2006-02-01", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "Ref: 65801: approved", "void": false, "amount": "2660"}
+{"entry": 119, "date": "2006-02-19", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "Invoice 1171", "void": false, "amount": "4598"}
+{"entry": 120, "date": "2006-03-06", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Card settlement 68980", "void": false, "amount": "912149097282"}
+{"entry": 121, "date": "2006-03-14", "account": "Assets:Receivables", "currency": "JPY", "memo": "VAT return 2006-03", "void": false, "amount": "-453458"}
+{"entry": 122, "date": "2006-03-17", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "", "void": false, "amount": "1240"}
+{"entry": 123, "date": "2006-03-21", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "Expense claim 79487", "void": false, "amount": "-686763"}
+{"entry": 124, "date": "2006-04-06", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "Transfer ref 52350", "void": false, "amount": "-1795"}
+{"entry": 125, "date": "2006-04-07", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "Expense claim 96912", "void": false, "amount": "308042"}
+{"entry": 126, "date": "2006-04-19", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "", "void": false, "amount": "621"}
+{"entry": 127, "date": "2006-05-02", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "", "void": false, "amount": "-2397"}
+{"entry": 128, "date": "2006-05-02", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "PO: 28896", "void": false, "amount": "4764"}
+{"entry": 129, "date": "2006-05-21", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "Invoice 58073 part payment", "void": false, "amount": "-221238776615"}
+{"entry": 130, "date": "2006-05-25", "account": "Revenue:Services", "currency": "JPY", "memo": "", "void": false, "amount": "-4308"}
+{"entry": 131, "date": "2006-06-09", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "Expense claim 68497", "void": false, "amount": "-519401"}
+{"entry": 132, "date": "2006-06-14", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "", "void": false, "amount": "1858"}
+{"entry": 133, "date": "2006-06-29", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "", "void": false, "amount": "4490"}
+{"entry": 134, "date": "2006-07-06", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "Supplier credit note 30931", "void": false, "amount": "-118853316550"}
+{"entry": 135, "date": "2006-07-26", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "", "void": false, "amount": "730593341616"}
+{"entry": 136, "date": "2006-08-13", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "Invoice 37178 part payment", "void": false, "amount": "2951"}
+{"entry": 137, "date": "2006-08-28", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "Transfer ref 28555", "void": false, "amount": "2068"}
+{"entry": 138, "date": "2006-09-10", "account": "Revenue:Services", "currency": "JPY", "memo": "Ref: 21577: approved", "void": false, "amount": "-2079"}
+{"entry": 139, "date": "2006-09-24", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "Refund RMA-65330", "void": false, "amount": "2154"}
+{"entry": 140, "date": "2006-09-26", "account": "Liabilities:Tax:VAT", "currency": "JPY", "memo": "Transfer ref 39454", "void": false, "amount": "733067"}
+{"entry": 141, "date": "2006-09-27", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "Ref: 10550: approved", "void": false, "amount": "4730"}
+{"entry": 142, "date": "2006-10-12", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "Batch 2006-10: payroll", "void": false, "amount": "751019304642"}
+{"entry": 143, "date": "2006-10-30", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "Invoice 85985", "void": false, "amount": "-2241"}
+{"entry": 144, "date": "2006-11-13", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "", "void": false, "amount": "3892"}
+{"entry": 145, "date": "2006-11-17", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "PO: 72835", "void": false, "amount": "-783876"}
+{"entry": 146, "date": "2006-11-24", "account": "Equity:Retained", "currency": "JPY", "memo": "VAT return 2006-11", "void": false, "amount": "2988"}
+{"entry": 147, "date": "2006-12-10", "account": "Liabilities:Tax:VAT", "currency": "JPY", "memo": "VAT return 2006-12", "void": false, "amount": "1309"}
+{"entry": 148, "date": "2006-12-20", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "Ref: 15685: approved", "void": false, "amount": "-202785"}
+{"entry": 149, "date": "2006-12-27", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "PO: 78934", "void": false, "amount": "3913"}
+{"entry": 150, "date": "2007-01-09", "account": "Liabilities:Tax:Payroll", "currency": "JPY", "memo": "Transfer ref 15554", "void": false, "amount": "819"}
+{"entry": 151, "date": "2007-01-22", "account": "Revenue:Sales:EU", "currency": "JPY", "memo": "", "void": false, "amount": "64309395595"}
+{"entry": 152, "date": "2007-02-05", "account": "Liabilities:Payables", "currency": "JPY", "memo": "Quarterly rent 2007-02", "void": false, "amount": "4375"}
+{"entry": 153, "date": "2007-02-24", "account": "Assets:Receivables", "currency": "JPY", "memo": "Supplier credit note 80426", "void": false, "amount": "3538"}
+{"entry": 154, "date": "2007-03-13", "account": "Equity:Retained", "currency": "JPY", "memo": "Invoice 25079", "void": false, "amount": "-1893"}
+{"entry": 155, "date": "2007-03-30", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "", "void": false, "amount": "-802332774685"}
+{"entry": 156, "date": "2007-04-17", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "Batch 2007-04: payroll", "void": false, "amount": "564530"}
+{"entry": 157, "date": "2007-05-06", "account": "Expenses:Office:Rent", "currency": "JPY", "memo": "Expense claim 77562", "void": false, "amount": "4531"}
+{"entry": 158, "date": "2007-05-13", "account": "Expenses:Travel:Air", "currency": "JPY", "memo": "Payroll 2007-05", "void": false, "amount": "2815"}
+{"entry": 159, "date": "2007-06-02", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "Quarterly rent 2007-06", "void": false, "amount": "1058"}
+{"entry": 160, "date": "2007-06-05", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "Ref: 6048: approved", "void": false, "amount": "-1991"}
+{"entry": 161, "date": "2007-06-15", "account": "Liabilities:Payables", "currency": "JPY", "memo": "Payroll 2007-06", "void": false, "amount": "770151"}
+{"entry": 162, "date": "2007-06-29", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "Payroll 2007-06", "void": false, "amount": "4858"}
+{"entry": 163, "date": "2007-07-13", "account": "Revenue:Sales:UK", "currency": "JPY", "memo": "", "void": false, "amount": "-4229"}
+{"entry": 164, "date": "2007-07-21", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "", "void": false, "amount": "8417307573789"}

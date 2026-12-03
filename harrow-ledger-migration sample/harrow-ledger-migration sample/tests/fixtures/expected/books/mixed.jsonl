@@ -1,0 +1,575 @@
+{"entry": 1, "date": "1995-06-06", "account": "Expenses:Payroll:Benefits", "currency": "JPY", "memo": "PO: 39174", "void": true, "amount": "2208"}
+{"entry": 2, "date": "1995-06-08", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Card settlement 41059", "void": true, "amount": "-840093"}
+{"entry": 3, "date": "1995-06-08", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "Margin call 68385", "void": false, "amount": "4057"}
+{"entry": 4, "date": "1995-06-08", "account": "Expenses:Payroll:Salaries", "currency": "JPY", "memo": "PO: 15980", "void": true, "amount": "-524951"}
+{"entry": 5, "date": "1995-06-08", "account": "Treasury:Bonds:Santiago", "currency": "JPY", "memo": "Quarterly rent 1995-06", "void": false, "amount": "-3023"}
+{"entry": 6, "date": "1995-06-12", "account": "Treasury:FX:Losses", "currency": "DEM", "memo": "", "void": true, "amount": "-863984.93"}
+{"entry": 7, "date": "1995-06-15", "account": "Treasury:Loans:Seoul", "currency": "DEM", "memo": "Batch 1995-06: payroll", "void": false, "amount": "2921900006.42"}
+{"entry": 8, "date": "1995-06-17", "account": "Treasury:Deposits:Muscat", "currency": "DEM", "memo": "PO: 85214", "void": false, "amount": "-997.76"}
+{"entry": 9, "date": "1995-06-10", "account": "Expenses:Payroll:Benefits", "currency": "DEM", "memo": "Transfer ref 42403", "void": true, "amount": "221540.62"}
+{"entry": 10, "date": "1995-06-19", "account": "Expenses:Payroll:Benefits", "currency": "DEM", "memo": "Supplier credit note 2060", "void": false, "amount": "545619.87"}
+{"entry": 11, "date": "1995-05-10", "account": "Expenses:Office:Rent", "currency": "DEM", "memo": "", "void": true, "amount": "680371.51"}
+{"entry": 12, "date": "1995-06-21", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Coupon 1995-06", "void": false, "amount": "2535151588380"}
+{"entry": 13, "date": "1995-06-24", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "FX forward 91102", "void": false, "amount": "-442182"}
+{"entry": 14, "date": "1995-06-25", "account": "Treasury:Interest:Received", "currency": "KWD", "memo": "VAT return 1995-06", "void": false, "amount": "-2351.449"}
+{"entry": 15, "date": "1995-06-30", "account": "Equity:Retained", "currency": "KWD", "memo": "Accrual 1995-06", "void": false, "amount": "59.110"}
+{"entry": 16, "date": "1995-06-07", "account": "Treasury:Loans:Seoul", "currency": "KWD", "memo": "Batch 1995-06: payroll", "void": false, "amount": "581430.161"}
+{"entry": 17, "date": "1995-07-03", "account": "Revenue:Sales:EU", "currency": "KWD", "memo": "PO: 43117", "void": true, "amount": "-500070892.733"}
+{"entry": 18, "date": "1995-07-08", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "Loan drawdown 94769", "void": false, "amount": "-96514064439"}
+{"entry": 19, "date": "1995-07-09", "account": "Treasury:Deposits:Kuwait", "currency": "CLF", "memo": "", "void": true, "amount": "-3533.2228"}
+{"entry": 20, "date": "1995-07-11", "account": "Revenue:Sales:EU", "currency": "FRF", "memo": "Deal: 88254", "void": true, "amount": "169679.61"}
+{"entry": 21, "date": "1995-07-15", "account": "Treasury:Deposits:Tokyo", "currency": "FRF", "memo": "", "void": false, "amount": "-574857.34"}
+{"entry": 22, "date": "1995-07-17", "account": "Expenses:Office:Rent", "currency": "FRF", "memo": "Deal: 87834", "void": true, "amount": "-1615.75"}
+{"entry": 23, "date": "1995-07-20", "account": "Treasury:Deposits:Kuwait", "currency": "FRF", "memo": "Expense claim 68292", "void": false, "amount": "1181.27"}
+{"entry": 24, "date": "1995-07-24", "account": "Expenses:Payroll:Salaries", "currency": "FRF", "memo": "Coupon 1995-07", "void": false, "amount": "-1918.30"}
+{"entry": 25, "date": "1995-07-24", "account": "Treasury:FX:Losses", "currency": "FRF", "memo": "Margin call 71181", "void": false, "amount": "444.11"}
+{"entry": 26, "date": "1995-07-26", "account": "Treasury:Cash:Zurich", "currency": "KRW", "memo": "Refund RMA-62242", "void": false, "amount": "2093"}
+{"entry": 27, "date": "1995-07-29", "account": "Assets:Bank:Payroll", "currency": "KRW", "memo": "Interest 1995-07", "void": false, "amount": "2725"}
+{"entry": 28, "date": "1995-08-02", "account": "Treasury:FX:Losses", "currency": "KRW", "memo": "", "void": false, "amount": "2148"}
+{"entry": 29, "date": "1995-08-03", "account": "Revenue:Sales:EU", "currency": "KRW", "memo": "Accrual 1995-08", "void": false, "amount": "-3895"}
+{"entry": 30, "date": "1995-08-06", "account": "Revenue:Sales:EU", "currency": "KRW", "memo": "", "void": false, "amount": "2751"}
+{"entry": 31, "date": "1995-08-10", "account": "Expenses:Travel:Rail", "currency": "KRW", "memo": "Interest 1995-08", "void": true, "amount": "4478"}
+{"entry": 32, "date": "1995-07-12", "account": "Treasury:FX:Gains", "currency": "KRW", "memo": "", "void": false, "amount": "414"}
+{"entry": 33, "date": "1995-08-13", "account": "Assets:Bank:Operating", "currency": "CLF", "memo": "Revaluation 1995-08", "void": false, "amount": "744191.8111"}
+{"entry": 34, "date": "1995-08-13", "account": "Treasury:Interest:Received", "currency": "ITL", "memo": "Refund RMA-93471", "void": false, "amount": "-664"}
+{"entry": 35, "date": "1995-08-16", "account": "Treasury:Cash:Zurich", "currency": "SEK", "memo": "Coupon 1995-08", "void": true, "amount": "887.89"}
+{"entry": 36, "date": "1995-08-19", "account": "Revenue:Services", "currency": "SEK", "memo": "", "void": false, "amount": "4222.73"}
+{"entry": 37, "date": "1995-08-19", "account": "Treasury:Deposits:Tokyo", "currency": "ISK", "memo": "PO: 4897", "void": false, "amount": "-886770"}
+{"entry": 38, "date": "1995-08-24", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Supplier credit note 98348", "void": false, "amount": "891519"}
+{"entry": 39, "date": "1995-08-24", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Batch 1995-08: payroll", "void": false, "amount": "4665"}
+{"entry": 40, "date": "1995-08-27", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "", "void": false, "amount": "4486"}
+{"entry": 41, "date": "1995-08-27", "account": "Treasury:Bonds:Santiago", "currency": "DEM", "memo": "Loan drawdown 20830", "void": false, "amount": "4220.16"}
+{"entry": 42, "date": "1995-08-22", "account": "Treasury:Loans:Seoul", "currency": "DEM", "memo": "", "void": false, "amount": "4599.42"}
+{"entry": 43, "date": "1995-08-06", "account": "Treasury:Deposits:Kuwait", "currency": "DEM", "memo": "Deal: 29473", "void": false, "amount": "2344.10"}
+{"entry": 44, "date": "1995-08-28", "account": "Treasury:FX:Gains", "currency": "CHF", "memo": "Transfer ref 79252", "void": false, "amount": "640460.02"}
+{"entry": 45, "date": "1995-09-01", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "Payroll 1995-09", "void": false, "amount": "2075.24"}
+{"entry": 46, "date": "1995-09-01", "account": "Treasury:Deposits:Muscat", "currency": "JPY", "memo": "Batch 1995-09: payroll", "void": false, "amount": "451452668177"}
+{"entry": 47, "date": "1995-09-06", "account": "Treasury:FX:Gains", "currency": "USD", "memo": "Loan drawdown 22047", "void": true, "amount": "-1643.72"}
+{"entry": 48, "date": "1995-09-06", "account": "Treasury:Deposits:Kuwait", "currency": "USD", "memo": "", "void": false, "amount": "-408.72"}
+{"entry": 49, "date": "1995-09-09", "account": "Expenses:Office:Rent", "currency": "USD", "memo": "Card settlement 77929", "void": false, "amount": "-2654.16"}
+{"entry": 50, "date": "1995-09-10", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "Margin call 65958", "void": true, "amount": "-3835.10"}
+{"entry": 51, "date": "1995-09-10", "account": "Treasury:Deposits:Manama", "currency": "EUR", "memo": "Accrual 1995-09", "void": false, "amount": "9633521475.76"}
+{"entry": 52, "date": "1995-09-15", "account": "Liabilities:Tax:Payroll", "currency": "CLF", "memo": "Transfer ref 2985", "void": false, "amount": "747598.6958"}
+{"entry": 53, "date": "1995-09-16", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "Payroll 1995-09", "void": false, "amount": "2638.4964"}
+{"entry": 54, "date": "1995-09-20", "account": "Revenue:Sales:EU", "currency": "CHF", "memo": "Swap leg: 3066: fixed", "void": false, "amount": "-3750679244.10"}
+{"entry": 55, "date": "1995-09-20", "account": "Treasury:FX:Losses", "currency": "JPY", "memo": "Swap leg: 42564: fixed", "void": true, "amount": "137373"}
+{"entry": 56, "date": "1995-09-22", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "", "void": false, "amount": "804835167271"}
+{"entry": 57, "date": "1995-09-22", "account": "Expenses:Travel:Rail", "currency": "JPY", "memo": "", "void": true, "amount": "363263"}
+{"entry": 58, "date": "1995-09-24", "account": "Treasury:Deposits:Muscat", "currency": "JPY", "memo": "Invoice 66345 part payment", "void": false, "amount": "2600"}
+{"entry": 59, "date": "1995-09-25", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "Payroll 1995-09", "void": false, "amount": "-331367.50"}
+{"entry": 60, "date": "1995-09-26", "account": "Treasury:FX:Gains", "currency": "CHF", "memo": "Supplier credit note 39693", "void": true, "amount": "-8880574068.30"}
+{"entry": 61, "date": "1995-10-01", "account": "Revenue:Services", "currency": "CHF", "memo": "Accrual 1995-10", "void": true, "amount": "0.00"}
+{"entry": 62, "date": "1995-10-05", "account": "Liabilities:Payables", "currency": "CHF", "memo": "Invoice 76383 part payment", "void": true, "amount": "1796.08"}
+{"entry": 63, "date": "1995-10-06", "account": "Equity:Retained", "currency": "CHF", "memo": "", "void": false, "amount": "-4200.02"}
+{"entry": 64, "date": "1995-10-11", "account": "Treasury:FX:Losses", "currency": "CHF", "memo": "FX forward 23966", "void": false, "amount": "2595.60"}
+{"entry": 65, "date": "1995-10-16", "account": "Expenses:Travel:Air", "currency": "CHF", "memo": "Invoice 60804", "void": false, "amount": "-3076.82"}
+{"entry": 66, "date": "1995-10-21", "account": "Treasury:FX:Gains", "currency": "CHF", "memo": "Swap leg: 77866: fixed", "void": false, "amount": "3367.87"}
+{"entry": 67, "date": "1995-10-21", "account": "Expenses:Travel:Hotel", "currency": "CHF", "memo": "FX spot deal 69090", "void": false, "amount": "407070.92"}
+{"entry": 68, "date": "1995-10-21", "account": "Treasury:Interest:Paid", "currency": "CHF", "memo": "Revaluation 1995-10", "void": false, "amount": "560.56"}
+{"entry": 69, "date": "1995-10-21", "account": "Expenses:Office:Rent", "currency": "CHF", "memo": "Payroll 1995-10", "void": false, "amount": "4462.27"}
+{"entry": 70, "date": "1995-10-24", "account": "Revenue:Sales:US", "currency": "SEK", "memo": "", "void": true, "amount": "2941.47"}
+{"entry": 71, "date": "1995-10-25", "account": "Expenses:Office:Rent", "currency": "OMR", "memo": "Swap leg: 28921: fixed", "void": false, "amount": "3013.299"}
+{"entry": 72, "date": "1995-10-26", "account": "Revenue:Sales:US", "currency": "OMR", "memo": "", "void": false, "amount": "3805.605"}
+{"entry": 73, "date": "1995-10-27", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "Swap leg: 72106: fixed", "void": false, "amount": "8653439812.53"}
+{"entry": 74, "date": "1995-10-28", "account": "Treasury:Loans:Seoul", "currency": "EUR", "memo": "Card settlement 15984", "void": false, "amount": "362.24"}
+{"entry": 75, "date": "1995-11-02", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "Card settlement 4085", "void": true, "amount": "5488376513.17"}
+{"entry": 76, "date": "1995-11-07", "account": "Assets:Receivables", "currency": "EUR", "memo": "PO: 62202", "void": false, "amount": "52.37"}
+{"entry": 77, "date": "1995-11-08", "account": "Treasury:FX:Gains", "currency": "EUR", "memo": "", "void": false, "amount": "2318.97"}
+{"entry": 78, "date": "1995-11-10", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Margin call 46369", "void": true, "amount": "628659.79"}
+{"entry": 79, "date": "1995-11-15", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "Deposit rollover 37738", "void": false, "amount": "4699.70"}
+{"entry": 80, "date": "1995-11-15", "account": "Treasury:Deposits:Muscat", "currency": "GBP", "memo": "Revaluation 1995-11", "void": false, "amount": "748298.63"}
+{"entry": 81, "date": "1995-11-15", "account": "Treasury:Deposits:Kuwait", "currency": "GBP", "memo": "Revaluation 1995-11", "void": false, "amount": "-4351.76"}
+{"entry": 82, "date": "1995-11-14", "account": "Treasury:Deposits:Manama", "currency": "GBP", "memo": "", "void": false, "amount": "2439.96"}
+{"entry": 83, "date": "1995-11-15", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "Deposit rollover 23736", "void": false, "amount": "-127854.01"}
+{"entry": 84, "date": "2085-04-04", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Card settlement 72174", "void": false, "amount": "-434412.74"}
+{"entry": 85, "date": "1995-11-17", "account": "Treasury:Interest:Received", "currency": "GBP", "memo": "Swap leg: 22262: fixed", "void": true, "amount": "3813738592.38"}
+{"entry": 86, "date": "1995-11-18", "account": "Treasury:Deposits:Muscat", "currency": "GBP", "memo": "", "void": false, "amount": "-234570.12"}
+{"entry": 87, "date": "1995-11-18", "account": "Treasury:FX:Gains", "currency": "FRF", "memo": "Refund RMA-26710", "void": false, "amount": "2778.75"}
+{"entry": 88, "date": "1995-11-20", "account": "Revenue:Sales:US", "currency": "FRF", "memo": "", "void": false, "amount": "-2577.26"}
+{"entry": 89, "date": "1995-11-22", "account": "Equity:Retained", "currency": "FRF", "memo": "PO: 90354", "void": false, "amount": "-4110.14"}
+{"entry": 90, "date": "1995-11-26", "account": "Liabilities:Payables", "currency": "EUR", "memo": "Corrected", "void": false, "amount": "236.77"}
+{"entry": 91, "date": "1995-11-26", "account": "Treasury:Bonds:Santiago", "currency": "EUR", "memo": "", "void": false, "amount": "-304346.16"}
+{"entry": 92, "date": "1995-11-30", "account": "Liabilities:Payables", "currency": "EUR", "memo": "Swap leg: 60181: fixed; split across three cost centres; see attached schedule; samkvæmt samningi; enligt avtal; gemäß Rahmenvertrag; reversal of prior accrual; approved by the regional controller", "void": true, "amount": "207.81"}
+{"entry": 93, "date": "1995-12-04", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "", "void": true, "amount": "-1307.10"}
+{"entry": 94, "date": "1995-11-22", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Batch 1995-11: payroll; includes late-payment interest; approved by the regional controller; según contrato marco; reversal of prior accrual; approved by the regional controller", "void": false, "amount": "-863117.38"}
+{"entry": 95, "date": "1995-12-04", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "", "void": false, "amount": "-841099.82"}
+{"entry": 96, "date": "1995-12-04", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "FX spot deal 84096", "void": false, "amount": "-3574.21"}
+{"entry": 97, "date": "1995-11-14", "account": "Treasury:Deposits:Tokyo", "currency": "CLF", "memo": "Transfer ref 54720", "void": false, "amount": "-36362875.7273"}
+{"entry": 98, "date": "1995-12-05", "account": "Liabilities:Tax:Payroll", "currency": "INR", "memo": "", "void": false, "amount": "-887.36"}
+{"entry": 99, "date": "1995-12-07", "account": "Treasury:Interest:Paid", "currency": "INR", "memo": "PO: 24777", "void": false, "amount": "85979.93"}
+{"entry": 100, "date": "1995-12-09", "account": "Treasury:Deposits:Kuwait", "currency": "INR", "memo": "Ref: 80753: approved; gemäß Rahmenvertrag; includes late-payment interest; voir le détail en annexe; 月末締め翌月払い; voir le détail en annexe; approved by the regional controller", "void": true, "amount": "-97379.72"}
+{"entry": 101, "date": "1995-12-11", "account": "Revenue:Sales:EU", "currency": "INR", "memo": "Invoice 39765 part payment", "void": false, "amount": "4272.88"}
+{"entry": 102, "date": "1995-12-16", "account": "Treasury:Deposits:Manama", "currency": "KWD", "memo": "", "void": false, "amount": "2383.052"}
+{"entry": 103, "date": "1995-12-16", "account": "Treasury:Bonds:Santiago", "currency": "KWD", "memo": "", "void": false, "amount": "991367217.422"}
+{"entry": 104, "date": "1995-12-17", "account": "Treasury:Cash:Reykjavik", "currency": "KWD", "memo": "Deposit rollover 22484", "void": false, "amount": "-425668.383"}
+{"entry": 105, "date": "1995-12-13", "account": "Expenses:Payroll:Salaries", "currency": "INR", "memo": "Revaluation 1995-12", "void": false, "amount": "4047.38"}
+{"entry": 106, "date": "1995-12-21", "account": "Treasury:Deposits:Manama", "currency": "INR", "memo": "Invoice 21923 part payment", "void": true, "amount": "647292.53"}
+{"entry": 107, "date": "1995-12-23", "account": "Revenue:Services", "currency": "INR", "memo": "Accrual 1995-12", "void": true, "amount": "3435.00"}
+{"entry": 108, "date": "1995-12-24", "account": "Treasury:Deposits:Kuwait", "currency": "INR", "memo": "Revaluation 1995-12", "void": false, "amount": "303010.84"}
+{"entry": 109, "date": "1995-12-28", "account": "Treasury:FX:Losses", "currency": "GBP", "memo": "", "void": false, "amount": "947.46"}
+{"entry": 110, "date": "1995-11-24", "account": "Liabilities:Tax:Payroll", "currency": "FRF", "memo": "Payroll 1995-11", "void": false, "amount": "3678.62"}
+{"entry": 111, "date": "1995-12-15", "account": "Treasury:Deposits:Kuwait", "currency": "JPY", "memo": "Revaluation 1995-12", "void": false, "amount": "23081"}
+{"entry": 112, "date": "1996-01-01", "account": "Treasury:FX:Losses", "currency": "JPY", "memo": "", "void": false, "amount": "-867891"}
+{"entry": 113, "date": "1996-01-03", "account": "Treasury:Interest:Paid", "currency": "ITL", "memo": "Invoice 24530 part payment", "void": false, "amount": "-4914"}
+{"entry": 114, "date": "1996-01-08", "account": "Revenue:Sales:EU", "currency": "CLF", "memo": "FX spot deal 52590", "void": false, "amount": "2688.8704"}
+{"entry": 115, "date": "1996-01-11", "account": "Revenue:Sales:UK", "currency": "CLF", "memo": "", "void": false, "amount": "4306.1681"}
+{"entry": 116, "date": "2041-02-11", "account": "Treasury:FX:Losses", "currency": "CLF", "memo": "", "void": false, "amount": "45.3094"}
+{"entry": 117, "date": "1996-01-14", "account": "Treasury:Deposits:Tokyo", "currency": "CLF", "memo": "Interest 1996-01", "void": false, "amount": "46795.8143"}
+{"entry": 118, "date": "1996-01-14", "account": "Liabilities:Tax:Payroll", "currency": "CLF", "memo": "FX spot deal 35475", "void": true, "amount": "3284.5499"}
+{"entry": 119, "date": "1996-01-14", "account": "Expenses:Payroll:Benefits", "currency": "GBP", "memo": "FX forward 69164", "void": false, "amount": "590030.46"}
+{"entry": 120, "date": "1995-12-28", "account": "Revenue:Services", "currency": "GBP", "memo": "Expense claim 34098", "void": false, "amount": "808088.21"}
+{"entry": 121, "date": "1996-01-19", "account": "Treasury:Bonds:Santiago", "currency": "GBP", "memo": "Accrual 1996-01", "void": true, "amount": "-1921.53"}
+{"entry": 122, "date": "1996-01-24", "account": "Treasury:Interest:Paid", "currency": "DEM", "memo": "", "void": true, "amount": "638599.84"}
+{"entry": 123, "date": "1996-01-27", "account": "Treasury:Cash:Reykjavik", "currency": "DEM", "memo": "Expense claim 27301", "void": false, "amount": "576975.65"}
+{"entry": 124, "date": "1996-01-27", "account": "Treasury:Deposits:Manama", "currency": "OMR", "memo": "VAT return 1996-01", "void": false, "amount": "811572.926"}
+{"entry": 125, "date": "1996-01-31", "account": "Expenses:Payroll:Salaries", "currency": "OMR", "memo": "Refund RMA-49491", "void": false, "amount": "1087.748"}
+{"entry": 126, "date": "1996-02-02", "account": "Expenses:Office:Rent", "currency": "OMR", "memo": "Deposit rollover 12196", "void": true, "amount": "982.374"}
+{"entry": 127, "date": "1996-01-05", "account": "Equity:Retained", "currency": "FRF", "memo": "VAT return 1996-01", "void": false, "amount": "614811.16"}
+{"entry": 128, "date": "1996-02-07", "account": "Revenue:Services", "currency": "FRF", "memo": "", "void": false, "amount": "90370.93"}
+{"entry": 129, "date": "1996-02-07", "account": "Expenses:Travel:Hotel", "currency": "FRF", "memo": "", "void": false, "amount": "2802.44"}
+{"entry": 130, "date": "1996-02-09", "account": "Revenue:Sales:US", "currency": "FRF", "memo": "VAT return 1996-02", "void": false, "amount": "-353427.05"}
+{"entry": 131, "date": "1996-02-10", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 132, "date": "1996-02-15", "account": "Treasury:Deposits:Manama", "currency": "GBP", "memo": "", "void": false, "amount": "193208.81"}
+{"entry": 133, "date": "1996-02-16", "account": "Treasury:Interest:Paid", "currency": "GBP", "memo": "PO: 57683", "void": false, "amount": "394.81"}
+{"entry": 134, "date": "2083-04-06", "account": "Treasury:Deposits:Manama", "currency": "GBP", "memo": "Refund RMA-63363", "void": false, "amount": "-3193.23"}
+{"entry": 135, "date": "1996-02-17", "account": "Assets:Receivables", "currency": "GBP", "memo": "", "void": false, "amount": "709097.70"}
+{"entry": 136, "date": "1996-02-18", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Accrual 1996-02", "void": false, "amount": "-2152.44"}
+{"entry": 137, "date": "1996-02-20", "account": "Equity:Retained", "currency": "ITL", "memo": "VAT return 1996-02", "void": false, "amount": "-2582"}
+{"entry": 138, "date": "1996-01-30", "account": "Treasury:Loans:Seoul", "currency": "ITL", "memo": "", "void": false, "amount": "-464853"}
+{"entry": 139, "date": "1996-02-20", "account": "Treasury:Bonds:Santiago", "currency": "KRW", "memo": "", "void": false, "amount": "484230624287"}
+{"entry": 140, "date": "1996-02-25", "account": "Expenses:Travel:Air", "currency": "KRW", "memo": "Supplier credit note 24770", "void": false, "amount": "-4011"}
+{"entry": 141, "date": "1996-02-25", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "FX forward 14147", "void": false, "amount": "3515.03"}
+{"entry": 142, "date": "1996-03-01", "account": "Revenue:Sales:EU", "currency": "KWD", "memo": "", "void": false, "amount": "482.924"}
+{"entry": 143, "date": "1996-03-03", "account": "Expenses:Travel:Hotel", "currency": "KWD", "memo": "Invoice 4835", "void": false, "amount": "1062.514"}
+{"entry": 144, "date": "1996-03-04", "account": "Expenses:Payroll:Salaries", "currency": "ITL", "memo": "PO: 51907", "void": false, "amount": "4309"}
+{"entry": 145, "date": "1996-03-07", "account": "Expenses:Travel:Rail", "currency": "ITL", "memo": "Revaluation 1997-12", "void": false, "amount": "-812481"}
+{"entry": 146, "date": "1996-03-07", "account": "Expenses:Payroll:Benefits", "currency": "ITL", "memo": "Deposit rollover 67478", "void": false, "amount": "789712"}
+{"entry": 147, "date": "1996-03-07", "account": "Treasury:Bonds:Santiago", "currency": "ITL", "memo": "Deal: 78062", "void": false, "amount": "4618"}
+{"entry": 148, "date": "1996-03-10", "account": "Expenses:Office:Rent", "currency": "ITL", "memo": "Refund RMA-73677", "void": false, "amount": "-357"}
+{"entry": 149, "date": "1996-03-10", "account": "Revenue:Sales:US", "currency": "ITL", "memo": "", "void": false, "amount": "3856"}
+{"entry": 150, "date": "1996-03-10", "account": "Expenses:Office:Rent", "currency": "ITL", "memo": "VAT return 1996-03", "void": false, "amount": "340613"}
+{"entry": 151, "date": "1996-03-10", "account": "Revenue:Sales:EU", "currency": "ITL", "memo": "Revaluation 1996-03", "void": true, "amount": "-899958"}
+{"entry": 152, "date": "1996-03-10", "account": "Treasury:Deposits:Manama", "currency": "GBP", "memo": "Interest 1996-03; includes late-payment interest; según contrato marco; includes late-payment interest; 月末締め翌月払い; see attached schedule; see attached schedule", "void": false, "amount": "412197.41"}
+{"entry": 153, "date": "1996-03-11", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "Swap leg: 95901: fixed", "void": false, "amount": "-195.93"}
+{"entry": 154, "date": "1996-03-14", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "Quarterly rent 1996-03", "void": false, "amount": "749314.63"}
+{"entry": 155, "date": "1996-03-14", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "FX spot deal 54249", "void": true, "amount": "655.15"}
+{"entry": 156, "date": "1996-02-06", "account": "Expenses:Travel:Hotel", "currency": "BHD", "memo": "Swap leg: 22736: fixed", "void": false, "amount": "3213.890"}
+{"entry": 157, "date": "1996-03-14", "account": "Treasury:Loans:Seoul", "currency": "BHD", "memo": "Card settlement 60982", "void": false, "amount": "-4715.657"}
+{"entry": 158, "date": "1996-03-14", "account": "Treasury:Deposits:Muscat", "currency": "OMR", "memo": "Accrual 1996-03", "void": false, "amount": "-4667.736"}
+{"entry": 159, "date": "1996-03-17", "account": "Treasury:Interest:Paid", "currency": "CHF", "memo": "", "void": true, "amount": "-4999.03"}
+{"entry": 160, "date": "2010-08-27", "account": "Equity:Retained", "currency": "CHF", "memo": "VAT return 2010-08", "void": false, "amount": "3017.24"}
+{"entry": 161, "date": "1996-03-17", "account": "Treasury:Deposits:Tokyo", "currency": "CHF", "memo": "PO: 51453", "void": false, "amount": "893559.24"}
+{"entry": 162, "date": "1996-03-17", "account": "Treasury:Deposits:Kuwait", "currency": "CHF", "memo": "VAT return 1996-03", "void": false, "amount": "699615.92"}
+{"entry": 163, "date": "1996-03-21", "account": "Treasury:Deposits:Manama", "currency": "CHF", "memo": "Coupon 1996-03", "void": false, "amount": "-4368.61"}
+{"entry": 164, "date": "1996-03-24", "account": "Treasury:Interest:Received", "currency": "CHF", "memo": "Swap leg: 33286: fixed", "void": false, "amount": "-141225.28"}
+{"entry": 165, "date": "1996-03-27", "account": "Treasury:Interest:Received", "currency": "CHF", "memo": "Coupon 1996-03", "void": true, "amount": "264298.43"}
+{"entry": 166, "date": "1996-03-31", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "Refund RMA-87241", "void": false, "amount": "-5159568723.21"}
+{"entry": 167, "date": "1996-04-05", "account": "Liabilities:Payables", "currency": "CHF", "memo": "Accrual 1996-04", "void": false, "amount": "535694.08"}
+{"entry": 168, "date": "1996-04-05", "account": "Assets:Bank:Operating", "currency": "CHF", "memo": "", "void": false, "amount": "-1314.66"}
+{"entry": 169, "date": "1996-04-05", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "Batch 1996-04: payroll", "void": false, "amount": "4427.74"}
+{"entry": 170, "date": "1996-04-06", "account": "Treasury:Deposits:Kuwait", "currency": "CHF", "memo": "PO: 45767", "void": false, "amount": "3710.40"}
+{"entry": 171, "date": "1996-04-06", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "FX spot deal 66088", "void": true, "amount": "544936.07"}
+{"entry": 172, "date": "1996-03-15", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "Revaluation 1996-03", "void": false, "amount": "-2012.00"}
+{"entry": 173, "date": "1996-04-07", "account": "Expenses:Payroll:Benefits", "currency": "SEK", "memo": "Deal: 75245", "void": false, "amount": "-2562.88"}
+{"entry": 174, "date": "1996-04-09", "account": "Treasury:Deposits:Manama", "currency": "SEK", "memo": "", "void": false, "amount": "-4107.02"}
+{"entry": 175, "date": "1996-03-21", "account": "Treasury:Deposits:Muscat", "currency": "SEK", "memo": "Expense claim 24435", "void": false, "amount": "-605.29"}
+{"entry": 176, "date": "1996-04-09", "account": "Expenses:Office:Rent", "currency": "SEK", "memo": "FX forward 60997", "void": true, "amount": "-16.57"}
+{"entry": 177, "date": "1996-04-10", "account": "Treasury:Cash:Reykjavik", "currency": "SEK", "memo": "Margin call 40340", "void": false, "amount": "4579.33"}
+{"entry": 178, "date": "1996-04-12", "account": "Assets:Bank:Payroll", "currency": "KRW", "memo": "", "void": false, "amount": "-638335"}
+{"entry": 179, "date": "1996-04-12", "account": "Expenses:Travel:Hotel", "currency": "KRW", "memo": "Accrual 1996-04", "void": false, "amount": "285299"}
+{"entry": 180, "date": "1996-04-12", "account": "Revenue:Sales:EU", "currency": "KRW", "memo": "Revaluation 1996-04", "void": false, "amount": "-855690"}
+{"entry": 181, "date": "1996-04-12", "account": "Assets:Bank:Payroll", "currency": "KRW", "memo": "Invoice 34624 part payment", "void": false, "amount": "3538"}
+{"entry": 182, "date": "1996-04-17", "account": "Revenue:Sales:EU", "currency": "KRW", "memo": "VAT return 1997-08", "void": false, "amount": "550"}
+{"entry": 183, "date": "1996-04-18", "account": "Treasury:Loans:Seoul", "currency": "ITL", "memo": "Refund RMA-50984", "void": false, "amount": "-3015"}
+{"entry": 184, "date": "1996-04-23", "account": "Assets:Receivables", "currency": "ITL", "memo": "Quarterly rent 1996-04", "void": false, "amount": "471"}
+{"entry": 185, "date": "1996-04-23", "account": "Expenses:Travel:Hotel", "currency": "USD", "memo": "", "void": false, "amount": "4020.44"}
+{"entry": 186, "date": "1996-04-24", "account": "Expenses:Payroll:Benefits", "currency": "OMR", "memo": "Deposit rollover 39182", "void": false, "amount": "680839777.972"}
+{"entry": 187, "date": "1996-04-24", "account": "Treasury:Deposits:Muscat", "currency": "OMR", "memo": "PO: 32413", "void": false, "amount": "4110.034"}
+{"entry": 188, "date": "1996-04-29", "account": "Treasury:FX:Losses", "currency": "OMR", "memo": "", "void": false, "amount": "502913.958"}
+{"entry": 189, "date": "1996-05-02", "account": "Expenses:Office:Rent", "currency": "OMR", "memo": "Payroll 1996-05", "void": false, "amount": "30710434.139"}
+{"entry": 190, "date": "1996-05-02", "account": "Equity:Retained", "currency": "KRW", "memo": "Payroll 1996-05", "void": false, "amount": "-3675"}
+{"entry": 191, "date": "1996-05-06", "account": "Treasury:Cash:Reykjavik", "currency": "KRW", "memo": "", "void": false, "amount": "762544"}
+{"entry": 192, "date": "1996-05-06", "account": "Treasury:Deposits:Tokyo", "currency": "KRW", "memo": "Swap leg: 88402: fixed", "void": false, "amount": "0"}
+{"entry": 193, "date": "1996-04-09", "account": "Expenses:Travel:Hotel", "currency": "KRW", "memo": "Card settlement 17218", "void": false, "amount": "-853020"}
+{"entry": 194, "date": "1996-05-08", "account": "Liabilities:Payables", "currency": "KRW", "memo": "Supplier credit note 84468", "void": false, "amount": "3395"}
+{"entry": 195, "date": "1996-05-13", "account": "Liabilities:Tax:VAT", "currency": "KRW", "memo": "Loan drawdown 84911", "void": false, "amount": "-3453"}
+{"entry": 196, "date": "2013-11-24", "account": "Liabilities:Payables", "currency": "KRW", "memo": "Supplier credit note 31682", "void": false, "amount": "629"}
+{"entry": 197, "date": "1996-05-16", "account": "Expenses:Payroll:Benefits", "currency": "ITL", "memo": "Transfer ref 24187", "void": false, "amount": "3531"}
+{"entry": 198, "date": "1996-05-20", "account": "Equity:Retained", "currency": "ITL", "memo": "Loan drawdown 85143", "void": false, "amount": "-704477"}
+{"entry": 199, "date": "1996-05-23", "account": "Treasury:Interest:Paid", "currency": "ITL", "memo": "", "void": false, "amount": "-924775123843"}
+{"entry": 200, "date": "1996-05-23", "account": "Treasury:Interest:Paid", "currency": "SEK", "memo": "Margin call 13247", "void": true, "amount": "765044.85"}
+{"entry": 201, "date": "1996-05-24", "account": "Expenses:Office:Supplies", "currency": "INR", "memo": "", "void": false, "amount": "-463497.41"}
+{"entry": 202, "date": "1996-05-24", "account": "Treasury:FX:Gains", "currency": "CHF", "memo": "Revaluation 1996-05", "void": false, "amount": "2532.65"}
+{"entry": 203, "date": "1996-05-24", "account": "Treasury:Cash:Reykjavik", "currency": "ISK", "memo": "VAT return 1996-05", "void": false, "amount": "464921"}
+{"entry": 204, "date": "1996-04-25", "account": "Revenue:Sales:US", "currency": "ISK", "memo": "Ref: 17888: approved", "void": false, "amount": "-742157"}
+{"entry": 205, "date": "1996-05-24", "account": "Treasury:Deposits:Kuwait", "currency": "SEK", "memo": "Expense claim 22458", "void": true, "amount": "244.27"}
+{"entry": 206, "date": "1996-05-27", "account": "Treasury:Interest:Paid", "currency": "SEK", "memo": "Ref: 86484: approved", "void": false, "amount": "4919.70"}
+{"entry": 207, "date": "1996-06-01", "account": "Treasury:Deposits:Muscat", "currency": "SEK", "memo": "", "void": false, "amount": "2065.12"}
+{"entry": 208, "date": "1996-06-02", "account": "Revenue:Services", "currency": "SEK", "memo": "Invoice 87783", "void": false, "amount": "2870.84"}
+{"entry": 209, "date": "1996-06-02", "account": "Assets:Bank:Payroll", "currency": "KWD", "memo": "Supplier credit note 24576", "void": false, "amount": "-4471.816"}
+{"entry": 210, "date": "1996-05-09", "account": "Treasury:FX:Losses", "currency": "KWD", "memo": "Invoice 29691 part payment", "void": false, "amount": "-460227.683"}
+{"entry": 211, "date": "1996-06-02", "account": "Treasury:Cash:Reykjavik", "currency": "KWD", "memo": "", "void": false, "amount": "37135.831"}
+{"entry": 212, "date": "1996-05-14", "account": "Revenue:Sales:UK", "currency": "SEK", "memo": "", "void": false, "amount": "-4266.81"}
+{"entry": 213, "date": "1996-06-03", "account": "Expenses:Office:Rent", "currency": "SEK", "memo": "Refund RMA-29779", "void": false, "amount": "-891680.66"}
+{"entry": 214, "date": "1996-06-08", "account": "Equity:Retained", "currency": "SEK", "memo": "Swap leg: 39332: fixed", "void": false, "amount": "1577.81"}
+{"entry": 215, "date": "1996-06-08", "account": "Assets:Bank:Payroll", "currency": "SEK", "memo": "Refund RMA-39628", "void": false, "amount": "-305740.82"}
+{"entry": 216, "date": "1996-06-11", "account": "Revenue:Sales:UK", "currency": "SEK", "memo": "", "void": false, "amount": "2387.42"}
+{"entry": 217, "date": "1996-06-14", "account": "Equity:Retained", "currency": "SEK", "memo": "Coupon 1996-06", "void": false, "amount": "-4779.29"}
+{"entry": 218, "date": "1996-06-19", "account": "Treasury:Deposits:Muscat", "currency": "SEK", "memo": "Supplier credit note 82008", "void": false, "amount": "2353.03"}
+{"entry": 219, "date": "1996-06-23", "account": "Treasury:Deposits:Muscat", "currency": "SEK", "memo": "Refund RMA-5136", "void": false, "amount": "151763.86"}
+{"entry": 220, "date": "2004-09-29", "account": "Expenses:Office:Supplies", "currency": "SEK", "memo": "VAT return 2004-09", "void": false, "amount": "-162833.10"}
+{"entry": 221, "date": "1996-06-24", "account": "Expenses:Travel:Air", "currency": "SEK", "memo": "Expense claim 78989; voir le détail en annexe; voir le détail en annexe; gemäß Rahmenvertrag; samkvæmt samningi; samkvæmt samningi; 月末締め翌月払い; voir le détail en annexe", "void": false, "amount": "517141.40"}
+{"entry": 222, "date": "1996-06-28", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Invoice 85409", "void": false, "amount": "-2478.82"}
+{"entry": 223, "date": "2093-04-26", "account": "Revenue:Services", "currency": "OMR", "memo": "Batch 2093-04: payroll", "void": false, "amount": "-897634.818"}
+{"entry": 224, "date": "1996-07-01", "account": "Treasury:Deposits:Tokyo", "currency": "OMR", "memo": "Payroll 1996-07", "void": false, "amount": "628107.422"}
+{"entry": 225, "date": "1996-06-18", "account": "Revenue:Sales:UK", "currency": "OMR", "memo": "", "void": false, "amount": "616201.540"}
+{"entry": 226, "date": "1996-07-01", "account": "Assets:Receivables", "currency": "OMR", "memo": "Accrual 1996-07", "void": true, "amount": "-4254.062"}
+{"entry": 227, "date": "1996-07-01", "account": "Treasury:FX:Losses", "currency": "OMR", "memo": "Payroll 1996-07", "void": false, "amount": "4518.562"}
+{"entry": 228, "date": "1996-07-04", "account": "Expenses:Payroll:Salaries", "currency": "OMR", "memo": "", "void": false, "amount": "489327.815"}
+{"entry": 229, "date": "1996-07-08", "account": "Treasury:Cash:Zurich", "currency": "KRW", "memo": "", "void": false, "amount": "116578"}
+{"entry": 230, "date": "1996-07-11", "account": "Revenue:Services", "currency": "BHD", "memo": "Swap leg: 80501: fixed", "void": false, "amount": "1170.490"}
+{"entry": 231, "date": "1996-07-11", "account": "Treasury:Deposits:Kuwait", "currency": "KWD", "memo": "Quarterly rent 1996-07", "void": false, "amount": "112078.978"}
+{"entry": 232, "date": "1996-07-13", "account": "Expenses:Travel:Air", "currency": "KWD", "memo": "", "void": false, "amount": "1605.388"}
+{"entry": 233, "date": "1996-06-24", "account": "Revenue:Services", "currency": "KWD", "memo": "Invoice 7775 part payment", "void": false, "amount": "-783.944"}
+{"entry": 234, "date": "1996-07-18", "account": "Expenses:Payroll:Benefits", "currency": "KWD", "memo": "", "void": false, "amount": "3723.408"}
+{"entry": 235, "date": "1996-07-18", "account": "Treasury:Deposits:Kuwait", "currency": "KWD", "memo": "FX forward 13288", "void": false, "amount": "-233848080.178"}
+{"entry": 236, "date": "1996-07-23", "account": "Expenses:Office:Rent", "currency": "KWD", "memo": "Margin call 76752", "void": false, "amount": "-1060.654"}
+{"entry": 237, "date": "1996-07-24", "account": "Expenses:Travel:Rail", "currency": "KWD", "memo": "", "void": false, "amount": "-363545.404"}
+{"entry": 238, "date": "1996-07-26", "account": "Revenue:Sales:UK", "currency": "CHF", "memo": "FX spot deal 61504", "void": false, "amount": "7083261636.73"}
+{"entry": 239, "date": "1996-07-30", "account": "Revenue:Services", "currency": "CHF", "memo": "", "void": false, "amount": "35430.31"}
+{"entry": 240, "date": "1996-07-31", "account": "Treasury:Deposits:Muscat", "currency": "CHF", "memo": "Batch 1996-07: payroll", "void": false, "amount": "-2492706782.49"}
+{"entry": 241, "date": "1996-07-31", "account": "Revenue:Services", "currency": "ITL", "memo": "Margin call 20685", "void": false, "amount": "-3489"}
+{"entry": 242, "date": "1996-08-01", "account": "Expenses:Travel:Air", "currency": "ITL", "memo": "Accrual 1996-08; enligt avtal; 月末締め翌月払い; samkvæmt samningi; según contrato marco; según contrato marco; approved by the regional controller; 月末締め翌月払い; enligt avtal", "void": false, "amount": "200975"}
+{"entry": 243, "date": "1996-08-05", "account": "Treasury:Cash:Reykjavik", "currency": "ITL", "memo": "Deposit rollover 74700", "void": false, "amount": "101458"}
+{"entry": 244, "date": "1996-08-10", "account": "Expenses:Payroll:Salaries", "currency": "ITL", "memo": "Loan drawdown 46130", "void": false, "amount": "2603"}
+{"entry": 245, "date": "1996-08-12", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "FX spot deal 83503", "void": false, "amount": "4226.52"}
+{"entry": 246, "date": "1996-08-12", "account": "Treasury:Deposits:Manama", "currency": "FRF", "memo": "", "void": false, "amount": "-403371.34"}
+{"entry": 247, "date": "1996-08-12", "account": "Assets:Receivables", "currency": "FRF", "memo": "Revaluation 1996-08; see attached schedule; per the agreement signed on site; split across three cost centres; gemäß Rahmenvertrag; 月末締め翌月払い; includes late-payment interest", "void": false, "amount": "203.36"}
+{"entry": 248, "date": "1996-08-16", "account": "Equity:Retained", "currency": "FRF", "memo": "", "void": false, "amount": "443507.96"}
+{"entry": 249, "date": "1996-08-21", "account": "Treasury:Deposits:Tokyo", "currency": "FRF", "memo": "FX spot deal 94148", "void": false, "amount": "4877.37"}
+{"entry": 250, "date": "1996-08-25", "account": "Expenses:Office:Supplies", "currency": "OMR", "memo": "Invoice 74159 part payment", "void": false, "amount": "1477.299"}
+{"entry": 251, "date": "1996-08-28", "account": "Treasury:FX:Losses", "currency": "OMR", "memo": "Card settlement 32664", "void": false, "amount": "2864.868"}
+{"entry": 252, "date": "1996-09-02", "account": "Revenue:Services", "currency": "OMR", "memo": "", "void": false, "amount": "4480.276"}
+{"entry": 253, "date": "1996-09-02", "account": "Treasury:Loans:Seoul", "currency": "OMR", "memo": "", "void": false, "amount": "275577.709"}
+{"entry": 254, "date": "1996-09-05", "account": "Treasury:Cash:Zurich", "currency": "OMR", "memo": "Deposit rollover 56932", "void": false, "amount": "-417839001140.695"}
+{"entry": 255, "date": "1996-09-05", "account": "Assets:Bank:Operating", "currency": "KWD", "memo": "Deal: 76788", "void": false, "amount": "-1548.535"}
+{"entry": 256, "date": "1996-09-05", "account": "Liabilities:Tax:VAT", "currency": "KWD", "memo": "FX spot deal 80031", "void": false, "amount": "2692.627"}
+{"entry": 257, "date": "1996-09-09", "account": "Treasury:Deposits:Kuwait", "currency": "ISK", "memo": "Card settlement 29147", "void": false, "amount": "2752"}
+{"entry": 258, "date": "1996-09-09", "account": "Treasury:Interest:Paid", "currency": "CHF", "memo": "Accrual 1996-09", "void": false, "amount": "4167668021.11"}
+{"entry": 259, "date": "1996-09-12", "account": "Treasury:Loans:Seoul", "currency": "CHF", "memo": "", "void": false, "amount": "-500386.77"}
+{"entry": 260, "date": "1996-09-13", "account": "Expenses:Travel:Air", "currency": "CHF", "memo": "Deal: 55247", "void": false, "amount": "2189.49"}
+{"entry": 261, "date": "1996-09-14", "account": "Treasury:Cash:Reykjavik", "currency": "CHF", "memo": "Card settlement 73129", "void": false, "amount": "-2448.51"}
+{"entry": 262, "date": "1996-09-17", "account": "Expenses:Travel:Rail", "currency": "CHF", "memo": "Expense claim 73060", "void": false, "amount": "4997.66"}
+{"entry": 263, "date": "1996-09-22", "account": "Treasury:Deposits:Kuwait", "currency": "CHF", "memo": "Accrual 1996-09", "void": false, "amount": "3471146525.65"}
+{"entry": 264, "date": "1996-09-24", "account": "Assets:Bank:Payroll", "currency": "ISK", "memo": "Deal: 92978", "void": false, "amount": "387579602746"}
+{"entry": 265, "date": "1996-09-28", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "", "void": false, "amount": "93975"}
+{"entry": 266, "date": "1996-09-30", "account": "Expenses:Travel:Rail", "currency": "ISK", "memo": "", "void": false, "amount": "842865"}
+{"entry": 267, "date": "1996-10-03", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "Revaluation 1996-10", "void": false, "amount": "4640"}
+{"entry": 268, "date": "1996-10-05", "account": "Revenue:Sales:US", "currency": "SEK", "memo": "Invoice 82437", "void": false, "amount": "84.93"}
+{"entry": 269, "date": "1996-10-07", "account": "Liabilities:Tax:Payroll", "currency": "CHF", "memo": "Margin call 84723", "void": false, "amount": "565069.02"}
+{"entry": 270, "date": "1996-09-14", "account": "Treasury:Cash:Reykjavik", "currency": "CHF", "memo": "", "void": true, "amount": "-140533.63"}
+{"entry": 271, "date": "1996-10-07", "account": "Treasury:Loans:Seoul", "currency": "CHF", "memo": "Expense claim 54787", "void": false, "amount": "-4948.23"}
+{"entry": 272, "date": "1996-10-07", "account": "Treasury:FX:Gains", "currency": "CHF", "memo": "", "void": false, "amount": "584.02"}
+{"entry": 273, "date": "1996-10-12", "account": "Expenses:Payroll:Benefits", "currency": "ISK", "memo": "Payroll 1996-10", "void": false, "amount": "-584866"}
+{"entry": 274, "date": "1996-10-15", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "Invoice 31203 part payment", "void": true, "amount": "2428.80"}
+{"entry": 275, "date": "1996-10-16", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "Deposit rollover 9088", "void": false, "amount": "1696.03"}
+{"entry": 276, "date": "1996-10-16", "account": "Expenses:Travel:Hotel", "currency": "KWD", "memo": "Refund RMA-83146", "void": false, "amount": "4319.323"}
+{"entry": 277, "date": "1996-10-16", "account": "Treasury:Deposits:Kuwait", "currency": "KWD", "memo": "Ref: 84097: approved", "void": true, "amount": "-880830816.619"}
+{"entry": 278, "date": "1996-10-18", "account": "Treasury:Interest:Received", "currency": "FRF", "memo": "", "void": false, "amount": "367646.90"}
+{"entry": 279, "date": "1996-09-11", "account": "Assets:Receivables", "currency": "FRF", "memo": "Interest 1996-09", "void": false, "amount": "4719.68"}
+{"entry": 280, "date": "1996-10-21", "account": "Treasury:FX:Losses", "currency": "FRF", "memo": "FX forward 82791", "void": false, "amount": "655554.77"}
+{"entry": 281, "date": "1996-10-23", "account": "Expenses:Travel:Hotel", "currency": "FRF", "memo": "Quarterly rent 1996-10", "void": false, "amount": "-17392.04"}
+{"entry": 282, "date": "1996-10-27", "account": "Treasury:Cash:Reykjavik", "currency": "FRF", "memo": "Ref: 7778: approved", "void": false, "amount": "6504467740.38"}
+{"entry": 283, "date": "2055-05-22", "account": "Treasury:Interest:Received", "currency": "FRF", "memo": "", "void": false, "amount": "378.01"}
+{"entry": 284, "date": "1996-10-25", "account": "Revenue:Sales:US", "currency": "FRF", "memo": "Expense claim 20404", "void": false, "amount": "3837.96"}
+{"entry": 285, "date": "1996-10-28", "account": "Expenses:Payroll:Salaries", "currency": "FRF", "memo": "Loan drawdown 79022", "void": true, "amount": "-170434.41"}
+{"entry": 286, "date": "1995-05-31", "account": "Treasury:FX:Gains", "currency": "FRF", "memo": "Invoice 17279 part payment", "void": false, "amount": "-719.19"}
+{"entry": 287, "date": "1996-10-29", "account": "Revenue:Sales:US", "currency": "CLF", "memo": "Corrected", "void": false, "amount": "668454.0291"}
+{"entry": 288, "date": "1996-11-03", "account": "Expenses:Travel:Rail", "currency": "CLF", "memo": "", "void": false, "amount": "119804.2890"}
+{"entry": 289, "date": "1996-11-07", "account": "Treasury:FX:Losses", "currency": "CLF", "memo": "", "void": false, "amount": "-3219.8006"}
+{"entry": 290, "date": "1996-11-10", "account": "Revenue:Sales:UK", "currency": "CLF", "memo": "", "void": false, "amount": "-2161.1819"}
+{"entry": 291, "date": "1996-11-15", "account": "Revenue:Sales:UK", "currency": "CLF", "memo": "Batch 1996-11: payroll", "void": false, "amount": "-682209.6970"}
+{"entry": 292, "date": "1996-11-17", "account": "Revenue:Sales:UK", "currency": "CLF", "memo": "Ref: 9081: approved", "void": false, "amount": "-3268.5041"}
+{"entry": 293, "date": "1996-11-21", "account": "Revenue:Services", "currency": "CLF", "memo": "", "void": true, "amount": "-765638.4564"}
+{"entry": 294, "date": "1996-11-22", "account": "Assets:Receivables", "currency": "CLF", "memo": "", "void": false, "amount": "52294856.2049"}
+{"entry": 295, "date": "1996-11-22", "account": "Treasury:FX:Gains", "currency": "KWD", "memo": "FX forward 25759", "void": false, "amount": "4952.323"}
+{"entry": 296, "date": "1996-11-23", "account": "Treasury:Interest:Received", "currency": "KWD", "memo": "Interest 1996-11", "void": false, "amount": "-228716.175"}
+{"entry": 297, "date": "1996-11-28", "account": "Assets:Bank:Operating", "currency": "KWD", "memo": "Margin call 30073", "void": false, "amount": "-4698.018"}
+{"entry": 298, "date": "1996-12-03", "account": "Expenses:Payroll:Salaries", "currency": "KWD", "memo": "FX spot deal 81327", "void": false, "amount": "389611287.696"}
+{"entry": 299, "date": "1996-12-08", "account": "Treasury:Loans:Seoul", "currency": "KWD", "memo": "Swap leg: 68560: fixed", "void": false, "amount": "34720.503"}
+{"entry": 300, "date": "1996-12-11", "account": "Assets:Bank:Payroll", "currency": "KWD", "memo": "", "void": false, "amount": "1938.919"}
+{"entry": 301, "date": "1996-12-11", "account": "Expenses:Office:Supplies", "currency": "KWD", "memo": "Invoice 1211", "void": false, "amount": "-3322.358"}
+{"entry": 302, "date": "1996-12-15", "account": "Expenses:Travel:Air", "currency": "OMR", "memo": "Deal: 25784", "void": false, "amount": "875169.829"}
+{"entry": 303, "date": "1996-12-15", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "PO: 60650", "void": false, "amount": "-765822"}
+{"entry": 304, "date": "1996-12-16", "account": "Liabilities:Tax:Payroll", "currency": "KWD", "memo": "Refund RMA-51548", "void": false, "amount": "3368.464"}
+{"entry": 305, "date": "1996-12-17", "account": "Treasury:Cash:Reykjavik", "currency": "OMR", "memo": "Loan drawdown 88258", "void": false, "amount": "374.055"}
+{"entry": 306, "date": "1996-12-22", "account": "Revenue:Sales:US", "currency": "OMR", "memo": "FX forward 86468; según contrato marco; gemäß Rahmenvertrag; gemäß Rahmenvertrag; approved by the regional controller; samkvæmt samningi; per the agreement signed on site", "void": false, "amount": "-489.138"}
+{"entry": 307, "date": "1996-12-27", "account": "Liabilities:Payables", "currency": "OMR", "memo": "Loan drawdown 73083", "void": true, "amount": "4229.277"}
+{"entry": 308, "date": "1997-01-01", "account": "Expenses:Travel:Hotel", "currency": "CLF", "memo": "Quarterly rent 1997-01", "void": false, "amount": "-2293.3907"}
+{"entry": 309, "date": "1997-01-01", "account": "Expenses:Office:Rent", "currency": "BHD", "memo": "", "void": false, "amount": "2974.381"}
+{"entry": 310, "date": "1997-01-02", "account": "Treasury:Interest:Paid", "currency": "BHD", "memo": "Invoice 64268 part payment", "void": false, "amount": "958.431"}
+{"entry": 311, "date": "1997-01-02", "account": "Expenses:Travel:Rail", "currency": "BHD", "memo": "Transfer ref 19731", "void": false, "amount": "951391133.440"}
+{"entry": 312, "date": "1996-12-29", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "", "void": false, "amount": "91455.9982"}
+{"entry": 313, "date": "2064-06-27", "account": "Assets:Receivables", "currency": "INR", "memo": "Interest 2064-06", "void": false, "amount": "694196.11"}
+{"entry": 314, "date": "1997-01-06", "account": "Liabilities:Tax:VAT", "currency": "INR", "memo": "Ref: 64767: approved", "void": false, "amount": "796.65"}
+{"entry": 315, "date": "1997-01-10", "account": "Treasury:FX:Losses", "currency": "INR", "memo": "Interest 1997-01", "void": false, "amount": "843672.04"}
+{"entry": 316, "date": "1997-01-15", "account": "Expenses:Payroll:Salaries", "currency": "OMR", "memo": "Revaluation 1997-01", "void": false, "amount": "708530.414"}
+{"entry": 317, "date": "1997-01-20", "account": "Treasury:Deposits:Tokyo", "currency": "SEK", "memo": "Supplier credit note 73054", "void": false, "amount": "-1125.56"}
+{"entry": 318, "date": "1997-01-24", "account": "Equity:Retained", "currency": "KWD", "memo": "Payroll 1997-01", "void": false, "amount": "877332.960"}
+{"entry": 319, "date": "1997-01-29", "account": "Expenses:Office:Rent", "currency": "KWD", "memo": "Payroll 1997-01", "void": true, "amount": "4352.387"}
+{"entry": 320, "date": "1997-02-03", "account": "Treasury:Deposits:Muscat", "currency": "CLF", "memo": "Transfer ref 83815", "void": false, "amount": "69789580.3021"}
+{"entry": 321, "date": "1997-02-03", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "Interest 1997-02", "void": false, "amount": "48746062.4626"}
+{"entry": 322, "date": "1997-02-04", "account": "Assets:Receivables", "currency": "CLF", "memo": "", "void": false, "amount": "385433.2460"}
+{"entry": 323, "date": "1997-02-08", "account": "Treasury:Cash:Reykjavik", "currency": "EUR", "memo": "Batch 1997-02: payroll", "void": false, "amount": "406.62"}
+{"entry": 324, "date": "1997-02-13", "account": "Treasury:Deposits:Tokyo", "currency": "EUR", "memo": "Transfer ref 94808", "void": false, "amount": "1364.53"}
+{"entry": 325, "date": "1997-02-13", "account": "Treasury:Interest:Received", "currency": "SEK", "memo": "", "void": false, "amount": "4230.68"}
+{"entry": 326, "date": "1997-02-17", "account": "Revenue:Sales:UK", "currency": "SEK", "memo": "FX forward 17237", "void": false, "amount": "470164.46"}
+{"entry": 327, "date": "1997-02-18", "account": "Treasury:Cash:Reykjavik", "currency": "CLF", "memo": "Quarterly rent 1997-02", "void": false, "amount": "4199.0349"}
+{"entry": 328, "date": "1997-02-22", "account": "Treasury:Deposits:Manama", "currency": "CLF", "memo": "", "void": true, "amount": "3996.5212"}
+{"entry": 329, "date": "1997-02-26", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "Invoice 77155 part payment", "void": false, "amount": "-490255.95"}
+{"entry": 330, "date": "1997-03-03", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "FX forward 24982", "void": false, "amount": "-319311"}
+{"entry": 331, "date": "1997-03-03", "account": "Treasury:Deposits:Kuwait", "currency": "ISK", "memo": "PO: 36398", "void": false, "amount": "867199"}
+{"entry": 332, "date": "1997-02-13", "account": "Expenses:Office:Supplies", "currency": "ISK", "memo": "Transfer ref 20448", "void": false, "amount": "-1542"}
+{"entry": 333, "date": "1997-03-04", "account": "Revenue:Services", "currency": "ISK", "memo": "Revaluation 1997-03", "void": false, "amount": "453"}
+{"entry": 334, "date": "1997-03-04", "account": "Liabilities:Payables", "currency": "INR", "memo": "Interest 1997-03", "void": false, "amount": "253.42"}
+{"entry": 335, "date": "1997-02-03", "account": "Treasury:Interest:Paid", "currency": "FRF", "memo": "Ref: 67463: approved", "void": false, "amount": "3984.20"}
+{"entry": 336, "date": "1997-03-09", "account": "Treasury:Deposits:Muscat", "currency": "JPY", "memo": "Accrual 1997-03", "void": false, "amount": "-3161"}
+{"entry": 337, "date": "1997-03-14", "account": "Expenses:Travel:Hotel", "currency": "KRW", "memo": "Refund RMA-68662", "void": false, "amount": "2747"}
+{"entry": 338, "date": "1997-03-15", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "Deposit rollover 14287; 月末締め翌月払い; see attached schedule; see attached schedule; split across three cost centres; enligt avtal; split across three cost centres", "void": false, "amount": "-1967.80"}
+{"entry": 339, "date": "1997-03-15", "account": "Treasury:Interest:Received", "currency": "INR", "memo": "Transfer ref 42593", "void": true, "amount": "-4791.41"}
+{"entry": 340, "date": "1997-03-19", "account": "Equity:Retained", "currency": "INR", "memo": "Invoice 96755", "void": false, "amount": "1516.73"}
+{"entry": 341, "date": "1997-03-22", "account": "Expenses:Payroll:Salaries", "currency": "INR", "memo": "", "void": true, "amount": "4611.35"}
+{"entry": 342, "date": "1997-03-27", "account": "Treasury:Deposits:Muscat", "currency": "INR", "memo": "Quarterly rent 1997-03", "void": false, "amount": "-2859.94"}
+{"entry": 343, "date": "1997-03-28", "account": "Treasury:Deposits:Manama", "currency": "KRW", "memo": "", "void": false, "amount": "3168"}
+{"entry": 344, "date": "1997-03-30", "account": "Treasury:Cash:Reykjavik", "currency": "CLF", "memo": "", "void": false, "amount": "-498048.2718"}
+{"entry": 345, "date": "1997-04-01", "account": "Expenses:Office:Supplies", "currency": "CLF", "memo": "Invoice 43710 part payment", "void": false, "amount": "385337.1892"}
+{"entry": 346, "date": "1997-04-02", "account": "Treasury:Cash:Reykjavik", "currency": "CLF", "memo": "Quarterly rent 1997-04", "void": false, "amount": "52265273.2131"}
+{"entry": 347, "date": "1997-04-05", "account": "Treasury:Cash:Zurich", "currency": "KRW", "memo": "Transfer ref 25299", "void": false, "amount": "-2019"}
+{"entry": 348, "date": "1997-04-05", "account": "Expenses:Payroll:Salaries", "currency": "FRF", "memo": "", "void": false, "amount": "2242.20"}
+{"entry": 349, "date": "1997-04-05", "account": "Treasury:FX:Losses", "currency": "ISK", "memo": "", "void": false, "amount": "2992"}
+{"entry": 350, "date": "1997-04-10", "account": "Expenses:Payroll:Benefits", "currency": "ISK", "memo": "", "void": false, "amount": "125"}
+{"entry": 351, "date": "1997-04-13", "account": "Expenses:Travel:Air", "currency": "ISK", "memo": "Interest 1997-04", "void": false, "amount": "-292362"}
+{"entry": 352, "date": "1997-04-16", "account": "Assets:Bank:Payroll", "currency": "ISK", "memo": "Refund RMA-33246", "void": false, "amount": "0"}
+{"entry": 353, "date": "1997-04-21", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "Supplier credit note 47774", "void": false, "amount": "-1732"}
+{"entry": 354, "date": "1997-04-23", "account": "Treasury:Deposits:Kuwait", "currency": "ISK", "memo": "", "void": false, "amount": "-109618"}
+{"entry": 355, "date": "1997-04-26", "account": "Treasury:Cash:Zurich", "currency": "ISK", "memo": "Accrual 1997-04", "void": false, "amount": "-1147"}
+{"entry": 356, "date": "1997-04-26", "account": "Equity:Retained", "currency": "FRF", "memo": "Coupon 1997-04", "void": false, "amount": "1089.78"}
+{"entry": 357, "date": "1997-04-29", "account": "Expenses:Office:Rent", "currency": "KRW", "memo": "Payroll 1997-04; según contrato marco; enligt avtal; see attached schedule; samkvæmt samningi; voir le détail en annexe; split across three cost centres; per the agreement signed on site", "void": false, "amount": "2349"}
+{"entry": 358, "date": "1997-05-04", "account": "Treasury:Loans:Seoul", "currency": "KRW", "memo": "Coupon 1997-05", "void": false, "amount": "-3507"}
+{"entry": 359, "date": "1997-05-05", "account": "Expenses:Office:Rent", "currency": "KRW", "memo": "Quarterly rent 1997-05", "void": false, "amount": "860"}
+{"entry": 360, "date": "1997-05-10", "account": "Treasury:Deposits:Muscat", "currency": "DEM", "memo": "VAT return 1997-05", "void": false, "amount": "3805.61"}
+{"entry": 361, "date": "1997-05-10", "account": "Treasury:Cash:Reykjavik", "currency": "DEM", "memo": "Accrual 1997-05", "void": false, "amount": "202720.93"}
+{"entry": 362, "date": "2026-07-21", "account": "Revenue:Sales:UK", "currency": "CHF", "memo": "", "void": false, "amount": "-582895.60"}
+{"entry": 363, "date": "1997-05-15", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "Ref: 54984: approved", "void": false, "amount": "-1503.77"}
+{"entry": 364, "date": "2061-08-28", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "FX spot deal 98322", "void": false, "amount": "4743.30"}
+{"entry": 365, "date": "1997-05-20", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "VAT return 1997-05", "void": false, "amount": "-680287.23"}
+{"entry": 366, "date": "1997-05-20", "account": "Equity:Retained", "currency": "USD", "memo": "", "void": false, "amount": "-234024.05"}
+{"entry": 367, "date": "1997-05-20", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "Deal: 36784; voir le détail en annexe; enligt avtal; per the agreement signed on site; según contrato marco; reversal of prior accrual; enligt avtal; approved by the regional controller", "void": false, "amount": "663923.74"}
+{"entry": 368, "date": "1997-05-20", "account": "Liabilities:Payables", "currency": "USD", "memo": "", "void": false, "amount": "-8891.05"}
+{"entry": 369, "date": "1997-05-23", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "Supplier credit note 22044", "void": false, "amount": "255324.33"}
+{"entry": 370, "date": "1997-05-23", "account": "Treasury:Cash:Zurich", "currency": "EUR", "memo": "Batch 1997-05: payroll", "void": false, "amount": "-2540.07"}
+{"entry": 371, "date": "1997-05-23", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "", "void": false, "amount": "-3847.03"}
+{"entry": 372, "date": "1997-05-23", "account": "Expenses:Office:Supplies", "currency": "SEK", "memo": "Deal: 76437", "void": false, "amount": "0.00"}
+{"entry": 373, "date": "1997-05-26", "account": "Treasury:Cash:Reykjavik", "currency": "SEK", "memo": "Revaluation 1997-05", "void": true, "amount": "4381.82"}
+{"entry": 374, "date": "1997-05-28", "account": "Treasury:Loans:Seoul", "currency": "SEK", "memo": "PO: 98889", "void": false, "amount": "625.53"}
+{"entry": 375, "date": "1997-05-12", "account": "Expenses:Office:Supplies", "currency": "SEK", "memo": "Transfer ref 81707", "void": false, "amount": "368943.25"}
+{"entry": 376, "date": "1997-05-31", "account": "Assets:Receivables", "currency": "SEK", "memo": "Accrual 1997-05", "void": false, "amount": "-415.96"}
+{"entry": 377, "date": "1997-05-31", "account": "Expenses:Payroll:Salaries", "currency": "SEK", "memo": "Revaluation 1997-05", "void": false, "amount": "1244.33"}
+{"entry": 378, "date": "1997-06-05", "account": "Treasury:Cash:Reykjavik", "currency": "JPY", "memo": "PO: 97913; samkvæmt samningi; según contrato marco; gemäß Rahmenvertrag; gemäß Rahmenvertrag; gemäß Rahmenvertrag; split across three cost centres; split across three cost centres", "void": false, "amount": "2812"}
+{"entry": 379, "date": "1997-06-06", "account": "Treasury:Cash:Reykjavik", "currency": "JPY", "memo": "Card settlement 72220", "void": false, "amount": "400193235250"}
+{"entry": 380, "date": "2011-10-01", "account": "Revenue:Sales:US", "currency": "JPY", "memo": "VAT return 2011-10", "void": false, "amount": "-2009"}
+{"entry": 381, "date": "1997-05-14", "account": "Treasury:Bonds:Santiago", "currency": "SEK", "memo": "", "void": false, "amount": "317.23"}
+{"entry": 382, "date": "1997-06-06", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "Loan drawdown 90510", "void": false, "amount": "208.83"}
+{"entry": 383, "date": "1997-06-07", "account": "Assets:Receivables", "currency": "SEK", "memo": "Invoice 84548 part payment", "void": false, "amount": "-5880625103.20"}
+{"entry": 384, "date": "1997-06-06", "account": "Treasury:Cash:Reykjavik", "currency": "SEK", "memo": "", "void": false, "amount": "239920.11"}
+{"entry": 385, "date": "1997-05-18", "account": "Treasury:Deposits:Kuwait", "currency": "ITL", "memo": "VAT return 1997-05", "void": false, "amount": "363"}
+{"entry": 386, "date": "1997-06-08", "account": "Treasury:Deposits:Muscat", "currency": "ITL", "memo": "", "void": false, "amount": "4283"}
+{"entry": 387, "date": "1997-06-10", "account": "Treasury:Bonds:Santiago", "currency": "EUR", "memo": "Deposit rollover 17959", "void": false, "amount": "-96775.53"}
+{"entry": 388, "date": "1997-06-10", "account": "Revenue:Sales:EU", "currency": "ISK", "memo": "Invoice 98194 part payment", "void": false, "amount": "3527"}
+{"entry": 389, "date": "1997-06-10", "account": "Expenses:Office:Rent", "currency": "ISK", "memo": "Batch 1997-06: payroll", "void": false, "amount": "3064"}
+{"entry": 390, "date": "1997-06-14", "account": "Liabilities:Tax:VAT", "currency": "ISK", "memo": "Swap leg: 78521: fixed", "void": false, "amount": "1280"}
+{"entry": 391, "date": "1997-06-15", "account": "Revenue:Sales:UK", "currency": "ISK", "memo": "", "void": false, "amount": "3421"}
+{"entry": 392, "date": "1997-06-16", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "", "void": false, "amount": "-3198698712332"}
+{"entry": 393, "date": "1997-06-16", "account": "Treasury:Interest:Paid", "currency": "ISK", "memo": "Ref: 29961: approved", "void": false, "amount": "3996"}
+{"entry": 394, "date": "1997-06-17", "account": "Expenses:Travel:Hotel", "currency": "ISK", "memo": "Margin call 47587", "void": true, "amount": "0"}
+{"entry": 395, "date": "1997-06-07", "account": "Expenses:Travel:Rail", "currency": "DEM", "memo": "Ref: 8707: approved", "void": false, "amount": "1689.58"}
+{"entry": 396, "date": "1997-06-20", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "", "void": false, "amount": "-240008.46"}
+{"entry": 397, "date": "1997-06-25", "account": "Treasury:Loans:Seoul", "currency": "INR", "memo": "", "void": false, "amount": "676332.52"}
+{"entry": 398, "date": "2014-07-08", "account": "Treasury:Cash:Reykjavik", "currency": "OMR", "memo": "Revaluation 2014-07", "void": false, "amount": "2058.061"}
+{"entry": 399, "date": "1997-06-25", "account": "Revenue:Sales:US", "currency": "OMR", "memo": "Payroll 1997-06", "void": false, "amount": "1022.826"}
+{"entry": 400, "date": "1997-05-18", "account": "Treasury:Deposits:Tokyo", "currency": "OMR", "memo": "Transfer ref 31193", "void": false, "amount": "3412.611"}
+{"entry": 401, "date": "1997-06-30", "account": "Treasury:Interest:Paid", "currency": "CLF", "memo": "Ref: 53737: approved", "void": false, "amount": "-812.4375"}
+{"entry": 402, "date": "1997-07-04", "account": "Treasury:Deposits:Kuwait", "currency": "EUR", "memo": "Payroll 1997-07", "void": false, "amount": "-3974.12"}
+{"entry": 403, "date": "2021-04-24", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "Interest 2021-04; per the agreement signed on site; see attached schedule; reversal of prior accrual; per the agreement signed on site; approved by the regional controller", "void": false, "amount": "716518.21"}
+{"entry": 404, "date": "1997-07-06", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "Swap leg: 36428: fixed", "void": false, "amount": "312.20"}
+{"entry": 405, "date": "1997-07-10", "account": "Treasury:Bonds:Santiago", "currency": "EUR", "memo": "Transfer ref 90954", "void": false, "amount": "-4481.58"}
+{"entry": 406, "date": "1997-07-13", "account": "Expenses:Office:Supplies", "currency": "JPY", "memo": "", "void": false, "amount": "-752923"}
+{"entry": 407, "date": "1997-07-14", "account": "Treasury:Deposits:Tokyo", "currency": "JPY", "memo": "", "void": false, "amount": "6085635767402"}
+{"entry": 408, "date": "1997-07-14", "account": "Treasury:Loans:Seoul", "currency": "JPY", "memo": "Transfer ref 19296", "void": false, "amount": "843874"}
+{"entry": 409, "date": "1997-07-14", "account": "Liabilities:Tax:VAT", "currency": "JPY", "memo": "Supplier credit note 12472", "void": false, "amount": "-753210604906"}
+{"entry": 410, "date": "1997-07-14", "account": "Treasury:Bonds:Santiago", "currency": "CHF", "memo": "", "void": false, "amount": "9665727063739.48"}
+{"entry": 411, "date": "1997-07-17", "account": "Expenses:Office:Rent", "currency": "CHF", "memo": "", "void": false, "amount": "2681.55"}
+{"entry": 412, "date": "1997-07-22", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "Batch 1997-07: payroll", "void": false, "amount": "2777.19"}
+{"entry": 413, "date": "1997-07-23", "account": "Treasury:FX:Gains", "currency": "CHF", "memo": "VAT return 1997-07", "void": false, "amount": "0.00"}
+{"entry": 414, "date": "1997-07-23", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "Deposit rollover 89990", "void": false, "amount": "4850.11"}
+{"entry": 415, "date": "1997-07-27", "account": "Treasury:FX:Losses", "currency": "CHF", "memo": "", "void": false, "amount": "1925.23"}
+{"entry": 416, "date": "1997-07-27", "account": "Treasury:Deposits:Manama", "currency": "CHF", "memo": "Deal: 52578", "void": false, "amount": "-4403.00"}
+{"entry": 417, "date": "1997-07-27", "account": "Expenses:Travel:Hotel", "currency": "CHF", "memo": "", "void": false, "amount": "-808.17"}
+{"entry": 418, "date": "1997-06-30", "account": "Treasury:Interest:Received", "currency": "KWD", "memo": "Payroll 1997-06", "void": false, "amount": "274331.870"}
+{"entry": 419, "date": "1997-07-31", "account": "Treasury:Deposits:Kuwait", "currency": "KWD", "memo": "Supplier credit note 60369", "void": false, "amount": "1458.438"}
+{"entry": 420, "date": "2093-06-22", "account": "Treasury:Loans:Seoul", "currency": "KRW", "memo": "Accrual 2093-06", "void": false, "amount": "827"}
+{"entry": 421, "date": "1997-07-31", "account": "Treasury:Deposits:Manama", "currency": "EUR", "memo": "Deal: 96612", "void": false, "amount": "3524.46"}
+{"entry": 422, "date": "1997-07-31", "account": "Treasury:Cash:Zurich", "currency": "EUR", "memo": "Refund RMA-20632", "void": false, "amount": "-2374.51"}
+{"entry": 423, "date": "1997-07-03", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Transfer ref 28265", "void": false, "amount": "-2914.41"}
+{"entry": 424, "date": "1997-07-31", "account": "Treasury:Bonds:Santiago", "currency": "EUR", "memo": "", "void": false, "amount": "-1962.44"}
+{"entry": 425, "date": "1997-08-02", "account": "Treasury:Bonds:Santiago", "currency": "EUR", "memo": "Batch 1997-08: payroll", "void": false, "amount": "3807.52"}
+{"entry": 426, "date": "1997-08-07", "account": "Equity:Retained", "currency": "EUR", "memo": "Interest 1997-08; 月末締め翌月払い; según contrato marco; gemäß Rahmenvertrag; 月末締め翌月払い; approved by the regional controller; per the agreement signed on site", "void": false, "amount": "-4910.69"}
+{"entry": 427, "date": "1997-08-07", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "FX spot deal 99521", "void": false, "amount": "670440.97"}
+{"entry": 428, "date": "1997-08-07", "account": "Treasury:Deposits:Muscat", "currency": "KWD", "memo": "Quarterly rent 1997-08", "void": false, "amount": "2712.396"}
+{"entry": 429, "date": "1997-07-07", "account": "Treasury:Bonds:Santiago", "currency": "KWD", "memo": "Transfer ref 67085", "void": false, "amount": "0.000"}
+{"entry": 430, "date": "1997-08-12", "account": "Treasury:FX:Losses", "currency": "KWD", "memo": "Accrual 1997-08", "void": false, "amount": "861838.009"}
+{"entry": 431, "date": "1997-08-13", "account": "Treasury:Loans:Seoul", "currency": "KWD", "memo": "Accrual 1997-08", "void": false, "amount": "2607.284"}
+{"entry": 432, "date": "1997-08-15", "account": "Expenses:Payroll:Benefits", "currency": "BHD", "memo": "Coupon 1997-08", "void": false, "amount": "0.000"}
+{"entry": 433, "date": "1997-08-19", "account": "Expenses:Travel:Rail", "currency": "BHD", "memo": "Interest 1997-08", "void": false, "amount": "-628820.428"}
+{"entry": 434, "date": "1997-08-24", "account": "Expenses:Travel:Hotel", "currency": "BHD", "memo": "Transfer ref 13588", "void": false, "amount": "13.873"}
+{"entry": 435, "date": "1997-08-28", "account": "Treasury:Deposits:Muscat", "currency": "BHD", "memo": "Revaluation 1997-08", "void": false, "amount": "-355661.776"}
+{"entry": 436, "date": "1997-08-19", "account": "Liabilities:Payables", "currency": "BHD", "memo": "FX spot deal 23971", "void": false, "amount": "2686.966"}
+{"entry": 437, "date": "1997-08-26", "account": "Treasury:Cash:Reykjavik", "currency": "BHD", "memo": "Coupon 1997-08", "void": false, "amount": "-4592.334"}
+{"entry": 438, "date": "1997-09-01", "account": "Assets:Bank:Operating", "currency": "BHD", "memo": "FX forward 73156", "void": false, "amount": "67157.155"}
+{"entry": 439, "date": "1997-08-06", "account": "Expenses:Travel:Rail", "currency": "CHF", "memo": "VAT return 1997-08", "void": false, "amount": "52.88"}
+{"entry": 440, "date": "1997-09-05", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "", "void": false, "amount": "-831.94"}
+{"entry": 441, "date": "1997-08-16", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "FX spot deal 72574", "void": false, "amount": "-4585.28"}
+{"entry": 442, "date": "1997-09-10", "account": "Treasury:Deposits:Tokyo", "currency": "CHF", "memo": "PO: 27603", "void": false, "amount": "3797.61"}
+{"entry": 443, "date": "1997-09-10", "account": "Expenses:Travel:Rail", "currency": "CHF", "memo": "PO: 27991", "void": false, "amount": "4196.70"}
+{"entry": 444, "date": "1997-09-14", "account": "Liabilities:Payables", "currency": "CHF", "memo": "Payroll 1997-09", "void": false, "amount": "-6261191186.90"}
+{"entry": 445, "date": "1997-09-14", "account": "Equity:Retained", "currency": "CHF", "memo": "Expense claim 61093", "void": false, "amount": "76491.57"}
+{"entry": 446, "date": "1997-09-14", "account": "Treasury:Interest:Received", "currency": "CHF", "memo": "", "void": false, "amount": "261982.82"}
+{"entry": 447, "date": "1997-09-14", "account": "Liabilities:Tax:Payroll", "currency": "KWD", "memo": "Coupon 1997-09", "void": false, "amount": "-1603.818"}
+{"entry": 448, "date": "1997-08-13", "account": "Treasury:Deposits:Kuwait", "currency": "KWD", "memo": "", "void": false, "amount": "564100.407"}
+{"entry": 449, "date": "1997-09-17", "account": "Expenses:Office:Rent", "currency": "KWD", "memo": "Supplier credit note 50135", "void": false, "amount": "4990.733"}
+{"entry": 450, "date": "1997-09-06", "account": "Revenue:Sales:UK", "currency": "ITL", "memo": "Swap leg: 75921: fixed", "void": false, "amount": "-823474"}
+{"entry": 451, "date": "1997-09-20", "account": "Treasury:FX:Losses", "currency": "ITL", "memo": "", "void": false, "amount": "2102"}
+{"entry": 452, "date": "1997-09-22", "account": "Treasury:Deposits:Muscat", "currency": "ITL", "memo": "Deal: 98672", "void": false, "amount": "-3303"}
+{"entry": 453, "date": "1997-09-27", "account": "Treasury:FX:Losses", "currency": "ITL", "memo": "Ref: 18731: approved", "void": false, "amount": "2448"}
+{"entry": 454, "date": "1997-09-29", "account": "Assets:Bank:Payroll", "currency": "BHD", "memo": "Transfer ref 87455", "void": false, "amount": "0.000"}
+{"entry": 455, "date": "1997-10-03", "account": "Treasury:FX:Gains", "currency": "BHD", "memo": "Batch 1997-10: payroll", "void": false, "amount": "4909.329"}
+{"entry": 456, "date": "1997-10-06", "account": "Assets:Receivables", "currency": "INR", "memo": "", "void": false, "amount": "4266.16"}
+{"entry": 457, "date": "1997-09-26", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Deposit rollover 44664", "void": false, "amount": "-396044.43"}
+{"entry": 458, "date": "1997-10-10", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "Margin call 69723", "void": false, "amount": "88382949.3342"}
+{"entry": 459, "date": "1997-10-15", "account": "Treasury:Cash:Reykjavik", "currency": "CLF", "memo": "", "void": false, "amount": "2247.1715"}
+{"entry": 460, "date": "1997-10-20", "account": "Expenses:Travel:Hotel", "currency": "CLF", "memo": "Deal: 69420", "void": true, "amount": "2049.4869"}
+{"entry": 461, "date": "1997-10-02", "account": "Revenue:Services", "currency": "CLF", "memo": "Invoice 16135 part payment", "void": false, "amount": "4824.3799"}
+{"entry": 462, "date": "1997-10-20", "account": "Treasury:FX:Gains", "currency": "CLF", "memo": "VAT return 1997-10", "void": false, "amount": "48803930.9976"}
+{"entry": 463, "date": "1997-10-21", "account": "Expenses:Office:Supplies", "currency": "FRF", "memo": "Interest 1997-10", "void": false, "amount": "-734881.77"}
+{"entry": 464, "date": "1997-10-21", "account": "Liabilities:Tax:VAT", "currency": "USD", "memo": "Expense claim 89336", "void": false, "amount": "3821.52"}
+{"entry": 465, "date": "1997-10-21", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "Expense claim 7004; see attached schedule; gemäß Rahmenvertrag; gemäß Rahmenvertrag; per the agreement signed on site; approved by the regional controller; per the agreement signed on site", "void": false, "amount": "857026.51"}
+{"entry": 466, "date": "1997-10-26", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "", "void": false, "amount": "-453648.07"}
+{"entry": 467, "date": "1997-10-26", "account": "Revenue:Sales:LATAM", "currency": "USD", "memo": "Swap leg: 34047: fixed", "void": false, "amount": "3116.84"}
+{"entry": 468, "date": "1997-10-28", "account": "Treasury:Loans:Seoul", "currency": "EUR", "memo": "Payroll 1997-10", "void": false, "amount": "-4396.43"}
+{"entry": 469, "date": "1997-10-30", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "Batch 1997-10: payroll", "void": false, "amount": "4179.50"}
+{"entry": 470, "date": "1997-11-03", "account": "Revenue:Sales:LATAM", "currency": "EUR", "memo": "Coupon 1997-11", "void": true, "amount": "-182549.58"}
+{"entry": 471, "date": "1997-11-03", "account": "Revenue:Sales:LATAM", "currency": "EUR", "memo": "Card settlement 84892", "void": false, "amount": "304322.56"}
+{"entry": 472, "date": "1997-11-05", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 473, "date": "1997-11-10", "account": "Treasury:Interest:Received", "currency": "JPY", "memo": "", "void": false, "amount": "603233"}
+{"entry": 474, "date": "1997-11-12", "account": "Assets:Bank:Payroll", "currency": "JPY", "memo": "Coupon 1997-11; según contrato marco; voir le détail en annexe; según contrato marco; 月末締め翌月払い; enligt avtal; split across three cost centres; según contrato marco", "void": false, "amount": "-1658"}
+{"entry": 475, "date": "1997-11-14", "account": "Treasury:Deposits:Tokyo", "currency": "ISK", "memo": "Loan drawdown 76054", "void": false, "amount": "-136969"}
+{"entry": 476, "date": "1997-11-17", "account": "Treasury:Deposits:Oslo", "currency": "ISK", "memo": "", "void": false, "amount": "204573000883"}
+{"entry": 477, "date": "1997-11-02", "account": "Revenue:Sales:LATAM", "currency": "ISK", "memo": "Payroll 1997-11", "void": false, "amount": "3046"}
+{"entry": 478, "date": "1997-11-18", "account": "Liabilities:Tax:Payroll", "currency": "ISK", "memo": "", "void": false, "amount": "878498"}
+{"entry": 479, "date": "1997-11-20", "account": "Revenue:Sales:LATAM", "currency": "ISK", "memo": "Card settlement 92732", "void": false, "amount": "-388"}
+{"entry": 480, "date": "1997-11-20", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "Ref: 35522: approved", "void": false, "amount": "975.98"}
+{"entry": 481, "date": "1997-11-25", "account": "Liabilities:Payables", "currency": "ITL", "memo": "", "void": false, "amount": "327"}
+{"entry": 482, "date": "2051-08-20", "account": "Assets:Bank:Payroll", "currency": "ITL", "memo": "Quarterly rent 2051-08", "void": false, "amount": "274"}
+{"entry": 483, "date": "1997-11-26", "account": "Liabilities:Payables", "currency": "KWD", "memo": "Card settlement 30337", "void": false, "amount": "1082.072"}
+{"entry": 484, "date": "1997-12-01", "account": "Treasury:Deposits:Manama", "currency": "KWD", "memo": "Supplier credit note 81894", "void": false, "amount": "598587.979"}
+{"entry": 485, "date": "1997-12-05", "account": "Revenue:Sales:LATAM", "currency": "KWD", "memo": "", "void": false, "amount": "2338.451"}
+{"entry": 486, "date": "1997-12-10", "account": "Treasury:FX:Gains", "currency": "KWD", "memo": "Invoice 65089 part payment", "void": false, "amount": "2870.721"}
+{"entry": 487, "date": "1997-12-10", "account": "Expenses:Payroll:Salaries", "currency": "CLF", "memo": "", "void": false, "amount": "4532.7784"}
+{"entry": 488, "date": "1997-12-10", "account": "Liabilities:Tax:Payroll", "currency": "CLF", "memo": "Ref: 28388: approved", "void": false, "amount": "129485.1068"}
+{"entry": 489, "date": "1997-12-10", "account": "Treasury:Deposits:Manama", "currency": "GBP", "memo": "Ref: 51839: approved", "void": false, "amount": "2011.10"}
+{"entry": 490, "date": "1997-11-04", "account": "Treasury:Deposits:Oslo", "currency": "GBP", "memo": "PO: 52553", "void": false, "amount": "-3576.91"}
+{"entry": 491, "date": "1997-12-11", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "FX forward 24382", "void": false, "amount": "-117772.49"}
+{"entry": 492, "date": "1997-12-14", "account": "Revenue:Sales:US", "currency": "ITL", "memo": "", "void": false, "amount": "0"}
+{"entry": 493, "date": "1997-12-16", "account": "Treasury:Deposits:Oslo", "currency": "ITL", "memo": "Refund RMA-40552", "void": false, "amount": "4510"}
+{"entry": 494, "date": "1997-12-20", "account": "Treasury:Cash:Zurich", "currency": "ITL", "memo": "Refund RMA-55856", "void": false, "amount": "0"}
+{"entry": 495, "date": "1997-12-22", "account": "Treasury:Deposits:Kuwait", "currency": "ITL", "memo": "Swap leg: 71288: fixed", "void": false, "amount": "-3154"}
+{"entry": 496, "date": "1997-12-22", "account": "Revenue:Sales:LATAM", "currency": "ITL", "memo": "Deposit rollover 13267", "void": false, "amount": "484"}
+{"entry": 497, "date": "1997-12-24", "account": "Assets:Bank:Operating", "currency": "ITL", "memo": "Swap leg: 98641: fixed", "void": false, "amount": "-4419"}
+{"entry": 498, "date": "1997-12-29", "account": "Treasury:Deposits:Oslo", "currency": "SEK", "memo": "Deposit rollover 65912", "void": false, "amount": "-736723.02"}
+{"entry": 499, "date": "1997-12-01", "account": "Treasury:Deposits:Oslo", "currency": "SEK", "memo": "Payroll 1997-12", "void": false, "amount": "3885.79"}
+{"entry": 500, "date": "1997-12-29", "account": "Treasury:Deposits:Manama", "currency": "SEK", "memo": "Deal: 69968", "void": false, "amount": "584.86"}
+{"entry": 501, "date": "1998-01-03", "account": "Revenue:Sales:LATAM", "currency": "SEK", "memo": "", "void": false, "amount": "-381.82"}
+{"entry": 502, "date": "1998-01-03", "account": "Revenue:Sales:LATAM", "currency": "OMR", "memo": "FX forward 58378", "void": false, "amount": "786893516.562"}
+{"entry": 503, "date": "1998-01-03", "account": "Revenue:Services", "currency": "OMR", "memo": "Invoice 48637 part payment", "void": false, "amount": "-664233.601"}
+{"entry": 504, "date": "1998-01-03", "account": "Assets:Bank:Operating", "currency": "DEM", "memo": "FX spot deal 63527", "void": false, "amount": "-512845.14"}
+{"entry": 505, "date": "1998-01-03", "account": "Treasury:Loans:Seoul", "currency": "JPY", "memo": "Invoice 40079", "void": false, "amount": "82613"}
+{"entry": 506, "date": "1998-01-03", "account": "Revenue:Sales:LATAM", "currency": "JPY", "memo": "Interest 1998-01", "void": false, "amount": "3024"}
+{"entry": 507, "date": "1998-01-03", "account": "Treasury:Deposits:Manama", "currency": "JPY", "memo": "Revaluation 1998-01", "void": false, "amount": "4232"}
+{"entry": 508, "date": "1998-01-03", "account": "Expenses:Travel:Hotel", "currency": "ITL", "memo": "", "void": false, "amount": "-444"}
+{"entry": 509, "date": "1998-01-03", "account": "Liabilities:Tax:VAT", "currency": "ITL", "memo": "", "void": false, "amount": "9011483411"}
+{"entry": 510, "date": "1997-12-05", "account": "Treasury:FX:Gains", "currency": "EUR", "memo": "VAT return 1997-12", "void": false, "amount": "-8394352494.34"}
+{"entry": 511, "date": "1998-01-06", "account": "Revenue:Sales:LATAM", "currency": "EUR", "memo": "Transfer ref 36046", "void": false, "amount": "769.44"}
+{"entry": 512, "date": "1998-01-08", "account": "Treasury:Deposits:Oslo", "currency": "KWD", "memo": "", "void": false, "amount": "-456.384"}
+{"entry": 513, "date": "1998-01-11", "account": "Revenue:Sales:LATAM", "currency": "KWD", "memo": "Ref: 57598: approved", "void": false, "amount": "-4627.268"}
+{"entry": 514, "date": "1998-01-12", "account": "Revenue:Sales:EU", "currency": "KWD", "memo": "FX spot deal 69278; enligt avtal; per the agreement signed on site; gemäß Rahmenvertrag; samkvæmt samningi; samkvæmt samningi; includes late-payment interest; reversal of prior accrual", "void": false, "amount": "-2768.694"}
+{"entry": 515, "date": "1998-01-17", "account": "Equity:Retained", "currency": "KWD", "memo": "Loan drawdown 46514", "void": false, "amount": "-264298635.118"}
+{"entry": 516, "date": "2015-06-11", "account": "Expenses:Payroll:Benefits", "currency": "KWD", "memo": "", "void": false, "amount": "738793.549"}
+{"entry": 517, "date": "1998-01-17", "account": "Revenue:Services", "currency": "KWD", "memo": "Quarterly rent 1998-01", "void": false, "amount": "-745188.455"}
+{"entry": 518, "date": "1998-01-22", "account": "Treasury:Deposits:Manama", "currency": "DEM", "memo": "Deal: 57743", "void": false, "amount": "175426.62"}
+{"entry": 519, "date": "1998-01-19", "account": "Treasury:Deposits:Oslo", "currency": "DEM", "memo": "Revaluation 1998-01", "void": false, "amount": "-8246919870.10"}
+{"entry": 520, "date": "1998-01-25", "account": "Revenue:Sales:UK", "currency": "DEM", "memo": "", "void": false, "amount": "-90884.92"}
+{"entry": 521, "date": "1997-12-22", "account": "Treasury:Cash:Reykjavik", "currency": "DEM", "memo": "Payroll 1997-12", "void": false, "amount": "-278.10"}
+{"entry": 522, "date": "1998-01-25", "account": "Treasury:Deposits:Kuwait", "currency": "FRF", "memo": "Card settlement 57388", "void": false, "amount": "-4585.00"}
+{"entry": 523, "date": "1998-01-28", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Expense claim 90389", "void": false, "amount": "-869551.02"}
+{"entry": 524, "date": "1998-01-31", "account": "Treasury:Interest:Received", "currency": "GBP", "memo": "", "void": false, "amount": "4787667767.29"}
+{"entry": 525, "date": "1998-01-27", "account": "Revenue:Sales:LATAM", "currency": "GBP", "memo": "", "void": false, "amount": "644746.22"}
+{"entry": 526, "date": "1998-01-22", "account": "Revenue:Sales:LATAM", "currency": "GBP", "memo": "Invoice 47826 part payment", "void": false, "amount": "-4500464742.34"}
+{"entry": 527, "date": "1998-01-31", "account": "Revenue:Sales:LATAM", "currency": "GBP", "memo": "Accrual 1998-01", "void": false, "amount": "631.11"}
+{"entry": 528, "date": "1998-01-31", "account": "Treasury:FX:Losses", "currency": "GBP", "memo": "", "void": false, "amount": "-680.39"}
+{"entry": 529, "date": "1997-12-27", "account": "Treasury:Deposits:Oslo", "currency": "GBP", "memo": "Interest 1997-12", "void": false, "amount": "-2373.05"}
+{"entry": 530, "date": "1998-01-31", "account": "Treasury:Deposits:Oslo", "currency": "FRF", "memo": "", "void": false, "amount": "382480.51"}
+{"entry": 531, "date": "1998-02-04", "account": "Treasury:Deposits:Oslo", "currency": "FRF", "memo": "", "void": false, "amount": "1876.80"}
+{"entry": 532, "date": "1998-02-08", "account": "Expenses:Office:Supplies", "currency": "FRF", "memo": "Deposit rollover 65174", "void": false, "amount": "1553.67"}
+{"entry": 533, "date": "1998-02-13", "account": "Treasury:Interest:Received", "currency": "BHD", "memo": "Expense claim 22827", "void": false, "amount": "-370809797.732"}
+{"entry": 534, "date": "1998-02-16", "account": "Revenue:Sales:LATAM", "currency": "BHD", "memo": "FX forward 93013", "void": false, "amount": "3287.430"}
+{"entry": 535, "date": "1998-02-19", "account": "Expenses:Payroll:Benefits", "currency": "BHD", "memo": "Payroll 1998-02", "void": false, "amount": "3676.768"}
+{"entry": 536, "date": "1998-02-22", "account": "Revenue:Sales:LATAM", "currency": "FRF", "memo": "Deposit rollover 82115", "void": false, "amount": "144352.69"}
+{"entry": 537, "date": "1998-02-21", "account": "Treasury:Interest:Received", "currency": "CLF", "memo": "Ref: 26462: approved", "void": false, "amount": "2309.8611"}
+{"entry": 538, "date": "1998-02-22", "account": "Treasury:Deposits:Muscat", "currency": "CLF", "memo": "Supplier credit note 84338", "void": false, "amount": "76153.7274"}
+{"entry": 539, "date": "1998-02-22", "account": "Treasury:Deposits:Muscat", "currency": "CLF", "memo": "PO: 77869", "void": false, "amount": "-474724.5330"}
+{"entry": 540, "date": "1998-02-23", "account": "Treasury:Deposits:Oslo", "currency": "CLF", "memo": "Invoice 51942; split across three cost centres; enligt avtal; approved by the regional controller; see attached schedule; 月末締め翌月払い; enligt avtal; 月末締め翌月払い", "void": false, "amount": "-3359.6636"}
+{"entry": 541, "date": "1998-02-27", "account": "Treasury:Deposits:Oslo", "currency": "CLF", "memo": "Payroll 1998-02", "void": false, "amount": "4390.5570"}
+{"entry": 542, "date": "2066-06-05", "account": "Revenue:Sales:LATAM", "currency": "CLF", "memo": "Expense claim 64008", "void": false, "amount": "-4246.5308"}
+{"entry": 543, "date": "1998-03-03", "account": "Liabilities:Payables", "currency": "EUR", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 544, "date": "1998-03-04", "account": "Revenue:Sales:LATAM", "currency": "EUR", "memo": "Margin call 20268", "void": false, "amount": "-694590.41"}
+{"entry": 545, "date": "1998-03-09", "account": "Equity:Retained", "currency": "EUR", "memo": "Invoice 80029 part payment", "void": false, "amount": "438621610.95"}
+{"entry": 546, "date": "1998-03-09", "account": "Treasury:Interest:Paid", "currency": "EUR", "memo": "", "void": false, "amount": "-1088.15"}
+{"entry": 547, "date": "1998-03-11", "account": "Treasury:Bonds:Santiago", "currency": "EUR", "memo": "", "void": false, "amount": "4455.01"}
+{"entry": 548, "date": "1998-03-12", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Invoice 34654 part payment", "void": false, "amount": "1826.88"}
+{"entry": 549, "date": "1998-03-12", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "Deposit rollover 41843", "void": false, "amount": "9065976928.29"}
+{"entry": 550, "date": "1998-03-17", "account": "Treasury:Deposits:Oslo", "currency": "GBP", "memo": "Swap leg: 63722: fixed", "void": false, "amount": "2667.79"}
+{"entry": 551, "date": "1998-03-17", "account": "Assets:Receivables", "currency": "KWD", "memo": "Payroll 1998-03; 月末締め翌月払い; see attached schedule; según contrato marco; voir le détail en annexe; per the agreement signed on site; según contrato marco; enligt avtal", "void": false, "amount": "462200.084"}
+{"entry": 552, "date": "1998-03-17", "account": "Revenue:Sales:LATAM", "currency": "KWD", "memo": "VAT return 1998-03", "void": false, "amount": "1380.019"}
+{"entry": 553, "date": "1998-03-21", "account": "Expenses:Travel:Hotel", "currency": "JPY", "memo": "Refund RMA-41220; enligt avtal; 月末締め翌月払い; 月末締め翌月払い; 月末締め翌月払い; samkvæmt samningi; voir le détail en annexe; split across three cost centres", "void": false, "amount": "1826"}
+{"entry": 554, "date": "1998-03-26", "account": "Treasury:Deposits:Tokyo", "currency": "JPY", "memo": "", "void": false, "amount": "-136679"}
+{"entry": 555, "date": "1998-03-26", "account": "Treasury:Deposits:Manama", "currency": "JPY", "memo": "", "void": false, "amount": "2221"}
+{"entry": 556, "date": "1998-03-04", "account": "Treasury:FX:Losses", "currency": "JPY", "memo": "VAT return 1998-03", "void": false, "amount": "-4331"}
+{"entry": 557, "date": "1998-03-18", "account": "Treasury:Deposits:Oslo", "currency": "USD", "memo": "Expense claim 96172", "void": false, "amount": "871.34"}
+{"entry": 558, "date": "1998-03-30", "account": "Revenue:Sales:LATAM", "currency": "SEK", "memo": "", "void": false, "amount": "-4196.67"}
+{"entry": 559, "date": "1998-03-31", "account": "Treasury:FX:Losses", "currency": "DEM", "memo": "Expense claim 90208", "void": false, "amount": "185.24"}
+{"entry": 560, "date": "1998-03-08", "account": "Revenue:Services", "currency": "DEM", "memo": "Loan drawdown 1475", "void": false, "amount": "-459.08"}
+{"entry": 561, "date": "1998-04-05", "account": "Treasury:Deposits:Oslo", "currency": "DEM", "memo": "Swap leg: 49356: fixed", "void": false, "amount": "-1669.08"}
+{"entry": 562, "date": "1998-04-10", "account": "Revenue:Sales:LATAM", "currency": "EUR", "memo": "FX forward 51234", "void": false, "amount": "308.88"}
+{"entry": 563, "date": "1998-04-01", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "Refund RMA-80813", "void": false, "amount": "4711.48"}
+{"entry": 564, "date": "1998-04-10", "account": "Revenue:Sales:LATAM", "currency": "EUR", "memo": "", "void": false, "amount": "1040.73"}
+{"entry": 565, "date": "1998-04-10", "account": "Treasury:Cash:Zurich", "currency": "EUR", "memo": "", "void": false, "amount": "493443.39"}
+{"entry": 566, "date": "1998-04-10", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "Invoice 3651", "void": false, "amount": "344124.65"}
+{"entry": 567, "date": "1998-04-11", "account": "Treasury:Deposits:Manama", "currency": "EUR", "memo": "FX forward 23905", "void": false, "amount": "-360704.21"}
+{"entry": 568, "date": "1998-04-16", "account": "Liabilities:Payables", "currency": "EUR", "memo": "Quarterly rent 1998-04; reversal of prior accrual; gemäß Rahmenvertrag; see attached schedule; see attached schedule; voir le détail en annexe; 月末締め翌月払い", "void": false, "amount": "4925.00"}
+{"entry": 569, "date": "1998-04-16", "account": "Treasury:Deposits:Kuwait", "currency": "ISK", "memo": "", "void": false, "amount": "436277"}
+{"entry": 570, "date": "1998-04-20", "account": "Treasury:Deposits:Oslo", "currency": "JPY", "memo": "", "void": false, "amount": "455154"}
+{"entry": 571, "date": "1998-04-22", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Deposit rollover 59494", "void": false, "amount": "3935.05"}
+{"entry": 572, "date": "1998-04-25", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "Batch 1998-04: payroll", "void": false, "amount": "4694.81"}
+{"entry": 573, "date": "1998-04-25", "account": "Treasury:Deposits:Kuwait", "currency": "USD", "memo": "FX spot deal 15485", "void": false, "amount": "2543.44"}
+{"entry": 574, "date": "1998-04-26", "account": "Liabilities:Tax:VAT", "currency": "CHF", "memo": "", "void": false, "amount": "-306124.14"}
+{"entry": 575, "date": "1998-04-26", "account": "Treasury:Deposits:Oslo", "currency": "CHF", "memo": "Margin call 90867", "void": false, "amount": "-710559.30"}

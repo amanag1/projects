@@ -1,0 +1,7 @@
+{"entry": 1, "date": "1993-01-06", "account": "Wages", "currency": "GBP", "memo": "**** see file 35426 ****", "void": false, "amount": "-1018725.83"}
+{"entry": 2, "date": "1993-01-09", "account": "Réserve €", "currency": "ITL", "memo": "Inv 55408", "void": false, "amount": "1909389"}
+{"entry": 3, "date": "1993-01-13", "account": "Zrich Kasse", "currency": "GBP", "memo": "Petty cash – 01/93", "void": false, "amount": "1900.45"}
+{"entry": 4, "date": "1993-01-17", "account": "Debtors", "currency": "GBP", "memo": "sgaard", "void": false, "amount": "13386.44"}
+{"entry": 5, "date": "1993-01-26", "account": "Réserve €", "currency": "FRF", "memo": "Bro Bedarf", "void": false, "amount": "-10532.36"}
+{"entry": 6, "date": "1993-02-05", "account": "Rent & Rates", "currency": "DEM", "memo": "Chq 58368", "void": false, "amount": "-10303.10"}
+{"entry": 7, "date": "1993-02-10", "account": "Zrich Kasse", "currency": "FRF", "memo": "", "void": false, "amount": "-9259.85"}

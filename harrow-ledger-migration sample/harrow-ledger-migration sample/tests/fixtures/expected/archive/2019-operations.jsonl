@@ -1,0 +1,457 @@
+{"entry": 1, "date": "2019-01-04", "account": "Expenses:Travel:Air", "currency": "EUR", "memo": "Quarterly rent 2019-01", "void": false, "amount": "7042398798.57"}
+{"entry": 2, "date": "2018-12-14", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Invoice 74501 part payment", "void": false, "amount": "1419.92"}
+{"entry": 3, "date": "2018-12-23", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "Transfer ref 80654", "void": true, "amount": "-66766.62"}
+{"entry": 4, "date": "2019-01-04", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "Refund RMA-39893", "void": true, "amount": "138932.80"}
+{"entry": 5, "date": "2019-01-04", "account": "Assets:Receivables", "currency": "GBP", "memo": "VAT return 2019-01", "void": false, "amount": "365369.26"}
+{"entry": 6, "date": "2019-01-06", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "Transfer ref 38191", "void": false, "amount": "-2247.81"}
+{"entry": 7, "date": "2019-01-06", "account": "Expenses:Payroll:Benefits", "currency": "SEK", "memo": "Expense claim 39865", "void": true, "amount": "-4518.67"}
+{"entry": 8, "date": "2019-01-07", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "", "void": false, "amount": "-3342.62"}
+{"entry": 9, "date": "2019-01-08", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Corrected", "void": false, "amount": "3031.99"}
+{"entry": 10, "date": "2019-01-12", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "Expense claim 11924", "void": false, "amount": "0.00"}
+{"entry": 11, "date": "2019-01-15", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "Refund RMA-71554", "void": false, "amount": "-4101.55"}
+{"entry": 12, "date": "2019-01-18", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Invoice 57639", "void": false, "amount": "848108.72"}
+{"entry": 13, "date": "2019-01-22", "account": "Revenue:Services", "currency": "GBP", "memo": "Expense claim 42043; approved by the regional controller; includes late-payment interest; per the agreement signed on site; 月末締め翌月払い; split across three cost centres", "void": true, "amount": "1887.35"}
+{"entry": 14, "date": "2019-01-26", "account": "Revenue:Services", "currency": "GBP", "memo": "VAT return 2019-01", "void": false, "amount": "3200.47"}
+{"entry": 15, "date": "2019-01-07", "account": "Expenses:Travel:Air", "currency": "GBP", "memo": "Invoice 1660", "void": true, "amount": "281263.38"}
+{"entry": 16, "date": "2019-01-29", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "", "void": true, "amount": "3153.94"}
+{"entry": 17, "date": "2019-02-01", "account": "Revenue:Services", "currency": "GBP", "memo": "Invoice 72056 part payment; approved by the regional controller; gemäß Rahmenvertrag; gemäß Rahmenvertrag; 月末締め翌月払い; approved by the regional controller; voir le détail en annexe", "void": true, "amount": "4033.97"}
+{"entry": 18, "date": "2019-02-01", "account": "Expenses:Travel:Air", "currency": "GBP", "memo": "", "void": false, "amount": "-2668.32"}
+{"entry": 19, "date": "2019-02-04", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Payroll 2019-02", "void": true, "amount": "-6704760864155.51"}
+{"entry": 20, "date": "2019-02-09", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Expense claim 91862", "void": false, "amount": "-523.24"}
+{"entry": 21, "date": "2019-02-11", "account": "Expenses:Travel:Air", "currency": "GBP", "memo": "Batch 2019-02: payroll", "void": false, "amount": "1053.49"}
+{"entry": 22, "date": "2019-02-16", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "VAT return 2019-02", "void": false, "amount": "-621994.87"}
+{"entry": 23, "date": "2019-02-18", "account": "Liabilities:Payables", "currency": "GBP", "memo": "Invoice 57523", "void": false, "amount": "-670.50"}
+{"entry": 24, "date": "2019-02-20", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "Ref: 84903: approved", "void": true, "amount": "865431.73"}
+{"entry": 25, "date": "2019-01-22", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "", "void": false, "amount": "3982.37"}
+{"entry": 26, "date": "2019-02-20", "account": "Liabilities:Tax:VAT", "currency": "USD", "memo": "", "void": true, "amount": "-1824.65"}
+{"entry": 27, "date": "2019-02-20", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Invoice 17540", "void": true, "amount": "644.20"}
+{"entry": 28, "date": "2019-02-20", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "Invoice 74199 part payment", "void": false, "amount": "-2622.77"}
+{"entry": 29, "date": "2019-02-22", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Quarterly rent 2019-02", "void": false, "amount": "-1710.27"}
+{"entry": 30, "date": "2019-02-23", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Invoice 56230", "void": false, "amount": "0.00"}
+{"entry": 31, "date": "2019-02-23", "account": "Assets:Receivables", "currency": "USD", "memo": "Supplier credit note 15968", "void": false, "amount": "4826.28"}
+{"entry": 32, "date": "2019-02-23", "account": "Revenue:Sales:EU", "currency": "USD", "memo": "Transfer ref 11137", "void": false, "amount": "2761.36"}
+{"entry": 33, "date": "2019-02-25", "account": "Assets:Receivables", "currency": "EUR", "memo": "Batch 2019-02: payroll", "void": false, "amount": "4511.94"}
+{"entry": 34, "date": "2019-02-28", "account": "Revenue:Services", "currency": "EUR", "memo": "Expense claim 31644", "void": true, "amount": "4821.23"}
+{"entry": 35, "date": "2019-03-05", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "", "void": false, "amount": "6732911830.75"}
+{"entry": 36, "date": "2019-03-09", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "Ref: 57453: approved", "void": false, "amount": "4119.13"}
+{"entry": 37, "date": "2019-03-12", "account": "Expenses:Travel:Air", "currency": "SEK", "memo": "Accrual 2019-03", "void": false, "amount": "4992.90"}
+{"entry": 38, "date": "2019-03-13", "account": "Expenses:Payroll:Benefits", "currency": "SEK", "memo": "Expense claim 62203", "void": true, "amount": "2905.16"}
+{"entry": 39, "date": "2019-03-15", "account": "Liabilities:Payables", "currency": "USD", "memo": "Payroll 2019-03", "void": false, "amount": "-4483910912886.38"}
+{"entry": 40, "date": "2019-03-20", "account": "Revenue:Services", "currency": "USD", "memo": "VAT return 2019-03", "void": false, "amount": "2096.02"}
+{"entry": 41, "date": "2019-03-23", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "Payroll 2019-03", "void": false, "amount": "700818.86"}
+{"entry": 42, "date": "2019-03-26", "account": "Expenses:Travel:Air", "currency": "EUR", "memo": "", "void": false, "amount": "296.96"}
+{"entry": 43, "date": "2019-03-31", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "Card settlement 78249", "void": false, "amount": "315996.84"}
+{"entry": 44, "date": "2019-03-31", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "VAT return 2019-03", "void": false, "amount": "669890.49"}
+{"entry": 45, "date": "2019-04-04", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "", "void": false, "amount": "-4769.78"}
+{"entry": 46, "date": "2019-04-04", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "Expense claim 86575; split across three cost centres; approved by the regional controller; per the agreement signed on site; see attached schedule; see attached schedule; samkvæmt samningi", "void": false, "amount": "407791.55"}
+{"entry": 47, "date": "2019-04-04", "account": "Expenses:Travel:Taxi", "currency": "EUR", "memo": "", "void": false, "amount": "2157.22"}
+{"entry": 48, "date": "2019-04-04", "account": "Liabilities:Payables", "currency": "EUR", "memo": "Quarterly rent 2019-04", "void": false, "amount": "4724.79"}
+{"entry": 49, "date": "2019-04-04", "account": "Equity:Retained", "currency": "EUR", "memo": "Payroll 2019-04", "void": false, "amount": "-1968264444.90"}
+{"entry": 50, "date": "2019-04-09", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "Accrual 2019-04; gemäß Rahmenvertrag; see attached schedule; samkvæmt samningi; gemäß Rahmenvertrag; reversal of prior accrual; samkvæmt samningi; gemäß Rahmenvertrag; enligt avtal", "void": false, "amount": "-1876.70"}
+{"entry": 51, "date": "2019-03-31", "account": "Liabilities:Payables", "currency": "EUR", "memo": "Accrual 2019-03", "void": false, "amount": "4251.06"}
+{"entry": 52, "date": "2019-04-12", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "Invoice 65119", "void": false, "amount": "-1519.79"}
+{"entry": 53, "date": "2019-03-20", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "PO: 98673", "void": false, "amount": "337.14"}
+{"entry": 54, "date": "2019-04-16", "account": "Expenses:Office:Supplies", "currency": "SEK", "memo": "VAT return 2019-04", "void": false, "amount": "318213.80"}
+{"entry": 55, "date": "2019-03-29", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "Quarterly rent 2019-03", "void": false, "amount": "-4081.17"}
+{"entry": 56, "date": "2019-04-19", "account": "Expenses:Payroll:Salaries", "currency": "USD", "memo": "Payroll 2019-04", "void": false, "amount": "-27317.11"}
+{"entry": 57, "date": "2019-04-20", "account": "Revenue:Services", "currency": "USD", "memo": "Invoice 36686", "void": false, "amount": "3581.96"}
+{"entry": 58, "date": "2019-04-25", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Invoice 55396", "void": false, "amount": "1439.83"}
+{"entry": 59, "date": "2019-04-27", "account": "Revenue:Services", "currency": "USD", "memo": "Ref: 8952: approved; enligt avtal; enligt avtal; per the agreement signed on site; approved by the regional controller; includes late-payment interest; voir le détail en annexe", "void": true, "amount": "-763777.98"}
+{"entry": 60, "date": "2019-04-27", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Transfer ref 19868", "void": false, "amount": "773683.12"}
+{"entry": 61, "date": "2019-04-28", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "", "void": false, "amount": "-322.06"}
+{"entry": 62, "date": "2019-05-03", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "", "void": false, "amount": "3471.95"}
+{"entry": 63, "date": "2019-05-05", "account": "Assets:Receivables", "currency": "SEK", "memo": "", "void": false, "amount": "-364.96"}
+{"entry": 64, "date": "2019-05-01", "account": "Revenue:Sales:EU", "currency": "SEK", "memo": "Invoice 89489", "void": false, "amount": "-193865.49"}
+{"entry": 65, "date": "2019-05-05", "account": "Revenue:Sales:UK", "currency": "SEK", "memo": "Invoice 1232 part payment", "void": false, "amount": "561922.98"}
+{"entry": 66, "date": "2019-04-28", "account": "Assets:Bank:Payroll", "currency": "SEK", "memo": "Accrual 2019-04", "void": false, "amount": "-635.23"}
+{"entry": 67, "date": "2019-05-10", "account": "Expenses:Travel:Air", "currency": "SEK", "memo": "", "void": true, "amount": "-1654.34"}
+{"entry": 68, "date": "2019-05-11", "account": "Equity:Retained", "currency": "SEK", "memo": "", "void": false, "amount": "-202216335.16"}
+{"entry": 69, "date": "2019-05-14", "account": "Expenses:Travel:Air", "currency": "SEK", "memo": "Invoice 73107 part payment", "void": true, "amount": "3826.74"}
+{"entry": 70, "date": "2019-05-14", "account": "Revenue:Sales:US", "currency": "SEK", "memo": "Ref: 39878: approved", "void": false, "amount": "-3613.18"}
+{"entry": 71, "date": "2019-05-14", "account": "Expenses:Office:Supplies", "currency": "SEK", "memo": "Invoice 89239 part payment", "void": false, "amount": "2636.64"}
+{"entry": 72, "date": "2019-05-19", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "Expense claim 11295", "void": true, "amount": "-829311.48"}
+{"entry": 73, "date": "2019-05-24", "account": "Liabilities:Tax:VAT", "currency": "SEK", "memo": "", "void": false, "amount": "268.47"}
+{"entry": 74, "date": "2019-05-24", "account": "Liabilities:Tax:VAT", "currency": "SEK", "memo": "Invoice 44088 part payment", "void": false, "amount": "716690.11"}
+{"entry": 75, "date": "2019-05-24", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "Expense claim 84883", "void": false, "amount": "-957.12"}
+{"entry": 76, "date": "2019-05-24", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "PO: 57554", "void": false, "amount": "2207.00"}
+{"entry": 77, "date": "2019-05-24", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Expense claim 36656", "void": false, "amount": "-40.83"}
+{"entry": 78, "date": "2019-05-29", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "VAT return 2019-05", "void": true, "amount": "3314.01"}
+{"entry": 79, "date": "2019-06-03", "account": "Revenue:Services", "currency": "USD", "memo": "Invoice 26010 part payment", "void": false, "amount": "4627107008.87"}
+{"entry": 80, "date": "2019-06-03", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "", "void": false, "amount": "1117.89"}
+{"entry": 81, "date": "2019-06-07", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "USD", "memo": "Ref: 84180: approved", "void": false, "amount": "1300.23"}
+{"entry": 82, "date": "2019-06-11", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "", "void": true, "amount": "4089.49"}
+{"entry": 83, "date": "2019-06-10", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Invoice 3996 part payment", "void": false, "amount": "-175751.73"}
+{"entry": 84, "date": "2019-05-08", "account": "Equity:Retained", "currency": "USD", "memo": "", "void": true, "amount": "4038.22"}
+{"entry": 85, "date": "2019-06-14", "account": "Revenue:Sales:US", "currency": "USD", "memo": "", "void": true, "amount": "-3523.43"}
+{"entry": 86, "date": "2019-06-17", "account": "Revenue:Sales:US", "currency": "USD", "memo": "Invoice 72206 part payment", "void": true, "amount": "-1439.10"}
+{"entry": 87, "date": "2019-06-16", "account": "Expenses:Payroll:Benefits", "currency": "SEK", "memo": "Card settlement 42572", "void": false, "amount": "4608.64"}
+{"entry": 88, "date": "2019-06-17", "account": "Assets:Receivables", "currency": "USD", "memo": "PO: 66793", "void": false, "amount": "339.43"}
+{"entry": 89, "date": "2019-05-23", "account": "Expenses:Travel:Hotel", "currency": "USD", "memo": "Quarterly rent 2019-05", "void": false, "amount": "260.09"}
+{"entry": 90, "date": "2019-06-17", "account": "Liabilities:Payables", "currency": "USD", "memo": "PO: 27166", "void": true, "amount": "1563.46"}
+{"entry": 91, "date": "2019-06-18", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Invoice 82542 part payment", "void": false, "amount": "2250.86"}
+{"entry": 92, "date": "2019-06-21", "account": "Expenses:Payroll:Salaries", "currency": "USD", "memo": "PO: 64729", "void": false, "amount": "182191.51"}
+{"entry": 93, "date": "2019-06-22", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "Accrual 2019-06", "void": false, "amount": "1821.40"}
+{"entry": 94, "date": "2019-06-22", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "USD", "memo": "Refund RMA-53613", "void": false, "amount": "-529432.11"}
+{"entry": 95, "date": "2019-06-09", "account": "Liabilities:Payables", "currency": "USD", "memo": "Card settlement 26807", "void": false, "amount": "-4057.31"}
+{"entry": 96, "date": "2019-06-22", "account": "Revenue:Sales:EU", "currency": "USD", "memo": "Quarterly rent 2019-06", "void": false, "amount": "2119.53"}
+{"entry": 97, "date": "2019-06-22", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "Transfer ref 66651", "void": true, "amount": "4526035453.90"}
+{"entry": 98, "date": "2019-06-22", "account": "Equity:Retained", "currency": "SEK", "memo": "Expense claim 65173", "void": false, "amount": "0.00"}
+{"entry": 99, "date": "2019-06-22", "account": "Expenses:Payroll:Salaries", "currency": "SEK", "memo": "Ref: 84538: approved", "void": false, "amount": "796992.95"}
+{"entry": 100, "date": "2019-06-22", "account": "Liabilities:Tax:Payroll", "currency": "SEK", "memo": "", "void": false, "amount": "-4247.26"}
+{"entry": 101, "date": "2019-06-26", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Accrual 2019-06", "void": false, "amount": "2548.46"}
+{"entry": 102, "date": "2019-06-28", "account": "Liabilities:Tax:VAT", "currency": "USD", "memo": "Payroll 2019-06", "void": false, "amount": "-2364.37"}
+{"entry": 103, "date": "2019-06-30", "account": "Liabilities:Tax:VAT", "currency": "SEK", "memo": "", "void": false, "amount": "-341668.21"}
+{"entry": 104, "date": "2019-06-30", "account": "Liabilities:Tax:Payroll", "currency": "SEK", "memo": "Expense claim 50118", "void": false, "amount": "737774.82"}
+{"entry": 105, "date": "2019-07-02", "account": "Equity:Retained", "currency": "SEK", "memo": "Ref: 3488: approved", "void": false, "amount": "-409818.22"}
+{"entry": 106, "date": "2019-07-03", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "", "void": false, "amount": "510993.47"}
+{"entry": 107, "date": "2019-07-03", "account": "Expenses:Office:Rent", "currency": "SEK", "memo": "PO: 70525; voir le détail en annexe; enligt avtal; 月末締め翌月払い; según contrato marco; includes late-payment interest; reversal of prior accrual; includes late-payment interest", "void": false, "amount": "5540953992127.21"}
+{"entry": 108, "date": "2019-06-04", "account": "Assets:Bank:Payroll", "currency": "SEK", "memo": "Invoice 69532 part payment", "void": false, "amount": "-2535.83"}
+{"entry": 109, "date": "2019-07-08", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Invoice 65695", "void": true, "amount": "-1947.93"}
+{"entry": 110, "date": "2019-07-12", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "", "void": false, "amount": "941.27"}
+{"entry": 111, "date": "2019-07-12", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "Invoice 87501 part payment", "void": false, "amount": "503452.67"}
+{"entry": 112, "date": "2019-07-02", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "Accrual 2019-07", "void": false, "amount": "-630.14"}
+{"entry": 113, "date": "2019-06-23", "account": "Expenses:Travel:Air", "currency": "GBP", "memo": "Payroll 2019-06", "void": false, "amount": "-846.85"}
+{"entry": 114, "date": "2019-07-13", "account": "Liabilities:Payables", "currency": "GBP", "memo": "Quarterly rent 2019-07", "void": false, "amount": "1796.95"}
+{"entry": 115, "date": "2019-07-18", "account": "Expenses:Payroll:Benefits", "currency": "GBP", "memo": "Supplier credit note 58184", "void": false, "amount": "3965.32"}
+{"entry": 116, "date": "2019-07-18", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "PO: 7168", "void": false, "amount": "-2480.28"}
+{"entry": 117, "date": "2019-07-18", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "", "void": false, "amount": "747538.43"}
+{"entry": 118, "date": "2019-07-19", "account": "Liabilities:Payables", "currency": "EUR", "memo": "Transfer ref 40312", "void": false, "amount": "5203145292.05"}
+{"entry": 119, "date": "2019-07-19", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "", "void": false, "amount": "4241.27"}
+{"entry": 120, "date": "2019-07-08", "account": "Revenue:Sales:US", "currency": "USD", "memo": "Ref: 99101: approved; gemäß Rahmenvertrag; según contrato marco; reversal of prior accrual; gemäß Rahmenvertrag; approved by the regional controller; includes late-payment interest", "void": false, "amount": "418063.41"}
+{"entry": 121, "date": "2019-07-24", "account": "Revenue:Services", "currency": "USD", "memo": "VAT return 2019-07", "void": false, "amount": "659811.27"}
+{"entry": 122, "date": "2019-07-24", "account": "Expenses:Payroll:Benefits", "currency": "SEK", "memo": "Refund RMA-68163", "void": false, "amount": "-1571.60"}
+{"entry": 123, "date": "2019-06-18", "account": "Assets:Receivables", "currency": "EUR", "memo": "Quarterly rent 2019-06", "void": false, "amount": "232650.93"}
+{"entry": 124, "date": "2019-07-24", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "", "void": false, "amount": "-6449691916.32"}
+{"entry": 125, "date": "2019-07-29", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "Supplier credit note 74796", "void": false, "amount": "501649.28"}
+{"entry": 126, "date": "2019-07-29", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "", "void": false, "amount": "-5744152478.96"}
+{"entry": 127, "date": "2019-07-21", "account": "Revenue:Sales:EU", "currency": "EUR", "memo": "", "void": false, "amount": "-7125098754.52"}
+{"entry": 128, "date": "2019-07-29", "account": "Liabilities:Payables", "currency": "EUR", "memo": "Refund RMA-18596", "void": false, "amount": "-814.51"}
+{"entry": 129, "date": "2019-08-01", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "Card settlement 60966", "void": false, "amount": "68.17"}
+{"entry": 130, "date": "2019-07-01", "account": "Equity:Retained", "currency": "EUR", "memo": "Transfer ref 56774", "void": false, "amount": "648647.32"}
+{"entry": 131, "date": "2019-08-03", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "", "void": false, "amount": "4497.02"}
+{"entry": 132, "date": "2019-08-06", "account": "Assets:Bank:Payroll", "currency": "SEK", "memo": "PO: 22974; includes late-payment interest; según contrato marco; reversal of prior accrual; split across three cost centres; voir le détail en annexe; reversal of prior accrual; enligt avtal", "void": false, "amount": "72795.62"}
+{"entry": 133, "date": "2019-08-08", "account": "Expenses:Office:Rent", "currency": "SEK", "memo": "", "void": false, "amount": "414916.12"}
+{"entry": 134, "date": "2019-08-09", "account": "Assets:Bank:Payroll", "currency": "SEK", "memo": "", "void": false, "amount": "4169.38"}
+{"entry": 135, "date": "2019-08-11", "account": "Revenue:Sales:US", "currency": "SEK", "memo": "Batch 2019-08: payroll", "void": false, "amount": "-2790.45"}
+{"entry": 136, "date": "2019-08-11", "account": "Liabilities:Payables", "currency": "USD", "memo": "Expense claim 72898", "void": false, "amount": "1350.83"}
+{"entry": 137, "date": "2019-08-11", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Supplier credit note 73401", "void": false, "amount": "-3868.98"}
+{"entry": 138, "date": "2019-08-15", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "Expense claim 58446", "void": false, "amount": "-2971.80"}
+{"entry": 139, "date": "2019-08-16", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Invoice 75988", "void": false, "amount": "1052.92"}
+{"entry": 140, "date": "2019-08-19", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "Invoice 42691 part payment", "void": false, "amount": "-396119.48"}
+{"entry": 141, "date": "2019-08-24", "account": "Liabilities:Payables", "currency": "USD", "memo": "Supplier credit note 79002; voir le détail en annexe; see attached schedule; voir le détail en annexe; split across three cost centres; see attached schedule; see attached schedule", "void": false, "amount": "-4196.70"}
+{"entry": 142, "date": "2019-08-24", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "", "void": false, "amount": "3984.42"}
+{"entry": 143, "date": "2019-08-24", "account": "Revenue:Sales:EU", "currency": "SEK", "memo": "", "void": false, "amount": "1813.50"}
+{"entry": 144, "date": "2019-08-29", "account": "Expenses:Office:Rent", "currency": "SEK", "memo": "Ref: 30331: approved", "void": false, "amount": "290151.37"}
+{"entry": 145, "date": "2019-09-03", "account": "Revenue:Sales:US", "currency": "SEK", "memo": "", "void": false, "amount": "-209757.19"}
+{"entry": 146, "date": "2019-09-04", "account": "Revenue:Services", "currency": "SEK", "memo": "Corrected", "void": false, "amount": "664153.17"}
+{"entry": 147, "date": "2019-09-04", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "VAT return 2019-09", "void": true, "amount": "-2805.42"}
+{"entry": 148, "date": "2019-09-06", "account": "Expenses:Travel:Air", "currency": "GBP", "memo": "Batch 2019-09: payroll", "void": false, "amount": "-2009.23"}
+{"entry": 149, "date": "2019-09-07", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "Accrual 2019-09", "void": false, "amount": "-572214.12"}
+{"entry": 150, "date": "2019-09-10", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "", "void": false, "amount": "-49413.82"}
+{"entry": 151, "date": "2019-09-12", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "", "void": true, "amount": "891939.25"}
+{"entry": 152, "date": "2019-09-12", "account": "Liabilities:Payables", "currency": "USD", "memo": "", "void": false, "amount": "-2099.09"}
+{"entry": 153, "date": "2019-09-13", "account": "Liabilities:Payables", "currency": "USD", "memo": "Refund RMA-83530", "void": false, "amount": "-7932758133.09"}
+{"entry": 154, "date": "2019-08-27", "account": "Assets:Receivables", "currency": "EUR", "memo": "Accrual 2019-08", "void": false, "amount": "-4202.73"}
+{"entry": 155, "date": "2019-09-14", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "Quarterly rent 2019-09", "void": false, "amount": "2588.59"}
+{"entry": 156, "date": "2019-09-14", "account": "Revenue:Services", "currency": "USD", "memo": "Batch 2019-09: payroll", "void": false, "amount": "8573237811.22"}
+{"entry": 157, "date": "2019-08-23", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "Accrual 2019-08", "void": false, "amount": "760943.67"}
+{"entry": 158, "date": "2019-09-15", "account": "Revenue:Services", "currency": "EUR", "memo": "", "void": false, "amount": "-3910.47"}
+{"entry": 159, "date": "2019-09-20", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "", "void": false, "amount": "882069.20"}
+{"entry": 160, "date": "2019-09-22", "account": "Assets:Receivables", "currency": "SEK", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 161, "date": "2019-09-27", "account": "Equity:Retained", "currency": "SEK", "memo": "", "void": false, "amount": "-3694.16"}
+{"entry": 162, "date": "2019-08-25", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Accrual 2019-08", "void": false, "amount": "-525662.28"}
+{"entry": 163, "date": "2019-09-27", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "Transfer ref 20697", "void": false, "amount": "3900.26"}
+{"entry": 164, "date": "2019-09-30", "account": "Liabilities:Tax:VAT", "currency": "SEK", "memo": "Payroll 2019-09", "void": false, "amount": "-132636.40"}
+{"entry": 165, "date": "2019-10-01", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "Accrual 2019-10", "void": true, "amount": "-3139.20"}
+{"entry": 166, "date": "2019-10-01", "account": "Revenue:Sales:EU", "currency": "SEK", "memo": "Card settlement 47528", "void": false, "amount": "562.95"}
+{"entry": 167, "date": "2019-10-01", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "", "void": false, "amount": "619.13"}
+{"entry": 168, "date": "2019-10-02", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "", "void": false, "amount": "7385882149.88"}
+{"entry": 169, "date": "2019-10-05", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "", "void": false, "amount": "4288.97"}
+{"entry": 170, "date": "2019-10-10", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Ref: 53687: approved", "void": false, "amount": "4019.40"}
+{"entry": 171, "date": "2019-10-13", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "Transfer ref 41918", "void": true, "amount": "323685.49"}
+{"entry": 172, "date": "2019-10-17", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "PO: 23452", "void": false, "amount": "4004.41"}
+{"entry": 173, "date": "2019-10-20", "account": "Assets:Receivables", "currency": "EUR", "memo": "Invoice 86511", "void": false, "amount": "401573.29"}
+{"entry": 174, "date": "2019-10-22", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "Quarterly rent 2019-10", "void": false, "amount": "117.22"}
+{"entry": 175, "date": "2019-10-23", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Supplier credit note 20066", "void": false, "amount": "1601.63"}
+{"entry": 176, "date": "2019-09-15", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Card settlement 11611", "void": false, "amount": "1585.51"}
+{"entry": 177, "date": "2019-10-25", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "", "void": false, "amount": "4376.28"}
+{"entry": 178, "date": "2019-10-26", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "", "void": false, "amount": "795.24"}
+{"entry": 179, "date": "2019-10-26", "account": "Liabilities:Payables", "currency": "USD", "memo": "Ref: 58308: approved", "void": false, "amount": "4468.57"}
+{"entry": 180, "date": "2019-10-26", "account": "Assets:Receivables", "currency": "USD", "memo": "", "void": false, "amount": "-163.96"}
+{"entry": 181, "date": "2019-10-24", "account": "Expenses:Travel:Hotel", "currency": "SEK", "memo": "Quarterly rent 2019-10", "void": true, "amount": "745298.90"}
+{"entry": 182, "date": "2019-10-29", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "Batch 2019-10: payroll", "void": false, "amount": "1101.93"}
+{"entry": 183, "date": "2019-11-03", "account": "Revenue:Services", "currency": "GBP", "memo": "", "void": false, "amount": "1453.18"}
+{"entry": 184, "date": "2019-11-03", "account": "Expenses:Travel:Air", "currency": "GBP", "memo": "", "void": false, "amount": "9102960361.68"}
+{"entry": 185, "date": "2019-11-03", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "Invoice 20338 part payment", "void": false, "amount": "689847.55"}
+{"entry": 186, "date": "2019-11-03", "account": "Liabilities:Payables", "currency": "GBP", "memo": "VAT return 2019-11", "void": false, "amount": "594.13"}
+{"entry": 187, "date": "2019-11-03", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Supplier credit note 1418", "void": false, "amount": "3996.06"}
+{"entry": 188, "date": "2019-11-04", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "Quarterly rent 2019-11", "void": false, "amount": "6415761730.37"}
+{"entry": 189, "date": "2019-11-04", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "", "void": false, "amount": "-4817.43"}
+{"entry": 190, "date": "2019-11-08", "account": "Expenses:Travel:Air", "currency": "EUR", "memo": "Quarterly rent 2019-11", "void": false, "amount": "804442.69"}
+{"entry": 191, "date": "2019-11-08", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Card settlement 71427", "void": false, "amount": "3563672638.27"}
+{"entry": 192, "date": "2019-11-08", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "Accrual 2019-11; 月末締め翌月払い; samkvæmt samningi; see attached schedule; gemäß Rahmenvertrag; approved by the regional controller; 月末締め翌月払い; enligt avtal", "void": false, "amount": "2419426296.13"}
+{"entry": 193, "date": "2019-11-13", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "", "void": false, "amount": "-282784.54"}
+{"entry": 194, "date": "2019-11-13", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Transfer ref 42308; samkvæmt samningi; reversal of prior accrual; split across three cost centres; reversal of prior accrual; per the agreement signed on site; 月末締め翌月払い", "void": false, "amount": "356.93"}
+{"entry": 195, "date": "2019-11-15", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Card settlement 71142", "void": false, "amount": "4595.73"}
+{"entry": 196, "date": "2019-11-17", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "", "void": false, "amount": "2998206980.13"}
+{"entry": 197, "date": "2019-11-21", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "Quarterly rent 2019-11", "void": false, "amount": "3722.51"}
+{"entry": 198, "date": "2019-11-25", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "Expense claim 86475", "void": false, "amount": "6020470459638.48"}
+{"entry": 199, "date": "2019-11-26", "account": "Revenue:Sales:UK", "currency": "USD", "memo": "Refund RMA-52859", "void": false, "amount": "538.71"}
+{"entry": 200, "date": "2019-12-01", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "Supplier credit note 81905", "void": false, "amount": "-4584.30"}
+{"entry": 201, "date": "2019-12-01", "account": "Liabilities:Tax:VAT", "currency": "USD", "memo": "", "void": false, "amount": "2889.35"}
+{"entry": 202, "date": "2019-12-04", "account": "Revenue:Sales:EU", "currency": "SEK", "memo": "Payroll 2019-12", "void": false, "amount": "3301.10"}
+{"entry": 203, "date": "2019-12-04", "account": "Liabilities:Payables", "currency": "SEK", "memo": "", "void": false, "amount": "-2035.06"}
+{"entry": 204, "date": "2019-12-04", "account": "Expenses:Travel:Rail", "currency": "SEK", "memo": "", "void": false, "amount": "146.63"}
+{"entry": 205, "date": "2019-12-06", "account": "Revenue:Sales:UK", "currency": "SEK", "memo": "", "void": false, "amount": "-4652.26"}
+{"entry": 206, "date": "2019-12-06", "account": "Expenses:Travel:Hotel", "currency": "SEK", "memo": "Accrual 2019-12", "void": false, "amount": "8485170991.38"}
+{"entry": 207, "date": "2019-12-09", "account": "Expenses:Payroll:Salaries", "currency": "SEK", "memo": "VAT return 2019-12", "void": false, "amount": "-787.65"}
+{"entry": 208, "date": "2019-10-31", "account": "Liabilities:Tax:Payroll", "currency": "SEK", "memo": "", "void": false, "amount": "-856080.52"}
+{"entry": 209, "date": "2019-12-11", "account": "Liabilities:Tax:Payroll", "currency": "SEK", "memo": "Supplier credit note 96797", "void": false, "amount": "859.20"}
+{"entry": 210, "date": "2019-12-13", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "Expense claim 58542", "void": false, "amount": "495.21"}
+{"entry": 211, "date": "2019-12-17", "account": "Revenue:Sales:EU", "currency": "SEK", "memo": "", "void": false, "amount": "2821.12"}
+{"entry": 212, "date": "2019-12-17", "account": "Equity:Retained", "currency": "SEK", "memo": "Expense claim 15852", "void": false, "amount": "-1292.80"}
+{"entry": 213, "date": "2019-12-17", "account": "Expenses:Payroll:Benefits", "currency": "SEK", "memo": "Transfer ref 76600", "void": false, "amount": "123.54"}
+{"entry": 214, "date": "2019-12-22", "account": "Assets:Bank:Payroll", "currency": "SEK", "memo": "", "void": false, "amount": "-668908.36"}
+{"entry": 215, "date": "2019-12-17", "account": "Revenue:Services", "currency": "SEK", "memo": "Quarterly rent 2019-12; samkvæmt samningi; see attached schedule; approved by the regional controller; approved by the regional controller; per the agreement signed on site; enligt avtal", "void": false, "amount": "3641.09"}
+{"entry": 216, "date": "2019-12-23", "account": "Expenses:Payroll:Salaries", "currency": "SEK", "memo": "Supplier credit note 9163", "void": false, "amount": "88406.14"}
+{"entry": 217, "date": "2019-12-25", "account": "Revenue:Services", "currency": "SEK", "memo": "Card settlement 36823", "void": false, "amount": "-580430.25"}
+{"entry": 218, "date": "2019-12-25", "account": "Revenue:Sales:US", "currency": "SEK", "memo": "Card settlement 67032", "void": false, "amount": "-380.41"}
+{"entry": 219, "date": "2019-12-30", "account": "Equity:Retained", "currency": "SEK", "memo": "", "void": false, "amount": "2196.75"}
+{"entry": 220, "date": "2019-12-30", "account": "Expenses:Payroll:Salaries", "currency": "SEK", "memo": "Payroll 2019-12; samkvæmt samningi; 月末締め翌月払い; samkvæmt samningi; reversal of prior accrual; según contrato marco; gemäß Rahmenvertrag; según contrato marco; enligt avtal", "void": false, "amount": "2814.71"}
+{"entry": 221, "date": "2019-12-04", "account": "Liabilities:Tax:VAT", "currency": "SEK", "memo": "Expense claim 25754", "void": false, "amount": "516009.79"}
+{"entry": 222, "date": "2019-12-31", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "Expense claim 13441", "void": false, "amount": "2256.59"}
+{"entry": 223, "date": "2020-01-02", "account": "Revenue:Sales:US", "currency": "SEK", "memo": "Batch 2020-01: payroll", "void": false, "amount": "709999477.11"}
+{"entry": 224, "date": "2020-01-05", "account": "Liabilities:Payables", "currency": "SEK", "memo": "", "void": false, "amount": "505107.34"}
+{"entry": 225, "date": "2020-01-10", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "", "void": false, "amount": "2438.83"}
+{"entry": 226, "date": "2019-12-20", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "", "void": false, "amount": "565639.39"}
+{"entry": 227, "date": "2020-01-12", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "Supplier credit note 76317", "void": false, "amount": "-2648.06"}
+{"entry": 228, "date": "2020-01-14", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "Invoice 85412 part payment", "void": true, "amount": "2589.71"}
+{"entry": 229, "date": "2019-12-12", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "", "void": false, "amount": "2461.43"}
+{"entry": 230, "date": "2020-01-14", "account": "Equity:Retained", "currency": "USD", "memo": "Batch 2020-01: payroll", "void": false, "amount": "3690.23"}
+{"entry": 231, "date": "2020-01-16", "account": "Expenses:Travel:Hotel", "currency": "USD", "memo": "Supplier credit note 80679", "void": false, "amount": "512935.89"}
+{"entry": 232, "date": "2020-01-17", "account": "Assets:Receivables", "currency": "USD", "memo": "Ref: 35848: approved", "void": false, "amount": "-362043.80"}
+{"entry": 233, "date": "2020-01-22", "account": "Revenue:Services", "currency": "GBP", "memo": "Expense claim 51136", "void": false, "amount": "-6960534327.13"}
+{"entry": 234, "date": "2020-01-24", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Quarterly rent 2020-01", "void": false, "amount": "8028136598.71"}
+{"entry": 235, "date": "2020-01-25", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "Transfer ref 2685", "void": false, "amount": "765061411.42"}
+{"entry": 236, "date": "2020-01-26", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Invoice 94015", "void": false, "amount": "3353.49"}
+{"entry": 237, "date": "2020-01-30", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "Quarterly rent 2020-01", "void": false, "amount": "8499953782.57"}
+{"entry": 238, "date": "2020-02-01", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "Quarterly rent 2020-04; includes late-payment interest; enligt avtal; reversal of prior accrual; enligt avtal; see attached schedule; approved by the regional controller", "void": false, "amount": "4321.81"}
+{"entry": 239, "date": "2020-02-01", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "", "void": false, "amount": "-487322.84"}
+{"entry": 240, "date": "2020-02-02", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "Batch 2020-02: payroll", "void": false, "amount": "-284331.04"}
+{"entry": 241, "date": "2020-02-02", "account": "Assets:Receivables", "currency": "GBP", "memo": "", "void": false, "amount": "-511.07"}
+{"entry": 242, "date": "2020-01-08", "account": "Assets:Bank:Operating", "currency": "USD", "memo": "", "void": false, "amount": "1000.20"}
+{"entry": 243, "date": "2020-02-03", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "Ref: 70210: approved; según contrato marco; gemäß Rahmenvertrag; voir le détail en annexe; según contrato marco; voir le détail en annexe; 月末締め翌月払い; gemäß Rahmenvertrag", "void": false, "amount": "2047.83"}
+{"entry": 244, "date": "2020-02-03", "account": "Revenue:Sales:US", "currency": "USD", "memo": "VAT return 2020-02", "void": false, "amount": "7669653246.24"}
+{"entry": 245, "date": "2020-02-04", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "Refund RMA-97567", "void": false, "amount": "4272.49"}
+{"entry": 246, "date": "2020-02-04", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "Supplier credit note 39706", "void": false, "amount": "229292.66"}
+{"entry": 247, "date": "2019-12-28", "account": "Expenses:Payroll:Salaries", "currency": "SEK", "memo": "", "void": false, "amount": "1287.67"}
+{"entry": 248, "date": "2020-02-07", "account": "Liabilities:Tax:Payroll", "currency": "SEK", "memo": "Invoice 34416", "void": false, "amount": "861742.68"}
+{"entry": 249, "date": "2020-02-11", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "", "void": false, "amount": "-1423.76"}
+{"entry": 250, "date": "2020-02-15", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "Ref: 15760: approved", "void": false, "amount": "-532296.32"}
+{"entry": 251, "date": "2020-02-17", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "Invoice 75658 part payment", "void": false, "amount": "612.44"}
+{"entry": 252, "date": "2020-02-21", "account": "Liabilities:Payables", "currency": "SEK", "memo": "Batch 2020-02: payroll; voir le détail en annexe; per the agreement signed on site; 月末締め翌月払い; samkvæmt samningi; voir le détail en annexe; enligt avtal", "void": false, "amount": "1253.59"}
+{"entry": 253, "date": "2020-02-21", "account": "Expenses:Travel:Air", "currency": "SEK", "memo": "", "void": false, "amount": "-1932.30"}
+{"entry": 254, "date": "2020-02-23", "account": "Expenses:Payroll:Salaries", "currency": "SEK", "memo": "Accrual 2020-02", "void": false, "amount": "4878.35"}
+{"entry": 255, "date": "2020-02-25", "account": "Expenses:Travel:Air", "currency": "SEK", "memo": "", "void": false, "amount": "-639366.10"}
+{"entry": 256, "date": "2020-03-01", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Ref: 40847: approved", "void": false, "amount": "1685.32"}
+{"entry": 257, "date": "2020-03-05", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "Refund RMA-20930", "void": false, "amount": "-387.44"}
+{"entry": 258, "date": "2020-03-09", "account": "Assets:Bank:Payroll", "currency": "SEK", "memo": "", "void": false, "amount": "-3207.59"}
+{"entry": 259, "date": "2020-03-13", "account": "Expenses:Office:Rent", "currency": "SEK", "memo": "Invoice 12896 part payment", "void": false, "amount": "-310500.02"}
+{"entry": 260, "date": "2020-03-13", "account": "Assets:Receivables", "currency": "SEK", "memo": "Accrual 2020-03", "void": false, "amount": "-640532.58"}
+{"entry": 261, "date": "2020-03-14", "account": "Liabilities:Tax:Payroll", "currency": "SEK", "memo": "PO: 82503", "void": false, "amount": "4117567998.02"}
+{"entry": 262, "date": "2020-03-19", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "", "void": false, "amount": "1084613087.78"}
+{"entry": 263, "date": "2020-03-22", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Card settlement 62452", "void": false, "amount": "850449.80"}
+{"entry": 264, "date": "2020-03-23", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Invoice 66632", "void": false, "amount": "-539.97"}
+{"entry": 265, "date": "2020-03-23", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "Supplier credit note 44817", "void": false, "amount": "0.00"}
+{"entry": 266, "date": "2020-03-28", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "Accrual 2020-03; see attached schedule; see attached schedule; enligt avtal; split across three cost centres; samkvæmt samningi; per the agreement signed on site; voir le détail en annexe", "void": false, "amount": "716157.21"}
+{"entry": 267, "date": "2020-04-01", "account": "Expenses:Payroll:Salaries", "currency": "SEK", "memo": "Transfer ref 38784", "void": true, "amount": "721025.03"}
+{"entry": 268, "date": "2020-04-04", "account": "Expenses:Payroll:Salaries", "currency": "SEK", "memo": "Card settlement 91565", "void": false, "amount": "-8417256908.02"}
+{"entry": 269, "date": "2020-04-08", "account": "Expenses:Travel:Air", "currency": "SEK", "memo": "VAT return 2020-09", "void": false, "amount": "-79608.97"}
+{"entry": 270, "date": "2020-04-08", "account": "Assets:Bank:Payroll", "currency": "SEK", "memo": "VAT return 2020-04; samkvæmt samningi; según contrato marco; gemäß Rahmenvertrag; per the agreement signed on site; enligt avtal; approved by the regional controller; see attached schedule", "void": false, "amount": "102309.25"}
+{"entry": 271, "date": "2020-04-08", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "PO: 49226", "void": false, "amount": "1254.16"}
+{"entry": 272, "date": "2020-04-08", "account": "Revenue:Services", "currency": "SEK", "memo": "PO: 52604", "void": false, "amount": "1635.41"}
+{"entry": 273, "date": "2020-04-10", "account": "Assets:Bank:Payroll", "currency": "SEK", "memo": "Ref: 96925: approved", "void": true, "amount": "-4829.19"}
+{"entry": 274, "date": "2020-04-10", "account": "Assets:Receivables", "currency": "SEK", "memo": "Ref: 64932: approved", "void": false, "amount": "1361923469.79"}
+{"entry": 275, "date": "2020-04-10", "account": "Liabilities:Tax:VAT", "currency": "SEK", "memo": "Refund RMA-77211", "void": false, "amount": "1290297250.23"}
+{"entry": 276, "date": "2020-04-15", "account": "Equity:Retained", "currency": "SEK", "memo": "", "void": false, "amount": "6241.83"}
+{"entry": 277, "date": "2020-04-19", "account": "Liabilities:Payables", "currency": "SEK", "memo": "Accrual 2020-04", "void": false, "amount": "-2763.78"}
+{"entry": 278, "date": "2020-04-22", "account": "Expenses:Payroll:Benefits", "currency": "GBP", "memo": "", "void": false, "amount": "601830.60"}
+{"entry": 279, "date": "2020-04-23", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "Ref: 24430: approved", "void": false, "amount": "412404.57"}
+{"entry": 280, "date": "2020-04-26", "account": "Revenue:Services", "currency": "GBP", "memo": "", "void": false, "amount": "-715303.16"}
+{"entry": 281, "date": "2020-04-27", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "", "void": false, "amount": "-4013.31"}
+{"entry": 282, "date": "2020-04-28", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "Supplier credit note 81299", "void": false, "amount": "-2040843465.40"}
+{"entry": 283, "date": "2020-04-28", "account": "Expenses:Travel:Hotel", "currency": "SEK", "memo": "Supplier credit note 79738; 月末締め翌月払い; enligt avtal; per the agreement signed on site; includes late-payment interest; includes late-payment interest; includes late-payment interest", "void": false, "amount": "880704.01"}
+{"entry": 284, "date": "2020-04-29", "account": "Expenses:Office:Supplies", "currency": "EUR", "memo": "Accrual 2020-04", "void": false, "amount": "4177.51"}
+{"entry": 285, "date": "2020-05-02", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "", "void": false, "amount": "-93233.80"}
+{"entry": 286, "date": "2020-04-11", "account": "Revenue:Services", "currency": "EUR", "memo": "", "void": false, "amount": "-30555.61"}
+{"entry": 287, "date": "2020-05-02", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "Payroll 2020-05", "void": false, "amount": "-259.86"}
+{"entry": 288, "date": "2020-05-02", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Supplier credit note 49732", "void": false, "amount": "3410.25"}
+{"entry": 289, "date": "2020-05-02", "account": "Assets:Receivables", "currency": "USD", "memo": "Accrual 2020-05", "void": false, "amount": "-3902.90"}
+{"entry": 290, "date": "2020-05-02", "account": "Liabilities:Tax:Payroll", "currency": "SEK", "memo": "", "void": false, "amount": "-1781.52"}
+{"entry": 291, "date": "2020-05-05", "account": "Revenue:Services", "currency": "USD", "memo": "", "void": false, "amount": "-54148.11"}
+{"entry": 292, "date": "2020-05-05", "account": "Expenses:Office:Rent", "currency": "USD", "memo": "Invoice 40015 part payment", "void": false, "amount": "-544331.70"}
+{"entry": 293, "date": "2020-05-05", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "Expense claim 87181; según contrato marco; gemäß Rahmenvertrag; reversal of prior accrual; según contrato marco; voir le détail en annexe; gemäß Rahmenvertrag; includes late-payment interest", "void": false, "amount": "3526.59"}
+{"entry": 294, "date": "2020-05-08", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "VAT return 2020-05", "void": false, "amount": "582955.04"}
+{"entry": 295, "date": "2020-05-13", "account": "Expenses:Travel:Hotel", "currency": "EUR", "memo": "", "void": false, "amount": "254.72"}
+{"entry": 296, "date": "2020-05-17", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "Payroll 2020-05", "void": false, "amount": "-1721.09"}
+{"entry": 297, "date": "2020-05-21", "account": "Equity:Retained", "currency": "USD", "memo": "Refund RMA-25192", "void": false, "amount": "-4966.78"}
+{"entry": 298, "date": "2020-05-25", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "", "void": false, "amount": "850.56"}
+{"entry": 299, "date": "2020-05-27", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "", "void": false, "amount": "-779118554.36"}
+{"entry": 300, "date": "2020-05-29", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "", "void": false, "amount": "4364.72"}
+{"entry": 301, "date": "2020-05-31", "account": "Revenue:Sales:UK", "currency": "GBP", "memo": "VAT return 2020-05", "void": false, "amount": "5794586615.47"}
+{"entry": 302, "date": "2020-05-31", "account": "Expenses:Office:Rent", "currency": "GBP", "memo": "", "void": false, "amount": "-1497.69"}
+{"entry": 303, "date": "2020-06-03", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Refund RMA-29498", "void": false, "amount": "3959.11"}
+{"entry": 304, "date": "2020-05-02", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "Invoice 77144 part payment", "void": false, "amount": "-222967.97"}
+{"entry": 305, "date": "2020-06-07", "account": "Expenses:Payroll:Salaries", "currency": "GBP", "memo": "Invoice 33808 part payment", "void": false, "amount": "500941.03"}
+{"entry": 306, "date": "2020-06-07", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Accrual 2020-06", "void": false, "amount": "-4673.58"}
+{"entry": 307, "date": "2020-06-09", "account": "Assets:Receivables", "currency": "GBP", "memo": "", "void": true, "amount": "-48.27"}
+{"entry": 308, "date": "2020-06-09", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "Ref: 72522: approved", "void": false, "amount": "-38366.00"}
+{"entry": 309, "date": "2020-06-09", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Refund RMA-18997", "void": false, "amount": "0.00"}
+{"entry": 310, "date": "2020-06-11", "account": "Revenue:Services", "currency": "GBP", "memo": "Expense claim 37590", "void": true, "amount": "4096.19"}
+{"entry": 311, "date": "2020-06-11", "account": "Expenses:Payroll:Benefits", "currency": "GBP", "memo": "Payroll 2020-06", "void": false, "amount": "-255239.97"}
+{"entry": 312, "date": "2020-06-15", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "PO: 57356", "void": false, "amount": "-232872.55"}
+{"entry": 313, "date": "2020-06-15", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Ref: 12461: approved", "void": false, "amount": "770.04"}
+{"entry": 314, "date": "2020-06-16", "account": "Revenue:Services", "currency": "GBP", "memo": "VAT return 2020-06", "void": false, "amount": "4549.54"}
+{"entry": 315, "date": "2020-06-18", "account": "Assets:Receivables", "currency": "SEK", "memo": "Payroll 2020-06", "void": false, "amount": "988.55"}
+{"entry": 316, "date": "2020-06-19", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Card settlement 26014", "void": false, "amount": "-4236.01"}
+{"entry": 317, "date": "2020-06-24", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "", "void": false, "amount": "766183.02"}
+{"entry": 318, "date": "2020-06-26", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "Supplier credit note 29239", "void": true, "amount": "-3576.99"}
+{"entry": 319, "date": "2020-06-26", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 320, "date": "2020-06-26", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Transfer ref 60970", "void": false, "amount": "-10547.08"}
+{"entry": 321, "date": "2020-06-26", "account": "Revenue:Services", "currency": "EUR", "memo": "Batch 2020-06: payroll", "void": false, "amount": "-446121.78"}
+{"entry": 322, "date": "2020-07-01", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "Expense claim 79521", "void": false, "amount": "-9091378134.69"}
+{"entry": 323, "date": "2020-07-01", "account": "Equity:Retained", "currency": "SEK", "memo": "Refund RMA-90883", "void": false, "amount": "549014.04"}
+{"entry": 324, "date": "2020-07-01", "account": "Revenue:Sales:UK", "currency": "SEK", "memo": "VAT return 2020-07", "void": false, "amount": "3848.32"}
+{"entry": 325, "date": "2020-07-06", "account": "Expenses:Travel:Air", "currency": "SEK", "memo": "VAT return 2020-07", "void": false, "amount": "286278.14"}
+{"entry": 326, "date": "2020-07-04", "account": "Expenses:Payroll:Benefits", "currency": "SEK", "memo": "", "void": false, "amount": "449317.89"}
+{"entry": 327, "date": "2020-07-08", "account": "Equity:Retained", "currency": "SEK", "memo": "", "void": false, "amount": "3309.79"}
+{"entry": 328, "date": "2020-06-14", "account": "Expenses:Office:Supplies", "currency": "SEK", "memo": "Supplier credit note 80218; per the agreement signed on site; split across three cost centres; reversal of prior accrual; enligt avtal; gemäß Rahmenvertrag; enligt avtal; 月末締め翌月払い", "void": false, "amount": "881777.59"}
+{"entry": 329, "date": "2020-06-06", "account": "Revenue:Sales:US", "currency": "SEK", "memo": "Expense claim 61557", "void": false, "amount": "378884.20"}
+{"entry": 330, "date": "2020-07-08", "account": "Expenses:Payroll:Benefits", "currency": "SEK", "memo": "Ref: 68423: approved", "void": false, "amount": "417679.73"}
+{"entry": 331, "date": "2020-07-13", "account": "Assets:Bank:Payroll", "currency": "SEK", "memo": "Refund RMA-30560", "void": false, "amount": "2380.80"}
+{"entry": 332, "date": "2020-07-14", "account": "Expenses:Travel:Rail", "currency": "SEK", "memo": "Payroll 2020-07", "void": false, "amount": "4504.91"}
+{"entry": 333, "date": "2020-07-17", "account": "Assets:Bank:Operating", "currency": "SEK", "memo": "Refund RMA-73851", "void": false, "amount": "83949.91"}
+{"entry": 334, "date": "2020-07-19", "account": "Expenses:Payroll:Salaries", "currency": "USD", "memo": "VAT return 2020-07; según contrato marco; includes late-payment interest; per the agreement signed on site; enligt avtal; see attached schedule; split across three cost centres", "void": false, "amount": "744946.81"}
+{"entry": 335, "date": "2020-07-21", "account": "Equity:Retained", "currency": "USD", "memo": "Payroll 2020-07", "void": false, "amount": "47415.43"}
+{"entry": 336, "date": "2020-07-22", "account": "Assets:Receivables", "currency": "USD", "memo": "Card settlement 60102", "void": false, "amount": "3995.56"}
+{"entry": 337, "date": "2020-06-12", "account": "Revenue:Sales:US", "currency": "USD", "memo": "", "void": false, "amount": "-4531.83"}
+{"entry": 338, "date": "2020-06-29", "account": "Expenses:Travel:Rail", "currency": "USD", "memo": "PO: 73727", "void": false, "amount": "3282.70"}
+{"entry": 339, "date": "2020-07-22", "account": "Equity:Retained", "currency": "EUR", "memo": "Supplier credit note 67698", "void": false, "amount": "-1500.94"}
+{"entry": 340, "date": "2020-07-23", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "Refund RMA-68065", "void": false, "amount": "55855.27"}
+{"entry": 341, "date": "2020-07-25", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "Card settlement 81790", "void": false, "amount": "-629665.45"}
+{"entry": 342, "date": "2020-07-30", "account": "Equity:Retained", "currency": "GBP", "memo": "Refund RMA-61536", "void": false, "amount": "-4002.09"}
+{"entry": 343, "date": "2020-07-30", "account": "Liabilities:Tax:Payroll", "currency": "SEK", "memo": "Transfer ref 38640", "void": false, "amount": "648253.84"}
+{"entry": 344, "date": "2020-08-04", "account": "Revenue:Sales:EU", "currency": "SEK", "memo": "", "void": true, "amount": "2100.44"}
+{"entry": 345, "date": "2020-08-03", "account": "Liabilities:Tax:Payroll", "currency": "EUR", "memo": "Payroll 2020-08", "void": false, "amount": "-2920.08"}
+{"entry": 346, "date": "2020-08-07", "account": "Equity:Retained", "currency": "USD", "memo": "", "void": false, "amount": "-785612.86"}
+{"entry": 347, "date": "2020-07-25", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "Ref: 29479: approved", "void": false, "amount": "8147503432.93"}
+{"entry": 348, "date": "2020-08-12", "account": "Expenses:Travel:Hotel", "currency": "USD", "memo": "", "void": false, "amount": "481722.72"}
+{"entry": 349, "date": "2020-07-12", "account": "Expenses:Office:Supplies", "currency": "USD", "memo": "Expense claim 11277", "void": false, "amount": "-1508152623.75"}
+{"entry": 350, "date": "2020-08-12", "account": "Expenses:Travel:Hotel", "currency": "USD", "memo": "Invoice 19896", "void": true, "amount": "4872.52"}
+{"entry": 351, "date": "2020-08-12", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "Batch 2020-08: payroll", "void": false, "amount": "-541.10"}
+{"entry": 352, "date": "2020-07-28", "account": "Liabilities:Payables", "currency": "EUR", "memo": "Quarterly rent 2020-07", "void": false, "amount": "-4914.97"}
+{"entry": 353, "date": "2020-08-13", "account": "Expenses:Travel:Air", "currency": "EUR", "memo": "Payroll 2020-08", "void": false, "amount": "348084.76"}
+{"entry": 354, "date": "2020-08-15", "account": "Expenses:Travel:Air", "currency": "GBP", "memo": "Card settlement 12811", "void": false, "amount": "2036.21"}
+{"entry": 355, "date": "2020-08-19", "account": "Liabilities:Payables", "currency": "GBP", "memo": "Card settlement 82763", "void": false, "amount": "96675.74"}
+{"entry": 356, "date": "2020-08-19", "account": "Expenses:Payroll:Benefits", "currency": "GBP", "memo": "PO: 65348", "void": false, "amount": "6544075659.43"}
+{"entry": 357, "date": "2020-08-21", "account": "Liabilities:Payables", "currency": "GBP", "memo": "Invoice 4517 part payment", "void": false, "amount": "1900.14"}
+{"entry": 358, "date": "2020-08-26", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "Quarterly rent 2020-08", "void": false, "amount": "4055.91"}
+{"entry": 359, "date": "2020-08-26", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "Transfer ref 43854", "void": false, "amount": "657.35"}
+{"entry": 360, "date": "2020-08-30", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "PO: 20781", "void": false, "amount": "3203.61"}
+{"entry": 361, "date": "2020-07-31", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "Batch 2020-07: payroll; includes late-payment interest; per the agreement signed on site; samkvæmt samningi; see attached schedule; see attached schedule; enligt avtal", "void": false, "amount": "-1914.72"}
+{"entry": 362, "date": "2020-07-30", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "", "void": false, "amount": "2289.93"}
+{"entry": 363, "date": "2020-08-30", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "PO: 49902", "void": false, "amount": "7077502975.32"}
+{"entry": 364, "date": "2020-08-20", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "Transfer ref 25774", "void": false, "amount": "758.31"}
+{"entry": 365, "date": "2020-08-01", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Supplier credit note 44318", "void": false, "amount": "-416447.81"}
+{"entry": 366, "date": "2020-09-02", "account": "Liabilities:Tax:VAT", "currency": "GBP", "memo": "Card settlement 42789; samkvæmt samningi; approved by the regional controller; approved by the regional controller; see attached schedule; voir le détail en annexe; reversal of prior accrual", "void": false, "amount": "-1016.61"}
+{"entry": 367, "date": "2020-09-03", "account": "Assets:Receivables", "currency": "GBP", "memo": "", "void": false, "amount": "238054.85"}
+{"entry": 368, "date": "2020-09-04", "account": "Expenses:Travel:Air", "currency": "GBP", "memo": "Transfer ref 71919", "void": false, "amount": "594.39"}
+{"entry": 369, "date": "2020-09-04", "account": "Revenue:Sales:APAC", "currency": "EUR", "memo": "Payroll 2020-09", "void": false, "amount": "4598.66"}
+{"entry": 370, "date": "2020-09-09", "account": "Revenue:Sales:APAC", "currency": "EUR", "memo": "Transfer ref 67208", "void": false, "amount": "3208.38"}
+{"entry": 371, "date": "2020-09-12", "account": "Liabilities:Tax:VAT", "currency": "EUR", "memo": "Accrual 2020-09", "void": false, "amount": "210615.85"}
+{"entry": 372, "date": "2020-09-12", "account": "Expenses:Travel:Taxi", "currency": "USD", "memo": "", "void": false, "amount": "1993.95"}
+{"entry": 373, "date": "2020-09-14", "account": "Assets:Receivables", "currency": "EUR", "memo": "Card settlement 89869", "void": false, "amount": "3445.51"}
+{"entry": 374, "date": "2020-08-06", "account": "Revenue:Sales:EU", "currency": "SEK", "memo": "Invoice 64827", "void": false, "amount": "-1276.74"}
+{"entry": 375, "date": "2020-09-14", "account": "Liabilities:Payables", "currency": "SEK", "memo": "VAT return 2020-09", "void": false, "amount": "-892865.89"}
+{"entry": 376, "date": "2020-09-14", "account": "Liabilities:Tax:VAT", "currency": "USD", "memo": "Supplier credit note 94079", "void": false, "amount": "-2924356204.05"}
+{"entry": 377, "date": "2020-09-18", "account": "Assets:Receivables", "currency": "USD", "memo": "VAT return 2020-09", "void": false, "amount": "-4382.58"}
+{"entry": 378, "date": "2020-09-18", "account": "Revenue:Sales:APAC", "currency": "EUR", "memo": "", "void": false, "amount": "429938.58"}
+{"entry": 379, "date": "2020-09-23", "account": "Expenses:Travel:Rail", "currency": "EUR", "memo": "Transfer ref 36177", "void": false, "amount": "1998.31"}
+{"entry": 380, "date": "2020-09-24", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "Invoice 64341 part payment", "void": false, "amount": "1635.62"}
+{"entry": 381, "date": "2020-09-24", "account": "Expenses:Travel:Taxi", "currency": "EUR", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 382, "date": "2020-09-25", "account": "Expenses:Travel:Taxi", "currency": "USD", "memo": "", "void": false, "amount": "4330.96"}
+{"entry": 383, "date": "2020-09-30", "account": "Expenses:Travel:Hotel", "currency": "GBP", "memo": "Payroll 2020-09; voir le détail en annexe; approved by the regional controller; 月末締め翌月払い; samkvæmt samningi; reversal of prior accrual; per the agreement signed on site", "void": false, "amount": "-607.79"}
+{"entry": 384, "date": "2020-09-30", "account": "Revenue:Sales:APAC", "currency": "GBP", "memo": "Expense claim 26465; gemäß Rahmenvertrag; según contrato marco; per the agreement signed on site; see attached schedule; samkvæmt samningi; voir le détail en annexe", "void": false, "amount": "-6966.22"}
+{"entry": 385, "date": "2020-10-02", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "Quarterly rent 2020-10", "void": false, "amount": "398735.40"}
+{"entry": 386, "date": "2020-10-05", "account": "Revenue:Sales:APAC", "currency": "GBP", "memo": "Expense claim 46148", "void": false, "amount": "-4037392339.73"}
+{"entry": 387, "date": "2020-10-10", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Refund RMA-61055", "void": false, "amount": "2356.80"}
+{"entry": 388, "date": "2020-10-15", "account": "Expenses:Travel:Taxi", "currency": "GBP", "memo": "", "void": false, "amount": "455742.88"}
+{"entry": 389, "date": "2020-10-15", "account": "Expenses:Travel:Taxi", "currency": "GBP", "memo": "Invoice 73650", "void": false, "amount": "-3394.22"}
+{"entry": 390, "date": "2020-10-17", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "Refund RMA-46115", "void": false, "amount": "3256.40"}
+{"entry": 391, "date": "2020-10-22", "account": "Expenses:Office:Rent", "currency": "SEK", "memo": "Accrual 2020-10", "void": false, "amount": "8586919761.65"}
+{"entry": 392, "date": "2020-10-22", "account": "Liabilities:Tax:VAT", "currency": "SEK", "memo": "VAT return 2020-10", "void": false, "amount": "0.00"}
+{"entry": 393, "date": "2020-10-18", "account": "Assets:Bank:Payroll", "currency": "SEK", "memo": "VAT return 2020-10", "void": false, "amount": "386.35"}
+{"entry": 394, "date": "2020-10-26", "account": "Revenue:Sales:APAC", "currency": "SEK", "memo": "Ref: 42905: approved", "void": false, "amount": "707660.28"}
+{"entry": 395, "date": "2020-09-22", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "SEK", "memo": "Refund RMA-55204", "void": false, "amount": "-131521.85"}
+{"entry": 396, "date": "2020-10-17", "account": "Liabilities:Payables", "currency": "SEK", "memo": "Invoice 30743", "void": false, "amount": "494.25"}
+{"entry": 397, "date": "2020-10-26", "account": "Equity:Retained", "currency": "EUR", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 398, "date": "2020-10-31", "account": "Revenue:Sales:US", "currency": "EUR", "memo": "Expense claim 35699; enligt avtal; 月末締め翌月払い; reversal of prior accrual; see attached schedule; 月末締め翌月払い; split across three cost centres; voir le détail en annexe", "void": false, "amount": "2523.07"}
+{"entry": 399, "date": "2020-11-01", "account": "Revenue:Sales:UK", "currency": "EUR", "memo": "Invoice 55756", "void": false, "amount": "-2856.75"}
+{"entry": 400, "date": "2020-11-01", "account": "Assets:Receivables", "currency": "EUR", "memo": "VAT return 2020-11", "void": false, "amount": "-839791.83"}
+{"entry": 401, "date": "2020-11-01", "account": "Revenue:Services", "currency": "EUR", "memo": "Transfer ref 71329", "void": false, "amount": "-2319.95"}
+{"entry": 402, "date": "2020-09-29", "account": "Revenue:Sales:APAC", "currency": "GBP", "memo": "", "void": false, "amount": "-610913.27"}
+{"entry": 403, "date": "2020-11-01", "account": "Revenue:Services", "currency": "EUR", "memo": "Payroll 2020-11", "void": false, "amount": "4225.53"}
+{"entry": 404, "date": "2020-11-01", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "Accrual 2020-11", "void": false, "amount": "27824.33"}
+{"entry": 405, "date": "2020-11-01", "account": "Assets:Receivables", "currency": "EUR", "memo": "Invoice 10041 part payment", "void": false, "amount": "-4045.18"}
+{"entry": 406, "date": "2020-11-01", "account": "Expenses:Payroll:Benefits", "currency": "EUR", "memo": "", "void": false, "amount": "4714.48"}
+{"entry": 407, "date": "2020-11-05", "account": "Expenses:Travel:Taxi", "currency": "USD", "memo": "Supplier credit note 40262", "void": false, "amount": "441165.32"}
+{"entry": 408, "date": "2020-11-09", "account": "Revenue:Sales:APAC", "currency": "USD", "memo": "", "void": false, "amount": "2294.22"}
+{"entry": 409, "date": "2020-11-12", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "USD", "memo": "VAT return 2020-11", "void": false, "amount": "205312.99"}
+{"entry": 410, "date": "2020-11-12", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "VAT return 2020-11", "void": false, "amount": "3924.10"}
+{"entry": 411, "date": "2020-11-13", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "USD", "memo": "Expense claim 16324", "void": false, "amount": "2543.67"}
+{"entry": 412, "date": "2020-11-14", "account": "Liabilities:Tax:Payroll", "currency": "USD", "memo": "", "void": false, "amount": "-75797.32"}
+{"entry": 413, "date": "2020-11-14", "account": "Revenue:Sales:APAC", "currency": "USD", "memo": "Transfer ref 94282", "void": false, "amount": "405.38"}
+{"entry": 414, "date": "2020-11-15", "account": "Expenses:Office:Rent", "currency": "USD", "memo": "Invoice 29969 part payment", "void": false, "amount": "-30.96"}
+{"entry": 415, "date": "2020-11-15", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Ref: 39970: approved", "void": false, "amount": "380930.24"}
+{"entry": 416, "date": "2020-11-20", "account": "Liabilities:Payables", "currency": "USD", "memo": "Invoice 28341", "void": false, "amount": "2660.47"}
+{"entry": 417, "date": "2020-11-24", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Supplier credit note 3042; enligt avtal; enligt avtal; voir le détail en annexe; approved by the regional controller; includes late-payment interest; voir le détail en annexe", "void": false, "amount": "-4601689643.24"}
+{"entry": 418, "date": "2020-11-25", "account": "Revenue:Services", "currency": "USD", "memo": "Refund RMA-84078; según contrato marco; see attached schedule; reversal of prior accrual; see attached schedule; samkvæmt samningi; reversal of prior accrual; enligt avtal; gemäß Rahmenvertrag", "void": false, "amount": "36.53"}
+{"entry": 419, "date": "2020-11-29", "account": "Revenue:Services", "currency": "USD", "memo": "Card settlement 14632", "void": false, "amount": "5634831611.87"}
+{"entry": 420, "date": "2020-11-29", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "", "void": false, "amount": "-630869.32"}
+{"entry": 421, "date": "2020-10-27", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "GBP", "memo": "Invoice 22259 part payment", "void": false, "amount": "1782.83"}
+{"entry": 422, "date": "2020-11-24", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Expense claim 97380", "void": false, "amount": "-3752.39"}
+{"entry": 423, "date": "2020-11-29", "account": "Expenses:Office:Supplies", "currency": "GBP", "memo": "Accrual 2020-11", "void": false, "amount": "2025.72"}
+{"entry": 424, "date": "2020-11-11", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "GBP", "memo": "Expense claim 50331", "void": false, "amount": "2879.40"}
+{"entry": 425, "date": "2020-12-04", "account": "Revenue:Sales:APAC", "currency": "SEK", "memo": "", "void": false, "amount": "-712177.09"}
+{"entry": 426, "date": "2020-12-04", "account": "Expenses:Travel:Taxi", "currency": "SEK", "memo": "", "void": false, "amount": "-2693.53"}
+{"entry": 427, "date": "2020-12-08", "account": "Expenses:Office:Rent", "currency": "SEK", "memo": "", "void": false, "amount": "1147.24"}
+{"entry": 428, "date": "2020-12-08", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "SEK", "memo": "Invoice 97657", "void": false, "amount": "140827.74"}
+{"entry": 429, "date": "2020-12-13", "account": "Expenses:Travel:Taxi", "currency": "GBP", "memo": "", "void": false, "amount": "91045.42"}
+{"entry": 430, "date": "2020-12-09", "account": "Revenue:Sales:EU", "currency": "GBP", "memo": "Invoice 48239", "void": false, "amount": "4097.90"}
+{"entry": 431, "date": "2020-12-14", "account": "Expenses:Payroll:Benefits", "currency": "GBP", "memo": "", "void": false, "amount": "-4201.32"}
+{"entry": 432, "date": "2020-11-28", "account": "Assets:Bank:Payroll", "currency": "GBP", "memo": "Invoice 5352 part payment", "void": false, "amount": "193104.45"}
+{"entry": 433, "date": "2020-12-14", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "EUR", "memo": "Invoice 89396 part payment", "void": false, "amount": "-912.05"}
+{"entry": 434, "date": "2020-12-14", "account": "Expenses:Office:Rent", "currency": "EUR", "memo": "Invoice 92580", "void": false, "amount": "3114.89"}
+{"entry": 435, "date": "2020-12-14", "account": "Assets:Bank:Payroll", "currency": "EUR", "memo": "", "void": false, "amount": "-293952.09"}
+{"entry": 436, "date": "2020-12-18", "account": "Revenue:Sales:APAC", "currency": "GBP", "memo": "", "void": false, "amount": "2016.74"}
+{"entry": 437, "date": "2020-12-22", "account": "Assets:Bank:Operating", "currency": "GBP", "memo": "Quarterly rent 2020-12", "void": false, "amount": "2554.77"}
+{"entry": 438, "date": "2020-12-24", "account": "Revenue:Sales:US", "currency": "GBP", "memo": "Supplier credit note 34432", "void": false, "amount": "-415903.58"}
+{"entry": 439, "date": "2020-12-24", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "GBP", "memo": "Invoice 84667 part payment", "void": false, "amount": "28162.67"}
+{"entry": 440, "date": "2020-12-27", "account": "Expenses:Travel:Rail", "currency": "GBP", "memo": "PO: 93957", "void": false, "amount": "-9242063342.12"}
+{"entry": 441, "date": "2020-12-20", "account": "Liabilities:Tax:Payroll", "currency": "GBP", "memo": "", "void": false, "amount": "3604.33"}
+{"entry": 442, "date": "2021-01-01", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "GBP", "memo": "Payroll 2021-01", "void": false, "amount": "449.94"}
+{"entry": 443, "date": "2021-01-04", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "GBP", "memo": "Quarterly rent 2021-01", "void": false, "amount": "263.01"}
+{"entry": 444, "date": "2021-01-07", "account": "Expenses:Travel:Taxi", "currency": "GBP", "memo": "Quarterly rent 2021-01", "void": false, "amount": "473.80"}
+{"entry": 445, "date": "2021-01-12", "account": "Assets:Bank:Operating", "currency": "EUR", "memo": "Invoice 11805", "void": false, "amount": "-3984.34"}
+{"entry": 446, "date": "2021-01-12", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "EUR", "memo": "", "void": false, "amount": "6697057888.42"}
+{"entry": 447, "date": "2021-01-17", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "", "void": false, "amount": "4512794303.77"}
+{"entry": 448, "date": "2021-01-17", "account": "Assets:Receivables", "currency": "EUR", "memo": "", "void": false, "amount": "4029.55"}
+{"entry": 449, "date": "2021-01-17", "account": "Expenses:Payroll:Salaries", "currency": "EUR", "memo": "Supplier credit note 42662", "void": false, "amount": "4318.69"}
+{"entry": 450, "date": "2021-01-19", "account": "Liabilities:Tax:VAT", "currency": "USD", "memo": "", "void": false, "amount": "-161762340.01"}
+{"entry": 451, "date": "2021-01-20", "account": "Revenue:Sales:APAC", "currency": "USD", "memo": "Batch 2021-01: payroll", "void": false, "amount": "723.74"}
+{"entry": 452, "date": "2021-01-24", "account": "Expenses:Payroll:Salaries", "currency": "USD", "memo": "Card settlement 78548", "void": false, "amount": "2058.39"}
+{"entry": 453, "date": "2021-01-29", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Accrual 2021-01", "void": false, "amount": "-1894.24"}
+{"entry": 454, "date": "2021-01-30", "account": "Expenses:Travel:Air", "currency": "USD", "memo": "Card settlement 45628", "void": false, "amount": "3192.23"}
+{"entry": 455, "date": "2021-01-30", "account": "Assets:Bank:Payroll", "currency": "USD", "memo": "Card settlement 65518", "void": false, "amount": "-445.86"}
+{"entry": 456, "date": "2021-02-01", "account": "Assets:Bank:Deposit:2019-Q4", "currency": "USD", "memo": "Expense claim 3275", "void": false, "amount": "-2460.37"}
+{"entry": 457, "date": "2021-02-05", "account": "Expenses:Payroll:Benefits", "currency": "USD", "memo": "Invoice 34758 part payment", "void": false, "amount": "2227.18"}

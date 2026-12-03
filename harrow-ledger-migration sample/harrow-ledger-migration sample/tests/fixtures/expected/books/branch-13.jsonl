@@ -1,0 +1,4 @@
+{"entry": 1, "date": "1994-05-13", "account": "銀行", "currency": "CHF", "memo": "Porto", "void": false, "amount": "-918.81"}
+{"entry": 2, "date": "1994-05-29", "account": "Caja:Oficina", "currency": "CHF", "memo": "Miete", "void": false, "amount": "-2307.31"}
+{"entry": 3, "date": "1994-06-07", "account": "Float", "currency": "CHF", "memo": "Porto", "void": false, "amount": "-2207.45"}
+{"entry": 4, "date": "1994-06-12", "account": "Wages", "currency": "CHF", "memo": "Miete", "void": false, "amount": "172665.99"}

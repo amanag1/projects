@@ -1,0 +1,8 @@
+{"entry": 1, "date": "2036-04-14", "account": "Cash", "currency": "EUR", "memo": "Corrected", "void": false, "amount": "3255294466.00"}
+{"entry": 2, "date": "2036-04-20", "account": "Sales:Counter", "currency": "EUR", "memo": "", "void": false, "amount": "4909.19"}
+{"entry": 3, "date": "2036-04-22", "account": "Bank", "currency": "EUR", "memo": "Porto", "void": false, "amount": "-2908036258.99"}
+{"entry": 4, "date": "2036-05-07", "account": "Bank", "currency": "EUR", "memo": "Taxi", "void": false, "amount": "-2774.76"}
+{"entry": 5, "date": "2036-05-22", "account": "Kasse", "currency": "EUR", "memo": "Kaffi", "void": false, "amount": "-2044.74"}
+{"entry": 6, "date": "2036-06-09", "account": "Owner", "currency": "EUR", "memo": "Kaffi", "void": false, "amount": "5288823682.22"}
+{"entry": 7, "date": "2036-06-27", "account": "Sales:Counter", "currency": "EUR", "memo": "Ice", "void": false, "amount": "0.00"}
+{"entry": 8, "date": "2036-07-12", "account": "Owner", "currency": "EUR", "memo": "Corrected", "void": false, "amount": "-370183.70"}

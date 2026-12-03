@@ -1,0 +1,145 @@
+{"entry": 1, "date": "2007-04-18", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "", "void": false, "amount": "-885549.71"}
+{"entry": 2, "date": "2007-04-25", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "Accrual 2007-04", "void": false, "amount": "-899452.99"}
+{"entry": 3, "date": "2007-05-13", "account": "Revenue:Sales:UK", "currency": "CHF", "memo": "Card settlement 25807", "void": false, "amount": "-1614.24"}
+{"entry": 4, "date": "2007-05-13", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "Accrual 2007-05", "void": false, "amount": "-3883.20"}
+{"entry": 5, "date": "2007-06-01", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "", "void": false, "amount": "3437.47"}
+{"entry": 6, "date": "2007-06-18", "account": "Revenue:Services", "currency": "CHF", "memo": "PO: 4426", "void": false, "amount": "-222684.79"}
+{"entry": 7, "date": "2007-06-26", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "Accrual 2007-06", "void": false, "amount": "1940.89"}
+{"entry": 8, "date": "2007-07-16", "account": "Assets:Bank:Operating", "currency": "CHF", "memo": "Invoice 61107", "void": false, "amount": "4226.89"}
+{"entry": 9, "date": "2007-07-28", "account": "Revenue:Sales:US", "currency": "CHF", "memo": "VAT return 2007-07", "void": false, "amount": "-286536.22"}
+{"entry": 10, "date": "2007-07-30", "account": "Expenses:Office:Rent", "currency": "CHF", "memo": "Payroll 2007-07", "void": false, "amount": "606223.09"}
+{"entry": 11, "date": "2007-08-15", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "Invoice 47534", "void": false, "amount": "3398.51"}
+{"entry": 12, "date": "2007-08-19", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "PO: 93614", "void": false, "amount": "355314.36"}
+{"entry": 13, "date": "2007-09-05", "account": "Assets:Receivables", "currency": "CHF", "memo": "PO: 78737", "void": false, "amount": "2018.23"}
+{"entry": 14, "date": "2007-09-15", "account": "Expenses:Travel:Air", "currency": "CHF", "memo": "Supplier credit note 98958", "void": false, "amount": "-989.93"}
+{"entry": 15, "date": "2007-09-15", "account": "Liabilities:Tax:Payroll", "currency": "CHF", "memo": "Batch 2007-09: payroll", "void": false, "amount": "822943.36"}
+{"entry": 16, "date": "2007-09-28", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "VAT return 2007-09", "void": false, "amount": "159.39"}
+{"entry": 17, "date": "2007-10-15", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "Invoice 3021", "void": false, "amount": "605532.83"}
+{"entry": 18, "date": "2007-10-25", "account": "Expenses:Travel:Air", "currency": "CHF", "memo": "Card settlement 96136", "void": false, "amount": "3087.74"}
+{"entry": 19, "date": "2007-11-09", "account": "Revenue:Sales:UK", "currency": "CHF", "memo": "Card settlement 57713", "void": false, "amount": "-302.31"}
+{"entry": 20, "date": "2007-11-19", "account": "Expenses:Travel:Hotel", "currency": "CHF", "memo": "Ref: 48756: approved", "void": false, "amount": "548346.07"}
+{"entry": 21, "date": "2007-11-26", "account": "Liabilities:Payables", "currency": "CHF", "memo": "Transfer ref 25116", "void": false, "amount": "-3303.78"}
+{"entry": 22, "date": "2007-12-12", "account": "Revenue:Sales:EU", "currency": "CHF", "memo": "Card settlement 77944", "void": false, "amount": "507504.59"}
+{"entry": 23, "date": "2007-12-29", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "Invoice 7320 part payment", "void": false, "amount": "-1230.90"}
+{"entry": 24, "date": "2008-01-11", "account": "Revenue:Sales:EU", "currency": "CHF", "memo": "Supplier credit note 92774", "void": false, "amount": "-9733420616.80"}
+{"entry": 25, "date": "2008-01-12", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "", "void": false, "amount": "4373.90"}
+{"entry": 26, "date": "2008-01-14", "account": "Liabilities:Payables", "currency": "CHF", "memo": "PO: 57415", "void": false, "amount": "-2921.40"}
+{"entry": 27, "date": "2008-01-19", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "PO: 22797", "void": false, "amount": "2337.65"}
+{"entry": 28, "date": "2008-01-23", "account": "Expenses:Travel:Hotel", "currency": "CHF", "memo": "Quarterly rent 2008-01", "void": false, "amount": "9359150858.64"}
+{"entry": 29, "date": "2008-02-09", "account": "Liabilities:Payables", "currency": "CHF", "memo": "", "void": false, "amount": "-628686.48"}
+{"entry": 30, "date": "2008-02-25", "account": "Expenses:Office:Rent", "currency": "CHF", "memo": "Transfer ref 76058", "void": false, "amount": "-11575.23"}
+{"entry": 31, "date": "2008-02-27", "account": "Liabilities:Tax:Payroll", "currency": "CHF", "memo": "", "void": false, "amount": "8680235133.69"}
+{"entry": 32, "date": "2008-02-28", "account": "Revenue:Sales:EU", "currency": "CHF", "memo": "Card settlement 24550", "void": false, "amount": "2319.24"}
+{"entry": 33, "date": "2008-03-06", "account": "Expenses:Office:Rent", "currency": "CHF", "memo": "Batch 2008-03: payroll", "void": false, "amount": "-4298.70"}
+{"entry": 34, "date": "2008-03-09", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "Invoice 45036", "void": false, "amount": "-2288.23"}
+{"entry": 35, "date": "2008-03-29", "account": "Expenses:Office:Rent", "currency": "CHF", "memo": "Payroll 2008-03", "void": false, "amount": "-4461.12"}
+{"entry": 36, "date": "2008-04-06", "account": "Revenue:Services", "currency": "CHF", "memo": "Accrual 2008-04", "void": false, "amount": "-2766.80"}
+{"entry": 37, "date": "2008-04-17", "account": "Assets:Receivables", "currency": "CHF", "memo": "Expense claim 88157", "void": false, "amount": "-723.27"}
+{"entry": 38, "date": "2008-04-20", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "", "void": false, "amount": "-3969093457.62"}
+{"entry": 39, "date": "2008-05-10", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "Invoice 78262", "void": false, "amount": "229.62"}
+{"entry": 40, "date": "2008-05-11", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "Invoice 89701", "void": false, "amount": "125.16"}
+{"entry": 41, "date": "2008-05-21", "account": "Revenue:Sales:US", "currency": "CHF", "memo": "Invoice 62152 part payment", "void": false, "amount": "506.22"}
+{"entry": 42, "date": "2008-06-05", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "Batch 2008-06: payroll", "void": false, "amount": "608851.95"}
+{"entry": 43, "date": "2008-06-10", "account": "Equity:Retained", "currency": "CHF", "memo": "", "void": false, "amount": "394406.69"}
+{"entry": 44, "date": "2008-06-18", "account": "Equity:Retained", "currency": "CHF", "memo": "Supplier credit note 3375", "void": false, "amount": "1748.09"}
+{"entry": 45, "date": "2008-06-28", "account": "Equity:Retained", "currency": "CHF", "memo": "Refund RMA-16369", "void": false, "amount": "0.00"}
+{"entry": 46, "date": "2008-07-08", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "PO: 87347", "void": false, "amount": "-1950.28"}
+{"entry": 47, "date": "2008-07-25", "account": "Assets:Bank:Operating", "currency": "CHF", "memo": "", "void": false, "amount": "-9145007788.19"}
+{"entry": 48, "date": "2008-08-09", "account": "Liabilities:Tax:VAT", "currency": "CHF", "memo": "Quarterly rent 2008-08", "void": false, "amount": "669.83"}
+{"entry": 49, "date": "2008-08-14", "account": "Expenses:Travel:Air", "currency": "CHF", "memo": "Transfer ref 42154", "void": false, "amount": "314911.25"}
+{"entry": 50, "date": "2008-08-21", "account": "Revenue:Sales:EU", "currency": "CHF", "memo": "Invoice 76379", "void": false, "amount": "4037.60"}
+{"entry": 51, "date": "2008-09-04", "account": "Expenses:Office:Rent", "currency": "CHF", "memo": "", "void": false, "amount": "-2152.78"}
+{"entry": 52, "date": "2008-09-22", "account": "Equity:Retained", "currency": "CHF", "memo": "Card settlement 75658", "void": false, "amount": "-2055.43"}
+{"entry": 53, "date": "2008-10-05", "account": "Expenses:Travel:Air", "currency": "CHF", "memo": "Card settlement 22100", "void": false, "amount": "1370.14"}
+{"entry": 54, "date": "2008-10-11", "account": "Equity:Retained", "currency": "CHF", "memo": "Expense claim 69566", "void": false, "amount": "-2270.06"}
+{"entry": 55, "date": "2008-10-12", "account": "Revenue:Sales:UK", "currency": "CHF", "memo": "Quarterly rent 2008-10", "void": false, "amount": "402102.81"}
+{"entry": 56, "date": "2008-10-30", "account": "Revenue:Sales:US", "currency": "CHF", "memo": "Expense claim 25770", "void": false, "amount": "608191.19"}
+{"entry": 57, "date": "2008-11-16", "account": "Assets:Bank:Operating", "currency": "CHF", "memo": "", "void": false, "amount": "402884.87"}
+{"entry": 58, "date": "2008-11-22", "account": "Expenses:Travel:Hotel", "currency": "CHF", "memo": "Ref: 26189: approved", "void": false, "amount": "325002.23"}
+{"entry": 59, "date": "2008-12-04", "account": "Revenue:Sales:UK", "currency": "CHF", "memo": "", "void": false, "amount": "-4255.67"}
+{"entry": 60, "date": "2008-12-12", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "VAT return 2008-12", "void": false, "amount": "822.65"}
+{"entry": 61, "date": "2008-12-21", "account": "Expenses:Travel:Air", "currency": "CHF", "memo": "Quarterly rent 2008-12", "void": false, "amount": "-1110.41"}
+{"entry": 62, "date": "2008-12-26", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "", "void": false, "amount": "260.56"}
+{"entry": 63, "date": "2009-01-15", "account": "Equity:Retained", "currency": "CHF", "memo": "Transfer ref 43791", "void": false, "amount": "1882495008.07"}
+{"entry": 64, "date": "2009-01-23", "account": "Expenses:Travel:Rail", "currency": "CHF", "memo": "Invoice 43663 part payment", "void": false, "amount": "-3782.29"}
+{"entry": 65, "date": "2009-01-24", "account": "Expenses:Travel:Rail", "currency": "CHF", "memo": "", "void": false, "amount": "552134.69"}
+{"entry": 66, "date": "2009-02-06", "account": "Assets:Bank:Operating", "currency": "CHF", "memo": "Supplier credit note 94640", "void": false, "amount": "619511.90"}
+{"entry": 67, "date": "2009-02-14", "account": "Liabilities:Payables", "currency": "CHF", "memo": "Card settlement 93014", "void": false, "amount": "510.44"}
+{"entry": 68, "date": "2009-02-14", "account": "Liabilities:Tax:Payroll", "currency": "CHF", "memo": "", "void": false, "amount": "4345.02"}
+{"entry": 69, "date": "2009-02-15", "account": "Expenses:Travel:Hotel", "currency": "CHF", "memo": "VAT return 2009-02", "void": false, "amount": "182214.40"}
+{"entry": 70, "date": "2009-02-26", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "", "void": false, "amount": "0.00"}
+{"entry": 71, "date": "2009-03-05", "account": "Equity:Retained", "currency": "CHF", "memo": "Card settlement 28652", "void": false, "amount": "-291.50"}
+{"entry": 72, "date": "2009-03-15", "account": "Revenue:Sales:US", "currency": "CHF", "memo": "", "void": false, "amount": "4040.59"}
+{"entry": 73, "date": "2009-03-24", "account": "Expenses:Travel:Air", "currency": "CHF", "memo": "Card settlement 73855", "void": false, "amount": "-261.62"}
+{"entry": 74, "date": "2009-03-31", "account": "Expenses:Travel:Rail", "currency": "CHF", "memo": "PO: 26303", "void": false, "amount": "9787648803.10"}
+{"entry": 75, "date": "2009-04-02", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "Quarterly rent 2009-04", "void": false, "amount": "-170.65"}
+{"entry": 76, "date": "2009-04-06", "account": "Revenue:Sales:UK", "currency": "CHF", "memo": "Supplier credit note 63970", "void": false, "amount": "778251.48"}
+{"entry": 77, "date": "2009-04-06", "account": "Assets:Bank:Operating", "currency": "CHF", "memo": "Supplier credit note 38872", "void": false, "amount": "896212.02"}
+{"entry": 78, "date": "2009-04-20", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "", "void": false, "amount": "1693.64"}
+{"entry": 79, "date": "2009-05-07", "account": "Equity:Retained", "currency": "CHF", "memo": "Invoice 58087", "void": false, "amount": "212707.26"}
+{"entry": 80, "date": "2009-05-15", "account": "Liabilities:Tax:VAT", "currency": "CHF", "memo": "VAT return 2009-05", "void": false, "amount": "750764.68"}
+{"entry": 81, "date": "2009-05-21", "account": "Assets:Bank:Operating", "currency": "CHF", "memo": "Invoice 68238 part payment", "void": false, "amount": "-9494956172465.34"}
+{"entry": 82, "date": "2009-06-06", "account": "Expenses:Travel:Rail", "currency": "CHF", "memo": "Quarterly rent 2009-06", "void": false, "amount": "670774.83"}
+{"entry": 83, "date": "2009-06-14", "account": "Revenue:Sales:UK", "currency": "CHF", "memo": "Accrual 2009-06", "void": false, "amount": "-1158.43"}
+{"entry": 84, "date": "2009-07-04", "account": "Expenses:Travel:Rail", "currency": "CHF", "memo": "Card settlement 61508", "void": false, "amount": "1350.27"}
+{"entry": 85, "date": "2009-07-09", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "Expense claim 44160", "void": false, "amount": "772044.95"}
+{"entry": 86, "date": "2009-07-22", "account": "Expenses:Office:Rent", "currency": "CHF", "memo": "", "void": false, "amount": "-4832783442.27"}
+{"entry": 87, "date": "2009-08-07", "account": "Assets:Receivables", "currency": "CHF", "memo": "", "void": false, "amount": "202380.94"}
+{"entry": 88, "date": "2009-08-11", "account": "Revenue:Sales:US", "currency": "CHF", "memo": "Supplier credit note 99107", "void": false, "amount": "-766352.78"}
+{"entry": 89, "date": "2009-08-20", "account": "Revenue:Sales:US", "currency": "CHF", "memo": "Expense claim 91563", "void": false, "amount": "1677.77"}
+{"entry": 90, "date": "2009-08-21", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "Refund RMA-59239", "void": false, "amount": "759786.42"}
+{"entry": 91, "date": "2009-08-21", "account": "Liabilities:Tax:VAT", "currency": "CHF", "memo": "", "void": false, "amount": "714383.74"}
+{"entry": 92, "date": "2009-09-05", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "Payroll 2009-09", "void": false, "amount": "3493116557.07"}
+{"entry": 93, "date": "2009-09-13", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "Supplier credit note 97122", "void": false, "amount": "7151951056.70"}
+{"entry": 94, "date": "2009-09-29", "account": "Equity:Retained", "currency": "CHF", "memo": "Payroll 2009-09", "void": false, "amount": "601029.44"}
+{"entry": 95, "date": "2009-10-01", "account": "Equity:Retained", "currency": "CHF", "memo": "Expense claim 8973", "void": false, "amount": "393420.00"}
+{"entry": 96, "date": "2009-10-12", "account": "Expenses:Office:Rent", "currency": "CHF", "memo": "Payroll 2009-10", "void": false, "amount": "2922.45"}
+{"entry": 97, "date": "2009-10-24", "account": "Liabilities:Payables", "currency": "CHF", "memo": "Invoice 31926 part payment", "void": false, "amount": "2152.45"}
+{"entry": 98, "date": "2009-10-26", "account": "Revenue:Services", "currency": "CHF", "memo": "Quarterly rent 2009-10", "void": false, "amount": "-1015.17"}
+{"entry": 99, "date": "2009-11-08", "account": "Liabilities:Tax:VAT", "currency": "CHF", "memo": "Ref: 30928: approved", "void": false, "amount": "612.20"}
+{"entry": 100, "date": "2009-11-11", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "Invoice 60615 part payment", "void": false, "amount": "4106400436196.35"}
+{"entry": 101, "date": "2009-11-17", "account": "Assets:Receivables", "currency": "CHF", "memo": "Transfer ref 82200", "void": false, "amount": "-3542.17"}
+{"entry": 102, "date": "2009-11-22", "account": "Revenue:Sales:US", "currency": "CHF", "memo": "Transfer ref 40352", "void": false, "amount": "1205.52"}
+{"entry": 103, "date": "2009-12-03", "account": "Liabilities:Tax:VAT", "currency": "CHF", "memo": "", "void": false, "amount": "387274124.48"}
+{"entry": 104, "date": "2009-12-07", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "VAT return 2009-12", "void": false, "amount": "4646951237.67"}
+{"entry": 105, "date": "2009-12-13", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "Payroll 2009-12", "void": false, "amount": "-4560.60"}
+{"entry": 106, "date": "2009-12-20", "account": "Assets:Receivables", "currency": "CHF", "memo": "", "void": false, "amount": "4154.51"}
+{"entry": 107, "date": "2009-12-29", "account": "Assets:Receivables", "currency": "CHF", "memo": "Refund RMA-66226", "void": false, "amount": "4681.07"}
+{"entry": 108, "date": "2009-12-31", "account": "Expenses:Travel:Hotel", "currency": "CHF", "memo": "", "void": false, "amount": "-538080.37"}
+{"entry": 109, "date": "2010-01-17", "account": "Revenue:Sales:EU", "currency": "CHF", "memo": "Quarterly rent 2010-01", "void": false, "amount": "3463.69"}
+{"entry": 110, "date": "2010-01-17", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "Quarterly rent 2010-01", "void": false, "amount": "-889962.15"}
+{"entry": 111, "date": "2010-02-04", "account": "Equity:Retained", "currency": "CHF", "memo": "", "void": false, "amount": "4781.62"}
+{"entry": 112, "date": "2010-02-18", "account": "Equity:Retained", "currency": "CHF", "memo": "", "void": false, "amount": "-133.19"}
+{"entry": 113, "date": "2010-02-20", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "Invoice 2058", "void": false, "amount": "-4514.76"}
+{"entry": 114, "date": "2010-03-02", "account": "Liabilities:Payables", "currency": "CHF", "memo": "Invoice 88498 part payment", "void": false, "amount": "701214.78"}
+{"entry": 115, "date": "2010-03-15", "account": "Liabilities:Payables", "currency": "CHF", "memo": "", "void": false, "amount": "-849.17"}
+{"entry": 116, "date": "2010-03-15", "account": "Revenue:Services", "currency": "CHF", "memo": "", "void": false, "amount": "4733372362.08"}
+{"entry": 117, "date": "2010-03-24", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "Card settlement 39647", "void": false, "amount": "4441.59"}
+{"entry": 118, "date": "2010-04-13", "account": "Expenses:Office:Rent", "currency": "CHF", "memo": "", "void": false, "amount": "65691.64"}
+{"entry": 119, "date": "2010-04-27", "account": "Assets:Receivables", "currency": "CHF", "memo": "Transfer ref 72953", "void": false, "amount": "165.38"}
+{"entry": 120, "date": "2010-05-07", "account": "Expenses:Office:Rent", "currency": "CHF", "memo": "Transfer ref 84861", "void": false, "amount": "-307.89"}
+{"entry": 121, "date": "2010-05-20", "account": "Revenue:Sales:US", "currency": "CHF", "memo": "Card settlement 47985", "void": false, "amount": "-2784094754406.35"}
+{"entry": 122, "date": "2010-06-02", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "Expense claim 33491", "void": false, "amount": "-2093.18"}
+{"entry": 123, "date": "2010-06-17", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "", "void": false, "amount": "822.09"}
+{"entry": 124, "date": "2010-07-01", "account": "Expenses:Travel:Hotel", "currency": "CHF", "memo": "Transfer ref 29815", "void": false, "amount": "-223333.20"}
+{"entry": 125, "date": "2010-07-04", "account": "Revenue:Sales:EU", "currency": "CHF", "memo": "Batch 2010-07: payroll", "void": false, "amount": "2158.05"}
+{"entry": 126, "date": "2010-07-04", "account": "Expenses:Payroll:Salaries", "currency": "CHF", "memo": "Transfer ref 58711", "void": false, "amount": "2751.57"}
+{"entry": 127, "date": "2010-07-10", "account": "Assets:Receivables", "currency": "CHF", "memo": "Ref: 26313: approved", "void": false, "amount": "-1004.38"}
+{"entry": 128, "date": "2010-07-23", "account": "Equity:Retained", "currency": "CHF", "memo": "Supplier credit note 10958", "void": false, "amount": "63238.19"}
+{"entry": 129, "date": "2010-08-09", "account": "Revenue:Sales:US", "currency": "CHF", "memo": "Card settlement 40858", "void": false, "amount": "-1680.74"}
+{"entry": 130, "date": "2010-08-09", "account": "Expenses:Office:Supplies", "currency": "CHF", "memo": "Invoice 23365", "void": false, "amount": "236.40"}
+{"entry": 131, "date": "2010-08-16", "account": "Liabilities:Tax:Payroll", "currency": "CHF", "memo": "Invoice 5070", "void": false, "amount": "-2277.53"}
+{"entry": 132, "date": "2010-08-29", "account": "Revenue:Sales:US", "currency": "CHF", "memo": "", "void": false, "amount": "-3239.47"}
+{"entry": 133, "date": "2010-08-31", "account": "Expenses:Travel:Hotel", "currency": "CHF", "memo": "Expense claim 69894", "void": false, "amount": "85.14"}
+{"entry": 134, "date": "2010-09-20", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "Ref: 87589: approved", "void": false, "amount": "-2645.44"}
+{"entry": 135, "date": "2010-10-01", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "Accrual 2010-10", "void": false, "amount": "209028.98"}
+{"entry": 136, "date": "2010-10-09", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "", "void": false, "amount": "148427.24"}
+{"entry": 137, "date": "2010-10-23", "account": "Expenses:Travel:Rail", "currency": "CHF", "memo": "", "void": false, "amount": "3532609157.91"}
+{"entry": 138, "date": "2010-11-08", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "Ref: 96097: approved", "void": false, "amount": "3146.69"}
+{"entry": 139, "date": "2010-11-10", "account": "Liabilities:Payables", "currency": "CHF", "memo": "Card settlement 77611", "void": false, "amount": "-815162.98"}
+{"entry": 140, "date": "2010-11-20", "account": "Assets:Bank:Operating", "currency": "CHF", "memo": "Accrual 2010-11", "void": false, "amount": "-3807.96"}
+{"entry": 141, "date": "2010-11-30", "account": "Equity:Retained", "currency": "CHF", "memo": "Invoice 24636", "void": false, "amount": "145322.27"}
+{"entry": 142, "date": "2010-12-08", "account": "Assets:Bank:Operating", "currency": "CHF", "memo": "Transfer ref 89762", "void": false, "amount": "742892.58"}
+{"entry": 143, "date": "2010-12-24", "account": "Expenses:Payroll:Benefits", "currency": "CHF", "memo": "Transfer ref 35683", "void": false, "amount": "2992.97"}
+{"entry": 144, "date": "2011-01-12", "account": "Assets:Bank:Payroll", "currency": "CHF", "memo": "VAT return 2011-01", "void": false, "amount": "321072.81"}
+{"entry": 145, "date": "2011-01-19", "account": "Expenses:Travel:Air", "currency": "CHF", "memo": "", "void": false, "amount": "-2718.52"}

@@ -1,0 +1,4 @@
+{"entry": 1, "date": "2021-03-11", "account": "Rent", "currency": "USD", "memo": "Loyer February", "void": false, "amount": "-2407.10"}
+{"entry": 2, "date": "2021-03-30", "account": "Rent", "currency": "USD", "memo": "Loyer August", "void": false, "amount": "797798.37"}
+{"entry": 3, "date": "2021-04-19", "account": "Rent", "currency": "USD", "memo": "Loyer July", "void": false, "amount": "154469.42"}
+{"entry": 4, "date": "2021-04-22", "account": "Rent", "currency": "USD", "memo": "Loyer January", "void": false, "amount": "651.29"}

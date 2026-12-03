@@ -1,0 +1,5 @@
+{"entry": 1, "date": "2030-03-16", "account": "Ärger:Äpfel", "currency": "SEK", "memo": "Taxi", "void": false, "amount": "-768542.04"}
+{"entry": 2, "date": "2030-04-02", "account": "Ärger:Äpfel:Ö", "currency": "SEK", "memo": "", "void": false, "amount": "3770.67"}
+{"entry": 3, "date": "2030-04-06", "account": "売上:国内", "currency": "SEK", "memo": "Stamps", "void": false, "amount": "-4248.28"}
+{"entry": 4, "date": "2030-04-15", "account": "日本:東北", "currency": "SEK", "memo": "Keys", "void": false, "amount": "99.98"}
+{"entry": 5, "date": "2030-05-01", "account": "Ärger:Äste", "currency": "SEK", "memo": "", "void": false, "amount": "100.71"}

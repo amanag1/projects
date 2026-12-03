@@ -1,0 +1,7 @@
+{"entry": 1, "date": "2053-08-07", "account": "Bank:Current", "currency": "JPY", "memo": "", "void": false, "amount": "2397"}
+{"entry": 2, "date": "2053-08-14", "account": "Rent", "currency": "JPY", "memo": "", "void": false, "amount": "-312704"}
+{"entry": 3, "date": "2053-08-24", "account": "Float", "currency": "JPY", "memo": "", "void": false, "amount": "1344"}
+{"entry": 4, "date": "2053-08-25", "account": "Rent", "currency": "JPY", "memo": "", "void": false, "amount": "-1603"}
+{"entry": 5, "date": "2053-08-26", "account": "Løn", "currency": "JPY", "memo": "", "void": false, "amount": "856148"}
+{"entry": 6, "date": "2053-09-02", "account": "Caja:Oficina", "currency": "JPY", "memo": "", "void": false, "amount": "-3633"}
+{"entry": 7, "date": "2053-09-14", "account": "Ventes:Comptoir", "currency": "JPY", "memo": "", "void": true, "amount": "-4526"}
