@@ -7,9 +7,39 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
+import shutil
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SOLVER = Path(os.environ.get("TASK_SOLVER", ROOT / "solution" / "solve.sh"))
+def run_solver(input_file=None, output_dir=None):
+    """Run the solver using the appropriate execution method for the host OS."""
+    if os.name == "nt":
+        # Local Windows testing: invoke the reference implementation directly.
+        command = [
+            sys.executable,
+            str(ROOT / "solution" / "reference.py"),
+        ]
+    else:
+        # Linux benchmark testing: use the actual task solver wrapper.
+        command = [str(SOLVER)]
+
+    if input_file is not None:
+        command.append(str(input_file))
+
+    if output_dir is not None:
+        command.append(str(output_dir))
+
+    if os.name != "nt" and os.environ.get("RUN_UNPRIVILEGED") == "1":
+        command = ["runuser", "-u", "nobody", "--", *command]
+
+    return subprocess.run(
+        command,
+        capture_output=True,
+        text=True,
+        timeout=15,
+    )
+
 BASE = "2025-01-01T00:00:00Z"
 REPORT = "2025-01-20T00:00:00Z"
 
@@ -51,10 +81,26 @@ def execute(tmp_path, data):
     tmp_path.parent.parent.chmod(0o755)
     tmp_path.parent.chmod(0o755)
     tmp_path.chmod(0o777)
-    command = [str(SOLVER), str(input_file), str(output_dir)]
-    if os.environ.get("RUN_UNPRIVILEGED") == "1":
-        command = ["runuser", "-u", "nobody", "--", *command]
-    result = subprocess.run(command, capture_output=True, text=True, timeout=15)
+    # if os.name == "nt":
+    #     bash = shutil.which("bash") or r"C:\Program Files\Git\bin\bash.exe"
+    #
+    #     if not Path(bash).is_file():
+    #         raise RuntimeError(f"Git Bash not found: {bash}")
+    #
+    #     command = [
+    #         bash,
+    #         SOLVER.as_posix(),
+    #         input_file.as_posix(),
+    #         output_dir.as_posix(),
+    #     ]
+    # else:
+    #     command = [str(SOLVER), str(input_file), str(output_dir)]
+    #
+    # #command = [str(SOLVER), str(input_file), str(output_dir)]
+    # if os.environ.get("RUN_UNPRIVILEGED") == "1":
+    #     command = ["runuser", "-u", "nobody", "--", *command]
+    # result = subprocess.run(command, capture_output=True, text=True, timeout=15)
+    result = run_solver(input_file, output_dir)
     assert result.returncode == 0, f"solver failed ({result.returncode}): {result.stderr}\n{result.stdout}"
     required = ["certification_status.json", "audit_differences.json", "reconciliation_metrics.json"]
     for filename in required:
@@ -363,10 +409,11 @@ def test_cyclic_prerequisites_fail_clearly(tmp_path):
     tmp_path.parent.parent.chmod(0o755)
     tmp_path.parent.chmod(0o755)
     tmp_path.chmod(0o777)
-    command = [str(SOLVER), str(input_file), str(output_dir)]
-    if os.environ.get("RUN_UNPRIVILEGED") == "1":
-        command = ["runuser", "-u", "nobody", "--", *command]
-    result = subprocess.run(command, capture_output=True, text=True, timeout=15)
+    # command = [str(SOLVER), str(input_file), str(output_dir)]
+    # if os.environ.get("RUN_UNPRIVILEGED") == "1":
+    #     command = ["runuser", "-u", "nobody", "--", *command]
+    # result = subprocess.run(command, capture_output=True, text=True, timeout=15)
+    result = run_solver(input_file, output_dir)
     assert result.returncode != 0 and "cycle" in result.stderr.lower()
 
 
@@ -464,11 +511,11 @@ def run_invalid(tmp_path, data):
     tmp_path.parent.parent.chmod(0o755)
     tmp_path.parent.chmod(0o755)
     tmp_path.chmod(0o777)
-    command = [str(SOLVER), str(input_file), str(output_dir)]
-    if os.environ.get("RUN_UNPRIVILEGED") == "1":
-        command = ["runuser", "-u", "nobody", "--", *command]
-    return subprocess.run(command, capture_output=True, text=True, timeout=15)
-
+    # command = [str(SOLVER), str(input_file), str(output_dir)]
+    # if os.environ.get("RUN_UNPRIVILEGED") == "1":
+    #     command = ["runuser", "-u", "nobody", "--", *command]
+    # return subprocess.run(command, capture_output=True, text=True, timeout=15)
+    return run_solver(input_file, output_dir)
 
 def test_missing_top_level_input_key_is_rejected(tmp_path):
     """A missing required top-level array is rejected with a non-zero exit code."""
