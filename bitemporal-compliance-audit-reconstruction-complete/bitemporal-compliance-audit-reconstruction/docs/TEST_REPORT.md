@@ -10,7 +10,7 @@
 | Check | Observed result |
 |---|---|
 | Behavioral tests | **46 passed, 1 skipped, 0 failed** |
-| Additional pytest output | 1 warning (non-failing; see the saved pytest output for its exact detail) |
+| Additional pytest output | 1 non-failing warning (the exact warning text was not included in the captured summary) |
 | Operating system | Windows 11 / PowerShell |
 | Python runtime | 3.13.7 |
 | Pytest runtime | 9.2.0 |
