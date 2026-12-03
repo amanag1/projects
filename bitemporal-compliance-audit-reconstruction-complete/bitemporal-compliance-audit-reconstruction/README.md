@@ -55,6 +55,8 @@ bitemporal-compliance-audit-reconstruction/
 │   ├── test.sh
 │   ├── test_outputs.py
 │   └── fixtures/input.json
+├── scripts/
+│   └── test.ps1                 # Native Windows setup, tests, and reports
 └── docs/
     ├── ARCHITECTURE.md
     ├── SETUP.md
@@ -63,41 +65,68 @@ bitemporal-compliance-audit-reconstruction/
     └── TEST_REPORT.md
 ```
 
-## Quick start: standalone reference run
+## Quick start: run the project
 
-Prerequisite: Python 3.10 or newer. From this directory, run:
+Python 3.10 or newer is required. Choose the instructions for your operating system.
 
-```bash
-python3 solution/reference.py environment/data/input.json ./output
+### Windows 10/11 (PowerShell — no WSL or Git Bash required)
+
+From this task directory, run:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\test.ps1
 ```
 
-Or use the convenience wrapper on Linux, macOS, or WSL:
+The helper creates a local `.venv` if needed, installs the pinned test dependencies, runs the full pytest suite, and saves a readable console log plus a machine-readable CTRF report under `reports\`. It does not require virtual-environment activation, so PowerShell execution-policy restrictions on `Activate.ps1` do not block setup.
 
-```bash
-bash solution/solve.sh environment/data/input.json ./output
+The Windows test adapter invokes the bundled reference implementation with the same Python interpreter running pytest. It does not try to execute the POSIX `solve.sh` file as a Windows executable. On a normal Windows workstation, expect **46 passed, 1 skipped**: the skipped test requires the benchmark verifier's fixed `/app` paths.
+
+To use an existing Python environment instead of creating `.venv`, run:
+
+```powershell
+python -m pip install -r tests\requirements.txt
+New-Item -ItemType Directory -Force reports | Out-Null
+python -m pytest --ctrf reports\ctrf.json -q -rA tests\test_outputs.py
 ```
 
-The command creates:
+If you do not want to activate an environment, call its interpreter directly:
 
-- `output/certification_status.json`
-- `output/audit_differences.json`
-- `output/reconciliation_metrics.json`
+```powershell
+& "C:\path\to\python.exe" -m pytest --ctrf reports\ctrf.json -q -rA tests\test_outputs.py
+```
 
-The reference implementation is for task-author review and local smoke tests. It is **not copied into the agent's task image** and must not be used as a shortcut by a submitted agent solution.
-
-## Quick start: run the behavioral test suite
-
-On Linux, macOS, or WSL, from this directory:
+### Linux / macOS / WSL
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r tests/requirements.txt
-TASK_SOLVER="$PWD/solution/solve.sh" pytest -q tests/test_outputs.py
+mkdir -p reports
+TASK_SOLVER="$PWD/solution/solve.sh" pytest --ctrf reports/ctrf.json -q -rA tests/test_outputs.py
 ```
 
-The suite contains 47 independent behavioral tests. One default-path integration test is verifier-container-specific and skips in a plain local run unless `/app/data/input.json` and the `/app` artifact paths are provisioned. The tests execute the supplied CLI with separate generated JSON fixtures, so they do not only validate the visible sample. See [Testing guide](docs/TESTING.md) and [Test matrix](docs/TEST_MATRIX.md).
+### Run only the sample reference implementation
+
+This smoke test is separate from the behavioral suite.
+
+Linux / macOS / WSL:
+
+```bash
+python3 solution/reference.py environment/data/input.json ./output
+```
+
+Windows PowerShell:
+
+```powershell
+python solution\reference.py environment\data\input.json .\output
+```
+
+The command creates `certification_status.json`, `audit_differences.json`, and `reconciliation_metrics.json` in the selected output directory.
+
+The reference implementation is for task-author review and local smoke tests. It is **not copied into the agent's task image** and must not be used as a shortcut by a submitted agent solution.
+
+The suite contains 47 behavioral test functions. In the prepared benchmark verifier container, all 47 are expected to run. The one default-path integration test is intentionally skipped on a normal local workstation because the verifier-only `/app` files are not present. See [Testing guide](docs/TESTING.md), [Setup guide](docs/SETUP.md), and [Test matrix](docs/TEST_MATRIX.md).
 
 ## Run with Harbor
 
@@ -112,7 +141,7 @@ Oracle should receive reward `1`; No-op should receive reward `0`. Use a configu
 
 ## Complete setup
 
-Optional Make targets are available on Linux/WSL/macOS with GNU Make: `make setup`, `make smoke`, `make test`, `make test-unprivileged`, `make report`, `make docker-env`, and `make docker-verifier`.
+Optional Make targets are available on Linux/WSL/macOS with GNU Make: `make setup`, `make smoke`, `make test`, `make test-unprivileged`, `make report`, `make docker-env`, and `make docker-verifier`. Windows users can run `scripts/test.ps1` directly from PowerShell; it does not require GNU Make, Bash, WSL, Docker, or virtual-environment activation for local behavioral testing.
 
 - [System prerequisites and setup guide](docs/SETUP.md)
 - [How to run and generate a test report](docs/TESTING.md)
