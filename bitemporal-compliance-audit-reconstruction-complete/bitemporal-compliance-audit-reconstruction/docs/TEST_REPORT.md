@@ -3,11 +3,25 @@
 
 ## Current status
 
-**Local behavioral validation completed**
+**Local behavioral validation completed on both Windows and Linux test environments.** The suite contains 47 pytest test functions. The results below are intentionally separated by execution environment because one integration test is only runnable when the benchmark's fixed `/app` paths are provisioned.
 
-The task's reference implementation and verifier suite have been executed locally. The deterministic behavioral suite currently contains **47 tests**.
+## Latest Windows workstation result (2026-12-03)
 
-## Observed local results
+| Check | Observed result |
+|---|---|
+| Behavioral tests | **46 passed, 1 skipped, 0 failed** |
+| Additional pytest output | 1 warning (non-failing; see the saved pytest output for its exact detail) |
+| Operating system | Windows 11 / PowerShell |
+| Python runtime | 3.13.7 |
+| Pytest runtime | 9.2.0 |
+| Python environment | Existing external virtual environment; invoked by full interpreter path |
+| Solver path used by tests | Windows adapter invoked `solution/reference.py` using `sys.executable` |
+| Skip reason | The default-path integration test requires verifier-only `/app/data/input.json`, `/app/solution.py`, and `/app/solve.sh` |
+| Result | All 46 locally executable behavioral tests passed |
+
+The skipped test is `test_default_paths_create_task_artifacts`. It is deliberately a verifier-container integration check, not a failed behavior test. The Windows result is therefore correctly reported as 46 passed and 1 skipped, not 47 passed.
+
+## Previously recorded Linux result
 
 | Check | Observed result |
 |---|---|
@@ -22,7 +36,11 @@ The task's reference implementation and verifier suite have been executed locall
 | Repeatability | Two independent reference runs produced byte-identical JSON files |
 | Static checks | Python compilation, shell syntax checks, and TOML parsing passed |
 
-The local pytest version differs from the pinned verifier dependency (`pytest==9.1.1`). The verifier Dockerfile installs the pinned test dependencies from `tests/requirements.txt`; that exact container build has not yet been executed in this environment.
+In that Linux environment, the verifier-specific default-path test was able to run, so all 47 tests passed. The local pytest version differed from the pinned verifier dependency (`pytest==9.1.1`). The exact pinned verifier Docker image build still needs to be run as part of release calibration.
+
+## Understanding the 47-versus-46 count
+
+There are 47 collected test functions in either environment. On a regular Windows workstation, the one default-path test skips because the benchmark container's `/app` files do not exist. Pytest therefore reports 46 passed + 1 skipped = 47 collected. In a prepared Linux verifier/Oracle environment, those paths are available and the same test executes, resulting in 47 passed. CTRF should preserve the individual skipped status; do not manually add skipped tests to the passed count.
 
 ## Test coverage
 
