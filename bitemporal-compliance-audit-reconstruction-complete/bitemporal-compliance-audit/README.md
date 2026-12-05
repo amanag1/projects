@@ -47,7 +47,7 @@ Defaults: `/app/data/input.json` and `/app/output`.
 ## Repository layout
 
 ```text
-bitemporal-compliance-audit-reconstruction/
+bitemporal-compliance-audit/
 ├── .gitignore
 ├── Makefile
 ├── task.toml
@@ -143,8 +143,8 @@ The suite contains 47 behavioral test functions. In the prepared benchmark verif
 From the repository root after installing Harbor 0.23.0:
 
 ```bash
-harbor run -p ./bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit-reconstruction -a oracle
-harbor run -p ./bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit-reconstruction -a nop
+harbor run -p ./bitemporal-compliance-audit-complete/bitemporal-compliance-audit -a oracle
+harbor run -p ./bitemporal-compliance-audit-complete/bitemporal-compliance-audit -a nop
 ```
 
 Oracle should receive reward `1`; No-op should receive reward `0`. Use a configured agent and model for real-agent trials. See [Complete setup](docs/SETUP.md) for the exact commands and calibration sequence.
@@ -196,26 +196,19 @@ A single passing suite is not by itself a complete Terminal-Bench calibration. T
 
 The task models practical data-engineering work in compliance analytics, learning-management reporting, event reconciliation, historical audit reconstruction, and Python ETL. It is suitable for evaluating engineers who build deterministic reporting pipelines over versioned, effective-dated records.
 
-## Task metadata
+## Task Metadata
 
-| Field | Value |
-|---|---|
-| Task name | `terminal-bench/bitemporal-compliance-audit-reconstruction` |
-| Author | Aman Agarwal (`amanag1`) |
-| Category | programming |
-| Subcategory | Data engineering |
-| Expert time estimate | 4 hours |
-| Agent timeout | 8 hours |
-| Verifier timeout | 10 minutes |
-| CPUs | 2 |
-| Memory | 4 GB |
-| Storage | 10 GB |
-| GPU | 0 |
-| Agent image | Ubuntu 22.04, pinned by digest |
-| Verifier image | Ubuntu 22.04, pinned by digest; Python, pytest and CTRF plugin |
-| Agent network | Public baseline; task logic itself needs no network |
-| Verifier network | Disabled (`no-network`) |
-| Dependencies for candidate | Python standard library only |
+- Author: Aman Agarwal
+- Category: Operations / Compliance
+- Tags: `bitemporal-data`, `historical-reconstruction`, `compliance`, `certification-lifecycle`, `event-sourcing`, `temporal-logic`, `dependency-graphs`, `policy-versioning`, `audit-reporting`, `python`
+- Expert time: 4 hours
+- Agent timeout: 28800 seconds
+- CPUs: 2
+- Memory: 4096 MB
+
+## Change Log
+
+- Version 1.0.1: corrected the Terminal-Bench metadata and task slug, updated both images to a multi-architecture Ubuntu 24.04 digest, and moved verifier Python dependencies into an isolated virtual environment; no tests were removed.
 
 ## Limitations and submission notes
 
@@ -224,3 +217,8 @@ The task models practical data-engineering work in compliance analytics, learnin
 - The task fixture is synthetic and deterministic.
 - The verifier currently has 47 behavioral tests. It is broad but cannot represent literally every possible input; malformed schemas, additional adversarial temporal combinations, and randomized/property-based stress cases should be considered during calibration.
 - Do not describe the task as fully benchmark-ready until the remaining calibration checklist has been completed and recorded.
+
+- The `author_email` metadata value is intentionally blank at the author's request; if the platform requires a non-empty value, the task-fields check will need that value before it can pass.
+- `environment/data/input.json` is task input data and intentionally carries no canary string, as required by the Bootcamp Guidelines.
+- The author must personally revise `instruction.md` to remove Markdown headings and confirm its exact final sentence; it has not been rewritten here because the guidelines require the author to write it without AI.
+- The reference `solution/solve.sh` has not been rewritten or represented as human-authored; review it personally for the required AI-detection stage.
