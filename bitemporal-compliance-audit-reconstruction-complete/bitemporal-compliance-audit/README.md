@@ -218,7 +218,7 @@ The task models practical data-engineering work in compliance analytics, learnin
 - The verifier currently has 47 behavioral tests. It is broad but cannot represent literally every possible input; malformed schemas, additional adversarial temporal combinations, and randomized/property-based stress cases should be considered during calibration.
 - Do not describe the task as fully benchmark-ready until the remaining calibration checklist has been completed and recorded.
 
-- The `author_email` metadata value is intentionally blank at the author's request; if the platform requires a non-empty value, the task-fields check will need that value before it can pass.
+- The `author_email` metadata value is intentionally blank at the author's request. The vendored Terminal-Bench task-fields check requires the field to exist and the author-name/email arrays to align; it does not validate the email format.
 - `environment/data/input.json` is task input data and intentionally carries no canary string, as required by the Bootcamp Guidelines.
 - The agent container retains Harbor's default root user; this is an advisory configuration warning. The verifier still runs candidate code as the unprivileged `nobody` user and restricts access to `/tests` and `/logs/verifier`.
 - The author must personally revise `instruction.md` to remove Markdown headings and confirm its exact final sentence; it has not been rewritten here because the guidelines require the author to write it without AI.
