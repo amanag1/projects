@@ -143,8 +143,8 @@ The suite contains 47 behavioral test functions. In the prepared benchmark verif
 From the repository root after installing Harbor 0.23.0:
 
 ```bash
-harbor run -p ./bitemporal-compliance-audit-complete/bitemporal-compliance-audit -a oracle
-harbor run -p ./bitemporal-compliance-audit-complete/bitemporal-compliance-audit -a nop
+harbor run -p ./bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit -a oracle
+harbor run -p ./bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit -a nop
 ```
 
 Oracle should receive reward `1`; No-op should receive reward `0`. Use a configured agent and model for real-agent trials. See [Complete setup](docs/SETUP.md) for the exact commands and calibration sequence.

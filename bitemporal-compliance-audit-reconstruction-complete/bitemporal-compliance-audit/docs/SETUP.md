@@ -74,14 +74,14 @@ From a terminal:
 
 ```bash
 git clone https://github.com/amanag1/projects.git
-cd projects/bitemporal-compliance-audit-complete/bitemporal-compliance-audit
+cd projects/bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit
 ```
 
 If you already cloned the repository, update it and enter the task folder:
 
 ```bash
 git pull origin main
-cd bitemporal-compliance-audit-complete/bitemporal-compliance-audit
+cd bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit
 ```
 
 ## 4. Create a local Python environment
@@ -284,19 +284,19 @@ If `harbor` is not found, ensure the uv tool bin directory is on `PATH`, then op
 From the **repository root**, run the Oracle reference solution:
 
 ```bash
-harbor run -p ./bitemporal-compliance-audit-complete/bitemporal-compliance-audit -a oracle
+harbor run -p ./bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit -a oracle
 ```
 
 Run the No-op agent to confirm that an empty solution fails:
 
 ```bash
-harbor run -p ./bitemporal-compliance-audit-complete/bitemporal-compliance-audit -a nop
+harbor run -p ./bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit -a nop
 ```
 
 To evaluate a configured real agent, use its installed agent name and provider/model identifier:
 
 ```bash
-harbor run -p ./bitemporal-compliance-audit-complete/bitemporal-compliance-audit -a <agent-name> -m <provider/model>
+harbor run -p ./bitemporal-compliance-audit-reconstruction-complete/bitemporal-compliance-audit -a <agent-name> -m <provider/model>
 ```
 
 The local-task `--path` option and the `oracle`/`nop` agent names are documented Harbor CLI options; still check `harbor run --help` for the exact installed release. Record the Harbor version, exact command, backend, architecture, run ID, and result in `docs/TEST_REPORT.md` after execution. Oracle should pass; No-op should fail. Then run independent agent trials and review whether failures are caused by the intended temporal/dependency logic.
