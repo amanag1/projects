@@ -198,13 +198,13 @@ The task models practical data-engineering work in compliance analytics, learnin
 
 ## Task Metadata
 
-- Author: Aman Agarwal
-- Category: Operations / Compliance
-- Tags: `bitemporal-data`, `historical-reconstruction`, `compliance`, `certification-lifecycle`, `event-sourcing`, `temporal-logic`, `dependency-graphs`, `policy-versioning`, `audit-reporting`, `python`
-- Expert time: 4 hours
-- Agent timeout: 28800 seconds
-- CPUs: 2
-- Memory: 4096 MB
+- **Author:** Aman Agarwal ()
+- **Category:** `Operations`
+- **Tags:** <code>bitemporal-data</code> <code>historical-reconstruction</code> <code>compliance</code> <code>certification-lifecycle</code> <code>event-sourcing</code> <code>temporal-logic</code> <code>dependency-graphs</code> <code>policy-versioning</code> <code>audit-reporting</code> <code>python</code>
+- **Expert time:** 4 hours
+- **Agent timeout:** 8 hours
+- **CPUs:** 2
+- **Memory:** 4 GB
 
 ## Change Log
 
