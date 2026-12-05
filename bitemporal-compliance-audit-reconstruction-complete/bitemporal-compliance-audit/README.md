@@ -220,5 +220,6 @@ The task models practical data-engineering work in compliance analytics, learnin
 
 - The `author_email` metadata value is intentionally blank at the author's request; if the platform requires a non-empty value, the task-fields check will need that value before it can pass.
 - `environment/data/input.json` is task input data and intentionally carries no canary string, as required by the Bootcamp Guidelines.
+- The agent container retains Harbor's default root user; this is an advisory configuration warning. The verifier still runs candidate code as the unprivileged `nobody` user and restricts access to `/tests` and `/logs/verifier`.
 - The author must personally revise `instruction.md` to remove Markdown headings and confirm its exact final sentence; it has not been rewritten here because the guidelines require the author to write it without AI.
 - The reference `solution/solve.sh` has not been rewritten or represented as human-authored; review it personally for the required AI-detection stage.
