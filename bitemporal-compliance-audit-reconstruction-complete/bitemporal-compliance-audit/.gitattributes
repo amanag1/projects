@@ -1,0 +1,2 @@
+# Keep shell entrypoints executable with Linux-compatible shebangs in every checkout/archive.
+*.sh text eol=lf

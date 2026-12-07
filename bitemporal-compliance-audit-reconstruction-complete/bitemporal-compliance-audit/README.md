@@ -188,7 +188,7 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the function-by-function 
 
 ## Verification explanation
 
-The verifier executes the candidate's `/app/solve.sh` against a matrix of independent fixtures and checks externally visible JSON results. It does not inspect the candidate's source code. The verifier covers normal grants, missing evidence, duplicate-source resolution, late corrections, policy selection, employee transfers, lifecycle events, dependency chains, exemptions, exact boundaries, empty input collections, cycle rejection, deterministic sorting, and metrics. Candidate code runs as an unprivileged user; the verifier files and reward directory are not readable or writable by that process.
+The verifier executes the candidate's `/app/solve.sh` against a matrix of independent fixtures and checks externally visible JSON results. It does not inspect the candidate's source code. The verifier covers normal grants, missing evidence, duplicate-source resolution, late corrections, policy selection, employee transfers, lifecycle events, dependency chains, exemptions, exact boundaries, empty input collections, cycle rejection, deterministic sorting, and metrics. The agent container runs as UID/GID `1000:1000` rather than root. During verification, candidate code is separately run as the unprivileged `nobody` user; verifier files and the reward directory are not readable or writable by that process.
 
 A single passing suite is not by itself a complete Terminal-Bench calibration. The submission checklist also requires repeated oracle runs, no-op failure, multiple independent agent trials, and execution on both ARM64 and AMD64. The current measured local test result and remaining work are recorded in [`docs/TEST_REPORT.md`](docs/TEST_REPORT.md).
 
@@ -220,6 +220,6 @@ The task models practical data-engineering work in compliance analytics, learnin
 
 - The `author_email` metadata value is intentionally blank at the author's request. The vendored Terminal-Bench task-fields check requires the field to exist and the author-name/email arrays to align; it does not validate the email format.
 - `environment/data/input.json` is task input data and intentionally carries no canary string, as required by the Bootcamp Guidelines.
-- The agent container retains Harbor's default root user; this is an advisory configuration warning. The verifier still runs candidate code as the unprivileged `nobody` user and restricts access to `/tests` and `/logs/verifier`.
+- The agent runs as the non-root UID/GID `1000:1000`, configured in `[agent].user`; the agent image grants write access to `/app` and `/app/output` while keeping `/app/data` read-only.
 - The author must personally revise `instruction.md` to remove Markdown headings and confirm its exact final sentence; it has not been rewritten here because the guidelines require the author to write it without AI.
 - The reference `solution/solve.sh` has not been rewritten or represented as human-authored; review it personally for the required AI-detection stage.

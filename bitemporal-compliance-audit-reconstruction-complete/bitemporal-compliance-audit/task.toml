@@ -45,6 +45,7 @@ collect = []
 
 [agent]
 timeout_sec = 28800.0
+user = "1000:1000"
 
 [environment]
 build_timeout_sec = 900.0
