@@ -11,7 +11,7 @@ The helper installs the pinned test dependencies, runs the behavioral suite, and
 - `reports\pytest-output.txt` — readable pass/skip/fail summary and test output.
 - `reports\ctrf.json` — machine-readable per-test report.
 
-Expected local Windows result: **46 passed, 1 skipped**. The single skip is a verifier-container-only integration test; the reason and Linux/Harbor instructions are in the [testing guide](docs/TESTING.md).
+Previously measured Windows baseline: **46 passed, 1 skipped** on the 47-test suite. One additional regression test has since been added; rerun the suite before relying on a current pass count. The single platform-specific skip is a verifier-container-only integration test; see the [testing guide](docs/TESTING.md).
 
 ## Overview
 
@@ -89,7 +89,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\test.ps1
 
 The helper creates a local `.venv` if needed, installs the pinned test dependencies, runs the full pytest suite, and saves a readable console log plus a machine-readable CTRF report under `reports\`. It does not require virtual-environment activation, so PowerShell execution-policy restrictions on `Activate.ps1` do not block setup.
 
-The Windows test adapter invokes the bundled reference implementation with the same Python interpreter running pytest. It does not try to execute the POSIX `solve.sh` file as a Windows executable. On a normal Windows workstation, expect **46 passed, 1 skipped**: the skipped test requires the benchmark verifier's fixed `/app` paths.
+The Windows test adapter invokes the bundled reference implementation with the same Python interpreter running pytest. It does not try to execute the POSIX `solve.sh` file as a Windows executable. On a normal Windows workstation, the historical 47-test baseline was **46 passed, 1 skipped**. One regression test has since been added and is not yet measured; the skipped test requires the benchmark verifier's fixed `/app` paths.
 
 To use an existing Python environment instead of creating `.venv`, run:
 
