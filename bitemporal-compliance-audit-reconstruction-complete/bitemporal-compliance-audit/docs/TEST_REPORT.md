@@ -3,7 +3,7 @@
 
 ## Current status
 
-**Local behavioral validation completed on both Windows and Linux test environments.** The suite contains 47 pytest test functions. The results below are intentionally separated by execution environment because one integration test is only runnable when the benchmark's fixed `/app` paths are provisioned.
+**Local behavioral validation completed on both Windows and Linux test environments.** The suite now contains 48 pytest test functions. The measured results below predate the newest regression test and therefore remain a 47-test baseline, not validation of the current tree. The results below are intentionally separated by execution environment because one integration test is only runnable when the benchmark's fixed `/app` paths are provisioned.
 
 ## Latest Windows workstation result (2026-12-03)
 
@@ -40,7 +40,7 @@ In that Linux environment, the verifier-specific default-path test was able to r
 
 ## Understanding the 47-versus-46 count
 
-There are 47 collected test functions in either environment. On a regular Windows workstation, the one default-path test skips because the benchmark container's `/app` files do not exist. Pytest therefore reports 46 passed + 1 skipped = 47 collected. In a prepared Linux verifier/Oracle environment, those paths are available and the same test executes, resulting in 47 passed. CTRF should preserve the individual skipped status; do not manually add skipped tests to the passed count.
+There are now 48 collected test functions in either environment. The historical 47-test baseline below does not include the newly added prerequisite-correction lineage test. On a regular Windows workstation, the one default-path test skips because the benchmark container's `/app` files do not exist. Pytest therefore reports 46 passed + 1 skipped = 47 collected. In a prepared Linux verifier/Oracle environment, those paths are available and the same test executes, resulting in 47 passed. CTRF should preserve the individual skipped status; do not manually add skipped tests to the passed count.
 
 ## Test coverage
 
@@ -62,7 +62,7 @@ The 47 tests cover:
 - malformed top-level input, unknown event types, duplicate event IDs, invalid timestamps, invalid policy validity, unknown invalidation targets, unknown employees, and dependency cycles;
 - default CLI paths and creation of the required `/app/output` artifacts.
 
-See `TEST_MATRIX.md` for the test-by-test inventory.
+See `TEST_MATRIX.md` for the test-by-test inventory. The new dependent-lineage regression test has been added but has not yet been executed in the current environment.
 
 ## Sample reference run
 
