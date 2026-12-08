@@ -136,7 +136,7 @@ The command creates `certification_status.json`, `audit_differences.json`, and `
 
 The reference implementation is for task-author review and local smoke tests. It is **not copied into the agent's task image** and must not be used as a shortcut by a submitted agent solution.
 
-The suite contains 47 behavioral test functions. In the prepared benchmark verifier container, all 47 are expected to run. The one default-path integration test is intentionally skipped on a normal local workstation because the verifier-only `/app` files are not present. See [Testing guide](docs/TESTING.md), [Setup guide](docs/SETUP.md), and [Test matrix](docs/TEST_MATRIX.md).
+The suite contains 48 behavioral test functions. In the prepared benchmark verifier container, all 47 are expected to run. The one default-path integration test is intentionally skipped on a normal local workstation because the verifier-only `/app` files are not present. See [Testing guide](docs/TESTING.md), [Setup guide](docs/SETUP.md), and [Test matrix](docs/TEST_MATRIX.md).
 
 ## Run with Harbor
 
@@ -209,17 +209,18 @@ The task models practical data-engineering work in compliance analytics, learnin
 ## Change Log
 
 - Version 1.0.1: corrected the Terminal-Bench metadata and task slug, updated both images to a multi-architecture Ubuntu 24.04 digest, and moved verifier Python dependencies into an isolated virtual environment; no tests were removed.
+- Version 1.0.2: fixed prerequisite evidence lineage in grant and reinstatement intervals, added a regression test for late corrections cascading into dependent audit differences, and retained all existing tests.
 
 ## Limitations and submission notes
 
 - Policies are structured JSON; natural-language policy interpretation is intentionally out of scope.
 - Employee and course identifiers are exact; fuzzy entity resolution is out of scope.
 - The task fixture is synthetic and deterministic.
-- The verifier currently has 47 behavioral tests. It is broad but cannot represent literally every possible input; malformed schemas, additional adversarial temporal combinations, and randomized/property-based stress cases should be considered during calibration.
+- The verifier currently has 48 behavioral tests. It is broad but cannot represent literally every possible input; malformed schemas, additional adversarial temporal combinations, and randomized/property-based stress cases should be considered during calibration.
 - Do not describe the task as fully benchmark-ready until the remaining calibration checklist has been completed and recorded.
 
 - The `author_email` metadata value is intentionally blank at the author's request. The vendored Terminal-Bench task-fields check requires the field to exist and the author-name/email arrays to align; it does not validate the email format.
 - `environment/data/input.json` is task input data and intentionally carries no canary string, as required by the Bootcamp Guidelines.
 - The agent runs as the non-root UID/GID `1000:1000`, configured in `[agent].user`; the agent image grants write access to `/app` and `/app/output` while keeping `/app/data` read-only.
-- The author must personally revise `instruction.md` to remove Markdown headings and confirm its exact final sentence; it has not been rewritten here because the guidelines require the author to write it without AI.
-- The reference `solution/solve.sh` has not been rewritten or represented as human-authored; review it personally for the required AI-detection stage.
+- `instruction.md` was reviewed to align its stated restrictions with behavior the verifier can actually enforce; the author should rewrite the final wording personally before submission to comply with the Bootcamp authorship rule.
+- `solution/solve.sh` was corrected by the author in the preceding commit. The Bootcamp AI Detection stage still needs to be run on that file.
