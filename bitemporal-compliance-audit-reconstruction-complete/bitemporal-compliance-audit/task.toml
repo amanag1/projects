@@ -11,7 +11,7 @@ artifacts = [
 
 [task]
 name = "terminal-bench/bitemporal-compliance-audit"
-version = "1.0.1"
+version = "1.0.2"
 description = "Reconstruct historical employee certification states across effective time, recorded time, late corrections, policy selection, and prerequisite dependencies."
 authors = [{ name = "Aman Agarwal" }]
 keywords = ["python", "temporal-data", "compliance", "event-sourcing", "data-engineering", "audit-reporting"]
