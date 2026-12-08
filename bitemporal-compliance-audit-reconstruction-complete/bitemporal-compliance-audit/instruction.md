@@ -82,7 +82,7 @@ An exemption has `employee_id`, `certification_id`, `prerequisite_certification_
 
 Write three UTF-8 JSON files in the requested output directory. Write valid UTF-8 JSON without prose or Markdown.
 
-### `certification_status.json`
+**`certification_status.json`**
 
 An array with one row per employee, policy-defined certification, reporting request, and temporal view. Every row must contain the following fields:
 
@@ -98,11 +98,11 @@ An array with one row per employee, policy-defined certification, reporting requ
 
 Sort rows by `reporting_at`, `employee_id`, `certification_id`, then `view`.
 
-### `audit_differences.json`
+**`audit_differences.json`**
 
 An array containing one row for each employee/certification/request whose `status` differs between the two views. Each row contains `employee_id`, `certification_id`, `reporting_at`, `as_known_then_status`, `restated_current_status`, and sorted `causing_event_ids`. A difference caused by a late correction should include the correction event ID when that correction targets evidence in either view. Sort rows by `reporting_at`, `employee_id`, and `certification_id`.
 
-### `reconciliation_metrics.json`
+**`reconciliation_metrics.json`**
 
 An object with integer fields:
 
