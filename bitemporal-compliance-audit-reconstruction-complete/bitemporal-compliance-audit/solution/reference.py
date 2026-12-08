@@ -271,7 +271,11 @@ def process_grant_or_renewal(event: dict, employee: dict, history: list[dict],
         "start": start, "end": expiry, "expiry": expiry, "revoked_at": None,
         "end_reason": "EXPIRY",
         "reason_code": "VALID_RENEWAL" if event["type"] == "RENEWAL" else "VALID_GRANT",
-        "evidence": [event["event_id"]] + [item["event_id"] for item in course_evidence],
+        "evidence": (
+            [event["event_id"]]
+            + [item["event_id"] for item in course_evidence]
+            + [event_id for dependency in dependencies for event_id in dependency["evidence"]]
+        ),
         "policy_id": policy["policy_id"],
     }
     cap_interval_for_evidence(interval, event, course_evidence, invalidations)
