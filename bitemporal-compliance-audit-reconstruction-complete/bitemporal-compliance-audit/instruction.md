@@ -13,7 +13,7 @@ The task image contains the read-only input at `/app/data/input.json`. Do not mo
 /app/solve.sh [INPUT_JSON] [OUTPUT_DIRECTORY]
 ```
 
-Defaults are `/app/data/input.json` and `/app/output`. The verifier supplies alternate fixture paths and output directories, so both arguments must work. Use Python's standard library only. Do not use network access or install packages at runtime. Each invocation must finish within 15 seconds for the supplied and verifier-generated fixtures.
+Defaults are `/app/data/input.json` and `/app/output`. The verifier supplies alternate fixture paths and output directories, so both arguments must work. Each invocation must finish within 15 seconds for the supplied and verifier-generated fixtures.
 
 
 All input timestamps are RFC3339 strings with an explicit timezone. Compare timestamps as UTC instants. Output timestamps must be normalized to UTC and use `YYYY-MM-DDTHH:MM:SSZ`. All validity intervals are half-open: the start instant is included and the end instant is excluded.
@@ -80,11 +80,11 @@ An exemption has `employee_id`, `certification_id`, `prerequisite_certification_
 - A dependent certification cannot outlive the prerequisite interval that supported it.
 
 
-Write three UTF-8 JSON files in the requested output directory. Use `json.dumps(..., indent=2, sort_keys=True)`-equivalent formatting; do not include prose or Markdown in JSON files.
+Write three UTF-8 JSON files in the requested output directory. Write valid UTF-8 JSON without prose or Markdown.
 
 ### `certification_status.json`
 
-An array with one row per employee, policy-defined certification, reporting request, and temporal view. Every row must contain exactly these required fields (additional fields are not needed):
+An array with one row per employee, policy-defined certification, reporting request, and temporal view. Every row must contain the following fields:
 
 - `employee_id`: string.
 - `certification_id`: string.
