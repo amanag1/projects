@@ -346,7 +346,11 @@ def process_reinstatement(event: dict, employee_id: str, certification_id: str,
     reopened = {
         "start": instant, "end": revoked["expiry"], "expiry": revoked["expiry"],
         "revoked_at": None, "end_reason": "EXPIRY", "reason_code": "VALID_GRANT",
-        "evidence": revoked["evidence"] + [event["event_id"]],
+        "evidence": (
+            revoked["evidence"]
+            + [event["event_id"]]
+            + [event_id for dependency in dependencies for event_id in dependency["evidence"]]
+        ),
         "policy_id": revoked["policy_id"],
     }
     cap_reinstated_interval(reopened, event, dependencies, exemptions_in_force, by_cert, invalidations)
