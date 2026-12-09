@@ -6,7 +6,6 @@ validation pipeline and does not require a third-party pytest reporting plugin.
 from __future__ import annotations
 
 import json
-import time
 from collections import Counter
 from pathlib import Path
 
@@ -23,8 +22,7 @@ def pytest_addoption(parser):
 
 
 def pytest_configure(config):
-    config._ctrf_started = time.time()
-    config._ctrf_reports = {}
+    _REPORTS.clear()
 
 
 def pytest_runtest_logreport(report):
@@ -39,17 +37,10 @@ def pytest_runtest_logreport(report):
 
 
 def pytest_configure_entry(report):
-    # pytest_configure stores this mapping on the active Config object. The
-    # plugin manager exposes it through the report's session-independent hook
-    # relay, so use the module-level registry populated by pytest_configure.
     key = report.nodeid
-    if key not in _REPORTS:
-        _REPORTS[key] = {
-            "name": key,
-            "duration": 0.0,
-            "phases": [],
-        }
-    return _REPORTS[key]
+    return _REPORTS.setdefault(
+        key, {"name": key, "duration": 0.0, "phases": []}
+    )
 
 
 _REPORTS = {}
