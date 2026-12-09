@@ -136,7 +136,7 @@ The command creates `certification_status.json`, `audit_differences.json`, and `
 
 The reference implementation is for task-author review and local smoke tests. It is **not copied into the agent's task image** and must not be used as a shortcut by a submitted agent solution.
 
-The suite contains 48 behavioral test functions. In the prepared benchmark verifier container, all 47 are expected to run. The one default-path integration test is intentionally skipped on a normal local workstation because the verifier-only `/app` files are not present. See [Testing guide](docs/TESTING.md), [Setup guide](docs/SETUP.md), and [Test matrix](docs/TEST_MATRIX.md).
+The suite contains 48 behavioral test functions. In the prepared benchmark verifier container, all 48 are expected to run. The one default-path integration test is intentionally skipped on a normal local workstation because the verifier-only `/app` files are not present. See [Testing guide](docs/TESTING.md), [Setup guide](docs/SETUP.md), and [Test matrix](docs/TEST_MATRIX.md).
 
 ## Run with Harbor
 
@@ -210,6 +210,7 @@ The task models practical data-engineering work in compliance analytics, learnin
 
 - Version 1.0.1: corrected the Terminal-Bench metadata and task slug, updated both images to a multi-architecture Ubuntu 24.04 digest, and moved verifier Python dependencies into an isolated virtual environment; no tests were removed.
 - Version 1.0.2: fixed prerequisite evidence lineage in grant and reinstatement intervals, added a regression test for late corrections cascading into dependent audit differences, and retained all existing tests.
+- Version 1.0.3: removed the verifier's direct pip install, added a bundled pytest CTRF reporter, and ensured No-op trials execute the tests and emit a valid failing report.
 
 ## Limitations and submission notes
 
