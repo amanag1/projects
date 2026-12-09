@@ -26,7 +26,7 @@ def pytest_configure(config):
 
 
 def pytest_runtest_logreport(report):
-    entry = pytest_configure_entry(report)
+    entry = _get_test_entry(report)
     entry["duration"] += max(0.0, float(report.duration))
     if report.failed:
         entry["phases"].append("failed")
@@ -36,7 +36,7 @@ def pytest_runtest_logreport(report):
         entry["phases"].append("passed")
 
 
-def pytest_configure_entry(report):
+def _get_test_entry(report):
     key = report.nodeid
     return _REPORTS.setdefault(
         key, {"name": key, "duration": 0.0, "phases": []}
