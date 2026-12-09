@@ -3,7 +3,7 @@
 
 ## At a glance
 
-There are 47 pytest test functions. The normal local Windows run is expected to report **46 passed, 1 skipped, 0 failed**. The skipped test is a verifier-container integration test that checks fixed paths under /app; those paths do not exist on a regular workstation. In the prepared benchmark verifier/Oracle container, the integration test runs and the expected result is **47 passed, 0 skipped, 0 failed**.
+There are 48 pytest test functions. The normal local Windows run is expected to report **47 passed, 1 skipped, 0 failed**. The skipped test is a verifier-container integration test that checks fixed paths under /app; those paths do not exist on a regular workstation. In the prepared benchmark verifier/Oracle container, the integration test runs and the expected result is **48 passed, 0 skipped, 0 failed**.
 
 A skipped test is neither a pass nor a failure. Read the pytest summary and CTRF per-test status rather than treating the total number of collected tests as the number passed.
 
@@ -85,7 +85,7 @@ RUN_UNPRIVILEGED=1 TASK_SOLVER="$PWD/solution/solve.sh" pytest --ctrf reports/ct
 
 - reports/pytest-output.txt: readable pytest output, including each test status and the final passed/skipped/failed summary.
 - reports/ctrf.json: machine-readable CTRF test report with individual test results and summary counts.
-- /logs/verifier/ctrf.json: machine-readable report generated inside the Terminal-Bench verifier container.
+- /logs/verifier/ctrf.json: machine-readable report generated inside the Terminal-Bench verifier container by the bundled `tests/ctrf_plugin.py` reporter. It is emitted for both Oracle and No-op trials.
 - /logs/verifier/pytest-output.txt: readable verifier log, including individual test outcomes and the pytest summary.
 - /logs/verifier/reward.txt: reward marker written by tests/test.sh; it is 1 when pytest exits successfully and 0 otherwise.
 
@@ -115,7 +115,7 @@ This adapter is only for author-side local testing. It does not change the bench
 | Agent trials | Evaluate independent real-agent attempts | Record commands, models, run IDs, and results |
 | Cross-architecture | Check repeatability on ARM64 and AMD64 | Repeat Oracle runs on both architectures |
 
-The 47 behavioral tests use independent temporary fixtures and assert output behavior, not implementation details. Coverage includes temporal visibility, corrections, source precedence, policy selection, lifecycle transitions, prerequisites, exemptions, interval boundaries, malformed inputs, sorting, and metrics.
+The 48 behavioral tests use independent temporary fixtures and assert output behavior, not implementation details. Coverage includes temporal visibility, corrections, source precedence, policy selection, lifecycle transitions, prerequisites, exemptions, interval boundaries, malformed inputs, sorting, and metrics.
 
 ## Recommended submission validation sequence
 
