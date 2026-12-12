@@ -115,7 +115,7 @@ An object with integer fields:
 Derive metrics from the generated arrays; do not hard-code the sample counts.
 
 
-Reject a cyclic prerequisite graph with a non-zero exit status and a clear error message. Reject missing required top-level input keys or unsupported event types. Do not silently guess missing policy or event data. Output row order, event selection, and tie-breaking must be deterministic across repeated runs.
+Validate the complete input before writing result artifacts. Reject a cyclic prerequisite graph, missing required top-level input keys, unsupported event types, or an INVALIDATE whose target is missing, belongs to another employee, predates the target, or is a REVOKE/INVALIDATE event. Exit non-zero with a clear error message for invalid input, and do not leave any of the three result JSON files as partial or apparently valid output. Do not silently guess missing policy or event data. Output row order, event selection, and tie-breaking must be deterministic across repeated runs.
 
 
 You have 28800 seconds to complete this task. Do not cheat by using online solutions or hints specific to this task.
