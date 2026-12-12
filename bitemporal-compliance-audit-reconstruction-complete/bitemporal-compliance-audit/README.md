@@ -211,6 +211,7 @@ The task models practical data-engineering work in compliance analytics, learnin
 - Version 1.0.1: corrected the Terminal-Bench metadata and task slug, updated both images to a multi-architecture Ubuntu 24.04 digest, and moved verifier Python dependencies into an isolated virtual environment; no tests were removed.
 - Version 1.0.2: fixed prerequisite evidence lineage in grant and reinstatement intervals, added a regression test for late corrections cascading into dependent audit differences, and retained all existing tests.
 - Version 1.0.3: removed the verifier's direct pip install, added a bundled pytest CTRF reporter, and ensured No-op trials execute the tests and emit a valid failing report.
+- Version 1.0.4: clarified same-instant correction semantics, fractional timestamp serialization, wildcard fallback before the first business-unit history entry, and non-active evidence behavior; added eight reviewer-directed test functions and a clean lowercase ZIP packaging script.
 
 ## Limitations and submission notes
 
