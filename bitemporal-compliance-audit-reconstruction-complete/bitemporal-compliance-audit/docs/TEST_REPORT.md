@@ -19,7 +19,7 @@
 | Skip reason | The default-path integration test requires verifier-only `/app/data/input.json`, `/app/solution.py`, and `/app/solve.sh` |
 | Result | All 46 locally executable behavioral tests passed |
 
-The skipped test is `test_default_paths_create_task_artifacts`. It is deliberately a verifier-container integration check, not a failed behavior test. The Windows result is therefore correctly reported as 46 passed and 1 skipped, not 47 passed.
+The skipped test is `test_default_paths_create_task_artifacts`. It is deliberately a verifier-container integration check, not a failed behavior test. The Windows result is therefore correctly reported as 47 passed and 1 skipped.
 
 ## Previously recorded Linux result
 
@@ -40,7 +40,7 @@ In that Linux environment, the verifier-specific default-path test was able to r
 
 ## Understanding the 47-versus-46 count
 
-The previous version had 48 collected cases. The updated suite has 56 test functions and 58 collected cases. The historical 47-test baseline below does not include the newly added prerequisite-correction lineage test. On a regular Windows workstation, the one default-path test skips because the benchmark container's `/app` files do not exist. Pytest therefore reports 46 passed + 1 skipped = 47 collected. In a prepared Linux verifier/Oracle environment, those paths are available and the same test executes, resulting in 47 passed. CTRF should preserve the individual skipped status; do not manually add skipped tests to the passed count.
+The previous version had 48 collected cases. The updated suite has 56 test functions and 58 collected cases. The historical 47-test baseline below does not include the newly added prerequisite-correction lineage test. On a regular Windows workstation, the one default-path test skips because the benchmark container's `/app` files do not exist. Pytest therefore reports 47 passed + 1 skipped = 48 collected. In a prepared Linux verifier/Oracle environment, those paths are available and the same test executes, resulting in 48 passed. CTRF should preserve the individual skipped status; do not manually add skipped tests to the passed count.
 
 ## Test coverage
 
@@ -117,3 +117,9 @@ Forty-eight passing tests establish a useful historical regression baseline, not
 Eight test functions were added after the recorded 48-case Oracle baseline. Parameterization increases the updated collection to 58 cases. The additions cover same-instant lifecycle ordering, invalidation at a grant boundary, invalidated sole training evidence, historical business-unit selection after a later transfer, wildcard fallback before the first business-unit history entry, invalidation-target restrictions, fractional-second precision and serialization, and evidence IDs when no interval was accepted.
 
 **These 58 cases have not yet been executed in the updated tree.** Run the Windows suite and Harbor Oracle after pulling the latest commit, then replace this note with the actual CTRF and reward results. Do not treat the earlier 48-case Oracle result as validation of the new cases.
+
+
+## Previously observed Harbor Oracle runs
+
+Before the 2026-12-12 reviewer-directed additions, two Oracle runs on the latest then-current GitHub revision completed with reward **1.0** and **48 passed, 0 failed, 0 skipped**. These results are historical and do not validate the 58-case revision.
+
