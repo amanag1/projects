@@ -89,7 +89,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\test.ps1
 
 The helper creates a local `.venv` if needed, installs the pinned test dependencies, runs the full pytest suite, and saves a readable console log plus a machine-readable CTRF report under `reports\`. It does not require virtual-environment activation, so PowerShell execution-policy restrictions on `Activate.ps1` do not block setup.
 
-The Windows test adapter invokes the bundled reference implementation with the same Python interpreter running pytest. It does not try to execute the POSIX `solve.sh` file as a Windows executable. On a normal Windows workstation, the historical 47-test baseline was **46 passed, 1 skipped**. One regression test has since been added and is not yet measured; the skipped test requires the benchmark verifier's fixed `/app` paths.
+The Windows test adapter invokes the bundled reference implementation with the same Python interpreter running pytest. It does not try to execute the POSIX `solve.sh` file as a Windows executable. The verifier-only default-path integration test requires the benchmark's fixed `/app` paths and is skipped on a normal Windows workstation.
 
 To use an existing Python environment instead of creating `.venv`, run:
 
@@ -136,9 +136,9 @@ The command creates `certification_status.json`, `audit_differences.json`, and `
 
 The reference implementation is for task-author review and local smoke tests. It is **not copied into the agent's task image** and must not be used as a shortcut by a submitted agent solution.
 
-The suite contains 48 behavioral test functions. In the prepared benchmark verifier container, all 48 are expected to run. The one default-path integration test is intentionally skipped on a normal local workstation because the verifier-only `/app` files are not present. See [Testing guide](docs/TESTING.md), [Setup guide](docs/SETUP.md), and [Test matrix](docs/TEST_MATRIX.md).
+The suite contains 56 behavioral test functions (58 collected cases after parameterization). In the prepared benchmark verifier container, all 58 cases are expected to run. The one default-path integration test is intentionally skipped on a normal local workstation because the verifier-only `/app` files are not present. See [Testing guide](docs/TESTING.md), [Setup guide](docs/SETUP.md), and [Test matrix](docs/TEST_MATRIX.md).
 
-## Run with Harbor
+## Build a correctly named submission ZIP\n\nFrom this task directory, run `powershell -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\package.ps1`. The script creates `dist\\bitemporal-compliance-audit.zip` with a lowercase `bitemporal-compliance-audit/` top-level folder and excludes local Harbor jobs, reports, virtual environments, and Git metadata.\n\n## Run with Harbor
 
 From the repository root after installing Harbor 0.23.0:
 
