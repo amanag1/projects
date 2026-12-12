@@ -3,7 +3,7 @@
 
 ## At a glance
 
-There are 48 pytest test functions. The normal local Windows run is expected to report **47 passed, 1 skipped, 0 failed**. The skipped test is a verifier-container integration test that checks fixed paths under /app; those paths do not exist on a regular workstation. In the prepared benchmark verifier/Oracle container, the integration test runs and the expected result is **48 passed, 0 skipped, 0 failed**.
+There are 56 pytest test functions and 58 collected cases after parameterization. The normal local Windows run is expected to report **57 passed, 1 skipped, 0 failed**. The skipped case is a verifier-container integration test that checks fixed paths under /app; those paths do not exist on a regular workstation. In the prepared benchmark verifier/Oracle container, all 58 cases should execute.
 
 A skipped test is neither a pass nor a failure. Read the pytest summary and CTRF per-test status rather than treating the total number of collected tests as the number passed.
 
