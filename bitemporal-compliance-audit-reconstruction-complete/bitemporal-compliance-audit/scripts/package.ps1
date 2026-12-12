@@ -13,7 +13,7 @@ $Excluded = @(".git", ".venv", "dist", "jobs", "reports", "__pycache__", ".pytes
 Get-ChildItem -LiteralPath $TaskRoot -Force |
     Where-Object { $_.Name -notin $Excluded } |
     ForEach-Object {
-        Copy-Item -LiteralPath $_.FullName -Destination $PackageRoot -Recurse -Force
+        Copy-Item -LiteralPath $_.FullName -Destination (Join-Path $PackageRoot $_.Name) -Recurse -Force
     }
 
 if (Test-Path -LiteralPath $Archive) {
