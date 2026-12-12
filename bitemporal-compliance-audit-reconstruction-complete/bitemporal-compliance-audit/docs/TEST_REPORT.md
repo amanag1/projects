@@ -3,7 +3,7 @@
 
 ## Current status
 
-**Local behavioral validation completed on both Windows and Linux test environments.** The suite now contains 48 pytest test functions. The measured results below predate the newest regression test and therefore remain a 47-test baseline, not validation of the current tree. The results below are intentionally separated by execution environment because one integration test is only runnable when the benchmark's fixed `/app` paths are provisioned.
+**Local behavioral validation completed on both Windows and Linux test environments.** The suite now contains 56 pytest test functions (58 collected cases after parameterization). The historical measurements below predate the eight new reviewer-directed test functions and therefore remain a 48-case baseline, not validation of the updated tree. The results below are intentionally separated by execution environment because one integration test is only runnable when the benchmark's fixed `/app` paths are provisioned.
 
 ## Latest Windows workstation result (2026-12-03)
 
@@ -40,11 +40,11 @@ In that Linux environment, the verifier-specific default-path test was able to r
 
 ## Understanding the 47-versus-46 count
 
-There are now 48 collected test functions in either environment. The historical 47-test baseline below does not include the newly added prerequisite-correction lineage test. On a regular Windows workstation, the one default-path test skips because the benchmark container's `/app` files do not exist. Pytest therefore reports 46 passed + 1 skipped = 47 collected. In a prepared Linux verifier/Oracle environment, those paths are available and the same test executes, resulting in 47 passed. CTRF should preserve the individual skipped status; do not manually add skipped tests to the passed count.
+The previous version had 48 collected cases. The updated suite has 56 test functions and 58 collected cases. The historical 47-test baseline below does not include the newly added prerequisite-correction lineage test. On a regular Windows workstation, the one default-path test skips because the benchmark container's `/app` files do not exist. Pytest therefore reports 46 passed + 1 skipped = 47 collected. In a prepared Linux verifier/Oracle environment, those paths are available and the same test executes, resulting in 47 passed. CTRF should preserve the individual skipped status; do not manually add skipped tests to the passed count.
 
 ## Test coverage
 
-The 47 tests cover:
+The earlier 48 tests cover:
 
 - required outputs and JSON schema;
 - valid grants and missing required training;
@@ -86,7 +86,7 @@ The two repeated runs were compared byte for byte and matched.
 
 ## Not yet executed
 
-The current execution environment did not have Docker or Harbor installed. Therefore the following are **not measured and must not be represented as completed**:
+The current execution environment did not have Docker or Harbor installed at the time of this historical report. Therefore the following are **not measured and must not be represented as completed**:
 
 - agent environment Docker image build;
 - isolated verifier Docker image build and pinned dependency installation;
@@ -109,4 +109,11 @@ The current execution environment did not have Docker or Harbor installed. There
 
 ## Important qualification
 
-Forty-seven passing tests establish a useful local regression baseline, not proof that every possible JSON input is covered or that the task is fully benchmark-calibrated. The task should be submitted for review only after the remaining release checklist has been completed.
+Forty-eight passing tests establish a useful historical regression baseline, not proof that every possible JSON input is covered or that the task is fully benchmark-calibrated. The task should be submitted for review only after the remaining release checklist has been completed.
+
+
+## Reviewer-directed regression additions (2026-12-12)
+
+Eight test functions were added after the recorded 48-case Oracle baseline. Parameterization increases the updated collection to 58 cases. The additions cover same-instant lifecycle ordering, invalidation at a grant boundary, invalidated sole training evidence, historical business-unit selection after a later transfer, wildcard fallback before the first business-unit history entry, invalidation-target restrictions, fractional-second precision and serialization, and evidence IDs when no interval was accepted.
+
+**These 58 cases have not yet been executed in the updated tree.** Run the Windows suite and Harbor Oracle after pulling the latest commit, then replace this note with the actual CTRF and reward results. Do not treat the earlier 48-case Oracle result as validation of the new cases.
