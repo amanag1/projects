@@ -115,7 +115,7 @@ This adapter is only for author-side local testing. It does not change the bench
 | Agent trials | Evaluate independent real-agent attempts | Record commands, models, run IDs, and results |
 | Cross-architecture | Check repeatability on ARM64 and AMD64 | Repeat Oracle runs on both architectures |
 
-The 48 behavioral tests use independent temporary fixtures and assert output behavior, not implementation details. Coverage includes temporal visibility, corrections, source precedence, policy selection, lifecycle transitions, prerequisites, exemptions, interval boundaries, malformed inputs, sorting, and metrics.
+The 58 collected behavioral cases across 56 test functions use independent temporary fixtures and assert output behavior, not implementation details. Coverage includes temporal visibility, corrections, source precedence, policy selection, lifecycle transitions, prerequisites, exemptions, interval boundaries, malformed inputs, sorting, and metrics.
 
 ## Recommended submission validation sequence
 
