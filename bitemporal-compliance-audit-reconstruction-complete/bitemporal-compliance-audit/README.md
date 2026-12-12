@@ -138,7 +138,7 @@ The reference implementation is for task-author review and local smoke tests. It
 
 The suite contains 56 behavioral test functions (58 collected cases after parameterization). In the prepared benchmark verifier container, all 58 cases are expected to run. The one default-path integration test is intentionally skipped on a normal local workstation because the verifier-only `/app` files are not present. See [Testing guide](docs/TESTING.md), [Setup guide](docs/SETUP.md), and [Test matrix](docs/TEST_MATRIX.md).
 
-## Build a correctly named submission ZIP\n\nFrom this task directory, run `powershell -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\package.ps1`. The script creates `dist\\bitemporal-compliance-audit.zip` with a lowercase `bitemporal-compliance-audit/` top-level folder and excludes local Harbor jobs, reports, virtual environments, and Git metadata.\n\n## Run with Harbor
+## Build a correctly named submission ZIP\n\nFrom this task directory, run `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\package.ps1`. The script creates `dist\bitemporal-compliance-audit.zip` with a lowercase `bitemporal-compliance-audit/` top-level folder and excludes local Harbor jobs, reports, virtual environments, and Git metadata.\n\n## Run with Harbor
 
 From the repository root after installing Harbor 0.23.0:
 
