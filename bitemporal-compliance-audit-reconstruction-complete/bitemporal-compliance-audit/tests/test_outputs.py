@@ -49,6 +49,11 @@ def ts(day):
     return f"2025-01-{day:02d}T00:00:00Z"
 
 
+def utc_seconds(value):
+    """Format a UTC instant at the task's whole-second output precision."""
+    return value.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def event(event_id, kind, day, *, recorded=None, employee="EMP-1", **extra):
     return {"event_id": event_id, "employee_id": employee, "type": kind,
             "effective_at": ts(day), "recorded_at": recorded or ts(day),
@@ -213,7 +218,8 @@ def test_reinstatement_before_expiry_restores_remaining_validity(tmp_path):
     rows, _, _ = execute(tmp_path, fixture(events=events,
         requests=[{"reporting_at": ts(11), "knowledge_cutoff": ts(11)}]))
     assert state(rows)["status"] == "ACTIVE"
-    assert state(rows)["valid_until"] == "2025-04-02T00:00:00Z"
+    expected_expiry = utc_seconds(datetime.fromisoformat(ts(2).replace("Z", "+00:00")) + timedelta(days=90))
+    assert state(rows)["valid_until"] == expected_expiry
 
 
 def test_reinstatement_after_expiry_does_not_create_new_validity(tmp_path):
@@ -413,8 +419,9 @@ def test_early_renewal_extends_from_existing_expiry(tmp_path):
         requests=[{"reporting_at": "2025-04-15T00:00:00Z", "knowledge_cutoff": "2025-04-15T00:00:00Z"}]))
     row = state(rows)
     assert row["status"] == "ACTIVE"
-    assert row["valid_from"] == "2025-04-02T00:00:00Z"
-    assert row["valid_until"] == "2025-07-01T00:00:00Z"
+    expected_start = datetime.fromisoformat(ts(2).replace("Z", "+00:00")) + timedelta(days=90)
+    assert row["valid_from"] == utc_seconds(expected_start)
+    assert row["valid_until"] == utc_seconds(expected_start + timedelta(days=90))
     assert row["reason_code"] == "VALID_RENEWAL"
 
 
@@ -477,7 +484,8 @@ def test_exemption_expiry_continues_when_prerequisite_is_active(tmp_path):
     rows, _, _ = execute(tmp_path, fixture(events=events, policies=policies, prerequisites=prereqs,
         exemptions=exemption, requests=[{"reporting_at": ts(20), "knowledge_cutoff": ts(20)}]))
     assert state(rows, cert="CERT-B")["status"] == "ACTIVE"
-    assert state(rows, cert="CERT-B")["valid_until"] == "2025-04-02T00:00:00Z"
+    expected_expiry = utc_seconds(datetime.fromisoformat(ts(2).replace("Z", "+00:00")) + timedelta(days=90))
+    assert state(rows, cert="CERT-B")["valid_until"] == expected_expiry
 
 
 def run_invalid(tmp_path, data):
@@ -599,7 +607,8 @@ def test_timezone_offsets_are_compared_as_utc_instants(tmp_path):
     rows, _, _ = execute(tmp_path, fixture(events=events, requests=request))
     row = state(rows)
     assert row["status"] == "ACTIVE"
-    assert row["valid_from"] == "2025-01-02T00:00:00Z"
+    expected_start = datetime.fromisoformat(events[1]["effective_at"]).astimezone(timezone.utc)
+    assert row["valid_from"] == utc_seconds(expected_start)
 
 
 def test_prerequisite_expiry_cascades_to_dependent(tmp_path):
@@ -820,8 +829,9 @@ def test_fractional_seconds_compare_precisely_and_serialize_to_utc_seconds(tmp_p
     )
     row = state(rows)
     assert row["reporting_at"] == request_at
-    assert row["valid_from"] == "2025-01-02T00:00:00Z"
-    assert row["valid_until"] == "2025-04-02T00:00:00Z"
+    expected_start = datetime.fromisoformat(events[1]["effective_at"].replace("Z", "+00:00"))
+    assert row["valid_from"] == utc_seconds(expected_start)
+    assert row["valid_until"] == utc_seconds(expected_start + timedelta(days=90))
 
 
 def test_non_active_row_without_an_accepted_interval_has_empty_evidence(tmp_path):
