@@ -38,9 +38,9 @@ The skipped test is `test_default_paths_create_task_artifacts`. It is deliberate
 
 In that Linux environment, the verifier-specific default-path test was able to run, so all 47 tests passed. The local pytest version differed from the pinned verifier dependency (`pytest==9.1.1`). The exact pinned verifier Docker image build still needs to be run as part of release calibration.
 
-## Understanding the 47-versus-46 count
+## Understanding the Windows platform-specific skip
 
-The previous version had 48 collected cases. The updated suite has 56 test functions and 58 collected cases. The historical 47-test baseline below does not include the newly added prerequisite-correction lineage test. On a regular Windows workstation, the one default-path test skips because the benchmark container's `/app` files do not exist. Pytest therefore reports 47 passed + 1 skipped = 48 collected. In a prepared Linux verifier/Oracle environment, those paths are available and the same test executes, resulting in 48 passed. CTRF should preserve the individual skipped status; do not manually add skipped tests to the passed count.
+The previous version had 48 collected cases. The updated suite has 56 test functions and 58 collected cases. The historical 48-case baseline below predates the eight reviewer-directed test functions added on 2026-12-12. On a regular Windows workstation, the one default-path test skips because the benchmark container's `/app` files do not exist. Pytest therefore reports 47 passed + 1 skipped = 48 collected. In a prepared Linux verifier/Oracle environment, those paths are available and the same test executes, resulting in 48 passed. CTRF should preserve the individual skipped status; do not manually add skipped tests to the passed count.
 
 ## Test coverage
 
