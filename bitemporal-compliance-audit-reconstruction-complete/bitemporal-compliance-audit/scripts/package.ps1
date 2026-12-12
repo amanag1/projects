@@ -19,7 +19,13 @@ Get-ChildItem -LiteralPath $TaskRoot -Force |
 if (Test-Path -LiteralPath $Archive) {
     Remove-Item -LiteralPath $Archive -Force
 }
-Compress-Archive -Path $PackageRoot -DestinationPath $Archive -CompressionLevel Optimal
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+[System.IO.Compression.ZipFile]::CreateFromDirectory(
+    $PackageRoot,
+    $Archive,
+    [System.IO.Compression.CompressionLevel]::Optimal,
+    $true
+)
 Remove-Item -LiteralPath $Stage -Recurse -Force
 
 Write-Output "Created $Archive"
