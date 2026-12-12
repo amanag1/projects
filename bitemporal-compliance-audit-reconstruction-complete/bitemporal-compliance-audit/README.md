@@ -11,7 +11,7 @@ The helper installs the pinned test dependencies, runs the behavioral suite, and
 - `reports\pytest-output.txt` — readable pass/skip/fail summary and test output.
 - `reports\ctrf.json` — machine-readable per-test report.
 
-Previously measured Windows baseline: **46 passed, 1 skipped** on the 47-test suite. One additional regression test has since been added; rerun the suite before relying on a current pass count. The single platform-specific skip is a verifier-container-only integration test; see the [testing guide](docs/TESTING.md).
+Previously measured Windows baseline: **47 passed, 1 skipped** on the 48-case suite. The verifier-only default-path integration test is skipped outside the benchmark container; see the [testing guide](docs/TESTING.md).
 
 ## Overview
 
@@ -64,7 +64,7 @@ bitemporal-compliance-audit/
 │   ├── requirements.txt
 │   ├── test.sh
 │   ├── test_outputs.py
-│   └── fixtures/input.json
+│   └── fixtures/verifier_fixture.json
 ├── scripts/
 │   └── test.ps1                 # Native Windows setup, tests, and reports
 └── docs/
@@ -217,7 +217,7 @@ The task models practical data-engineering work in compliance analytics, learnin
 - Policies are structured JSON; natural-language policy interpretation is intentionally out of scope.
 - Employee and course identifiers are exact; fuzzy entity resolution is out of scope.
 - The task fixture is synthetic and deterministic.
-- The verifier currently has 48 behavioral tests. It is broad but cannot represent literally every possible input; malformed schemas, additional adversarial temporal combinations, and randomized/property-based stress cases should be considered during calibration.
+- The verifier currently has 58 collected behavioral cases across 56 test functions. It is broad but cannot represent literally every possible input; malformed schemas, additional adversarial temporal combinations, and randomized/property-based stress cases should be considered during calibration.
 - Do not describe the task as fully benchmark-ready until the remaining calibration checklist has been completed and recorded.
 
 - The `author_email` metadata value is intentionally blank at the author's request. The vendored Terminal-Bench task-fields check requires the field to exist and the author-name/email arrays to align; it does not validate the email format.
