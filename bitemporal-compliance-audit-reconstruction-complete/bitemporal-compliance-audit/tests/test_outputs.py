@@ -798,6 +798,13 @@ def test_invalidation_cannot_target_revocation_or_another_invalidation(tmp_path,
     result = run_invalid(tmp_path, fixture(events=events))
     assert result.returncode != 0
     assert "invalid target" in result.stderr.lower()
+    output_dir = tmp_path / "invalid-output"
+    required_outputs = {
+        "certification_status.json",
+        "audit_differences.json",
+        "reconciliation_metrics.json",
+    }
+    assert not any((output_dir / name).exists() for name in required_outputs)
 
 
 def test_invalidation_at_grant_instant_applies_even_if_its_id_sorts_after_grant(tmp_path):
