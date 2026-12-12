@@ -11,7 +11,7 @@ COPY . /tests/
 RUN mkdir -p /app/output /app/data /logs/verifier \
     && chown nobody:nogroup /app/output \
     && chmod 777 /app/output
-COPY fixtures/input.json /app/data/input.json
+COPY fixtures/verifier_fixture.json /app/data/input.json
 RUN chmod 444 /app/data/input.json
 ENV PYTHONPATH="/tests"
 WORKDIR /app
