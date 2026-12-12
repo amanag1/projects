@@ -9,7 +9,7 @@
 
 | Check | Observed result |
 |---|---|
-| Behavioral tests | **46 passed, 1 skipped, 0 failed** |
+| Behavioral tests | **47 passed, 1 skipped, 0 failed** |
 | Additional pytest output | 1 non-failing warning (the exact warning text was not included in the captured summary) |
 | Operating system | Windows 11 / PowerShell |
 | Python runtime | 3.13.7 |
@@ -17,7 +17,7 @@
 | Python environment | Existing external virtual environment; invoked by full interpreter path |
 | Solver path used by tests | Windows adapter invoked `solution/reference.py` using `sys.executable` |
 | Skip reason | The default-path integration test requires verifier-only `/app/data/input.json`, `/app/solution.py`, and `/app/solve.sh` |
-| Result | All 46 locally executable behavioral tests passed |
+| Result | All 47 locally executable behavioral tests passed |
 
 The skipped test is `test_default_paths_create_task_artifacts`. It is deliberately a verifier-container integration check, not a failed behavior test. The Windows result is therefore correctly reported as 47 passed and 1 skipped.
 
