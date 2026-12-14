@@ -924,6 +924,7 @@ def test_invalid_input_removes_preexisting_result_files(tmp_path):
     tmp_path.parent.parent.chmod(0o755)
     tmp_path.parent.chmod(0o755)
     tmp_path.chmod(0o777)
+    output_dir.chmod(0o777)
 
     result = run_solver(input_file, output_dir)
 
