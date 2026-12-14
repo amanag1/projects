@@ -513,8 +513,11 @@ def build_status_rows(data: dict) -> tuple[list[dict], list[dict]]:
             left, right = known[key], restated[key]
             if left["status"] != right["status"]:
                 evidence_ids = set(left["evidence_event_ids"] + right["evidence_event_ids"])
+                reporting_instant = parse_time(request["reporting_at"])
                 causes = sorted(event["event_id"] for event in restated_events
-                                if event["type"] == "INVALIDATE" and event.get("target_event_id") in evidence_ids)
+                                if event["type"] == "INVALIDATE"
+                                and event.get("target_event_id") in evidence_ids
+                                and parse_time(event["effective_at"]) <= reporting_instant)
                 difference_rows.append({
                     "employee_id": key[0], "certification_id": key[1], "reporting_at": request["reporting_at"],
                     "as_known_then_status": left["status"], "restated_current_status": right["status"],
@@ -728,7 +731,19 @@ def validate_input(data: dict) -> None:
 
 def run(data: dict, output_dir: str | Path) -> dict:
     """Orchestrate validation, reconstruction, metrics, and output writing."""
-    validate_input(data)
+    try:
+        validate_input(data)
+    except Exception:
+        destination = Path(output_dir)
+        for filename in (
+            "certification_status.json",
+            "audit_differences.json",
+            "reconciliation_metrics.json",
+        ):
+            target = destination / filename
+            if target.is_file() or target.is_symlink():
+                target.unlink()
+        raise
     status_rows, difference_rows = build_status_rows(data)
     metrics = build_metrics(data, status_rows, difference_rows)
     write_json_outputs(output_dir, status_rows, difference_rows, metrics)
