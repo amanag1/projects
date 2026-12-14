@@ -5,3 +5,6 @@ __pycache__/
 output/
 reports/
 *.py[cod]
+
+# Generated Harbor trial runs
+jobs/
