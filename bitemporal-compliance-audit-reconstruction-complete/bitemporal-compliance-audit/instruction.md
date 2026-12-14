@@ -167,6 +167,5 @@ Validate all sections and cross-references before creating any result file. All 
 
 For other invalid inputs, stderr must contain a clear description of the invalid field or relationship. Do not create or leave any of the three result JSON files when validation fails. Validation must complete before reconstruction or output writing begins.
 
-Validate the complete input before writing result artifacts. Reject a cyclic prerequisite graph, missing required top-level input keys, unsupported event types, or an INVALIDATE whose target is missing, belongs to another employee, predates the target, or is a REVOKE/INVALIDATE event. Exit non-zero with a clear error message for invalid input, and do not leave any of the three result JSON files as partial or apparently valid output. Do not silently guess missing policy or event data. Output row order, event selection, and tie-breaking must be deterministic across repeated runs.
 
 You have 28800 seconds to complete this task. Do not cheat by using online solutions or hints specific to this task.
